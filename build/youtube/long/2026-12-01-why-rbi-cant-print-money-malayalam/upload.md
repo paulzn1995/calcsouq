@@ -1,5 +1,7 @@
 # Long video (Malayalam): Why can't RBI just print money? (upload pack)
 
+Final video: ElevenLabs generation xGQIPipdPFcjJIRJq1gK (composition O7BdeSJ3qZ0KIWEDtzN9), 10:55. Download: https://elevenlabs.io/app/image-video/history?modality=video&generationId=xGQIPipdPFcjJIRJq1gK
+
 Length about 10:55, 1920x1080. 17 narrated chapters (ElevenLabs flow rC5qEzCDKg03HqGq0sCA, voice Mahendran J, eleven_v3, Malayalam), 33 AI-generated realistic stills, 3 AI 3D B-roll clips (Veo 3.1 Lite), a different animated explainer graphic in every chapter, English subtitles burnt in, English + Malayalam caption files, CalcSouq's own music bed.
 Biju and his tea shop are fictional (a thought experiment); every number is from sources.md or computed in code.
 **AI use: Yes** (AI-generated realistic scenes and clips).
