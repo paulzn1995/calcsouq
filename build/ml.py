@@ -14,6 +14,7 @@ COMMON = [
     (">All calculators</a>", ">എല്ലാ കാൽക്കുലേറ്ററുകളും</a>"),
     ("Results are estimates for general information, not legal, tax or investment advice. Found a mistake? Email contact@calcsouq.com.",
      "ഫലങ്ങൾ പൊതുവിവരത്തിനുള്ള ഏകദേശ കണക്കുകളാണ്; നിയമ, നികുതി, നിക്ഷേപ ഉപദേശമല്ല. തെറ്റ് കണ്ടാൽ contact@calcsouq.com-ൽ അറിയിക്കുക."),
+    ("Site developed by Paulson, Nitheesh &amp; Akash", "സൈറ്റ് വികസിപ്പിച്ചത്: പോൾസൺ, നിതീഷ്, ആകാശ്"),
 ]
 
 ML = {}

@@ -534,6 +534,7 @@ def foot(extra_js=""):
 <nav aria-label="Footer"><a href="/#calculators">All calculators</a><a href="/guides/">Guides</a><a href="/templates/">Templates</a><a href="/hi/" lang="hi">हिन्दी</a><a href="/zh/" lang="zh">中文</a><a href="/ru/" lang="ru">Русский</a><a href="/ml/" lang="ml">മലയാളം</a><a href="/about/">About</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav>
 <div class="follow"><span>Follow CalcSouq</span>{SOCIAL}</div>
 <p>© <span class="yr">2026</span> {SITE_NAME}. Results are estimates for general information, not legal, tax or investment advice. Found a mistake? Email contact@calcsouq.com.</p>
+<p class="credit">Site developed by Paulson, Nitheesh &amp; Akash</p>
 </div></footer>
 <script src="/assets/site.js?v={VER}"></script>
 {extra_js}
