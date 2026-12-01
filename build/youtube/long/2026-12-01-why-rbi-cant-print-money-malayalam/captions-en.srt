@@ -1,0 +1,371 @@
+1
+00:00:00,000 --> 00:00:04,780
+Just imagine. Tonight, the Reserve Bank takes a huge decision.
+
+2
+00:00:04,780 --> 00:00:10,055
+It will print ₹1 crore of new money for every person in India, children included.
+
+3
+00:00:10,055 --> 00:00:14,671
+You wake up to ₹1 crore in your account. So does your neighbour.
+
+4
+00:00:14,671 --> 00:00:16,374
+Nobody is poor any more. Right?
+
+5
+00:00:16,374 --> 00:00:20,715
+But by that evening, the price of one cup of tea will shock you.
+
+6
+00:00:20,715 --> 00:00:31,180
+Why doesn't printing money make everyone rich? Where does our money really come from? By the end of this video, you'll be able to explain it to anyone.
+
+7
+00:00:35,567 --> 00:00:40,572
+First, a question. Who made the ₹500 note in your pocket?
+
+8
+00:00:40,572 --> 00:00:46,338
+Only one institution in India can issue banknotes: the Reserve Bank of India.
+
+9
+00:00:46,338 --> 00:00:52,801
+But coins and the ₹1 note are made by the Government of India. RBI only distributes them.
+
+10
+00:00:52,801 --> 00:00:57,806
+Notes are printed at four presses: Nashik, Dewas, Mysuru and Salboni.
+
+11
+00:00:57,806 --> 00:01:07,547
+From there, notes travel to thousands of currency chests across the country, then to bank branches and ATMs, and finally to your hand.
+
+12
+00:01:07,933 --> 00:01:12,197
+Now a curious one. How much does it cost to print one ₹500 note?
+
+13
+00:01:12,197 --> 00:01:18,470
+In 2016-17, according to an RTI reply, just ₹3.09 a note.
+
+14
+00:01:18,470 --> 00:01:25,353
+Last financial year, RBI spent ₹4,875 crore in all on printing notes.
+
+15
+00:01:25,353 --> 00:01:34,550
+Banknotes in circulation in India are now worth over ₹42 lakh crore, and about 85% of that value is in ₹500 notes.
+
+16
+00:01:34,550 --> 00:01:41,007
+If ₹500 can be made for about ₹3, why be so stingy? Why not just print more?
+
+17
+00:01:41,007 --> 00:01:45,753
+Before we get to that answer, a secret most people don't know.
+
+18
+00:01:46,167 --> 00:01:51,217
+How much money is there in India in total, notes and bank deposits together?
+
+19
+00:01:51,217 --> 00:01:56,660
+By RBI's count, in March this year it was about ₹314 lakh crore.
+
+20
+00:01:56,660 --> 00:02:03,612
+How much of that is cash in people's hands? Just ₹40.7 lakh crore, only about 13%.
+
+21
+00:02:03,612 --> 00:02:10,235
+The other 87%? It doesn't exist as notes anywhere. It's just numbers in banks' computers.
+
+22
+00:02:10,235 --> 00:02:19,941
+How are these numbers made? When a bank gives you a loan, it doesn't hand over someone else's money. It writes a new number into your account.
+
+23
+00:02:19,941 --> 00:02:31,587
+The Bank of England itself explains that most money today is born this way, through bank loans. And when the loan is repaid, that money vanishes.
+
+24
+00:02:32,000 --> 00:02:38,719
+Many people believe RBI can only print as many notes as it has gold.
+
+25
+00:02:38,719 --> 00:02:45,801
+That's an old story. Since 1956, India has followed what's called the Minimum Reserve System.
+
+26
+00:02:45,801 --> 00:02:53,731
+Under it, RBI must keep at least ₹200 crore of gold and foreign assets, with ₹115 crore of that in gold.
+
+27
+00:02:53,731 --> 00:03:01,963
+Behind ₹42 lakh crore of notes, the law asks for just ₹200 crore: not even a hundredth of one percent.
+
+28
+00:03:01,963 --> 00:03:08,259
+RBI does hold over 880 tonnes of gold. But the real strength of a note isn't gold.
+
+29
+00:03:08,259 --> 00:03:17,820
+Every note carries a line signed by the Governor: 'I promise to pay the bearer.' Trust in that promise, and in the economy behind it, is the real strength.
+
+30
+00:03:18,233 --> 00:03:25,401
+Back to the ₹1 crore experiment. This is Biju, who runs a small tea shop in Kottayam. This is an imagined story.
+
+31
+00:03:25,401 --> 00:03:31,186
+Tea is ₹15 a glass. 200 glasses a day. The milk comes from the nearby dairy society.
+
+32
+00:03:31,186 --> 00:03:38,417
+India has over 140 crore people. Giving each of them ₹1 crore takes ₹14,000 lakh crore.
+
+33
+00:03:38,417 --> 00:03:43,133
+That's about 330 times all the banknotes in India today.
+
+34
+00:03:43,133 --> 00:03:49,973
+In the morning, Biju's shop is busier than ever. Everyone's a crorepati. Nobody is going to work today.
+
+35
+00:03:50,367 --> 00:03:59,025
+But one thing hasn't changed. There are no more cows. There's only as much milk as yesterday, and the milkman has taken the day off too.
+
+36
+00:03:59,025 --> 00:04:03,320
+A hundred people want tea. There's milk for only forty.
+
+37
+00:04:03,320 --> 00:04:08,000
+One says, 'Serve me first, I'll pay ₹100.' The next: 'I'll pay ₹500.'
+
+38
+00:04:08,000 --> 00:04:16,342
+₹500 is nothing to someone holding a crore. Biju isn't the villain. The buyers themselves are pushing the price up.
+
+39
+00:04:16,342 --> 00:04:24,031
+Milk sellers, rice sellers and landlords do the same. Within a week, every price is many times higher.
+
+40
+00:04:24,031 --> 00:04:35,067
+Money grew 330 times, but tea, rice and houses didn't grow at all. So prices climb at roughly the same rate: about ₹5,000 for one tea.
+
+41
+00:04:35,467 --> 00:04:40,524
+That's the whole secret. Money isn't wealth. It's only a ticket to buy things.
+
+42
+00:04:40,524 --> 00:04:47,408
+Real wealth is the goods and services we produce: rice, milk, houses, a doctor's care, your work.
+
+43
+00:04:47,408 --> 00:04:57,339
+Double the tickets and the goods don't double. Each thing just costs more tickets. That is called inflation.
+
+44
+00:04:57,339 --> 00:05:03,309
+Economists say it in one line: too much money chasing too few goods.
+
+45
+00:05:03,309 --> 00:05:08,727
+This isn't just theory. Three countries in history lived through it for real.
+
+46
+00:05:13,133 --> 00:05:19,788
+Germany, 1923. Drowning in war debts, the government kept printing money.
+
+47
+00:05:19,788 --> 00:05:26,132
+At the end of 1922, a loaf of bread in Berlin cost about 160 marks.
+
+48
+00:05:26,132 --> 00:05:32,164
+Within a year, the same loaf cost 200 billion marks.
+
+49
+00:05:32,164 --> 00:05:41,369
+There's a famous story from that time. A man ordered coffee in a café at 5,000 marks on the menu. After two cups, the bill was 14,000.
+
+50
+00:05:41,369 --> 00:05:45,661
+Because the price had gone up while he was drinking.
+
+51
+00:05:45,661 --> 00:05:53,113
+By November, one US dollar was worth over 4 trillion marks. People's life savings were worth a loaf of bread.
+
+52
+00:05:53,500 --> 00:05:59,742
+Zimbabwe, 2008. Money kept being printed there to cover debts and spending.
+
+53
+00:05:59,742 --> 00:06:07,232
+That November, inflation in a single month was estimated at 79.6 billion percent.
+
+54
+00:06:07,232 --> 00:06:12,225
+In other words, every price doubled roughly every 24 hours.
+
+55
+00:06:12,225 --> 00:06:19,577
+Picture a ₹10 tea today. At that speed, a month later it would cost about ₹600 crore!
+
+56
+00:06:19,577 --> 00:06:25,541
+They even issued a 100 trillion dollar note: a one followed by fourteen zeros.
+
+57
+00:06:25,541 --> 00:06:31,320
+Soon, people gave up on their own currency and switched to foreign ones.
+
+58
+00:06:31,733 --> 00:06:38,206
+Venezuela. An economy that depended on oil collapsed, and money kept being printed.
+
+59
+00:06:38,206 --> 00:06:47,308
+In 2018, by its own central bank's figures, inflation was 130,060 percent.
+
+60
+00:06:47,308 --> 00:06:53,511
+A 2.4 kg chicken cost 14.6 million bolivars, about two dollars.
+
+61
+00:06:53,511 --> 00:07:00,119
+Finally the government cut five zeros off the currency. Three years later, six more.
+
+62
+00:07:00,119 --> 00:07:05,311
+But cutting zeros doesn't cut prices. The number gets smaller; the problem stays.
+
+63
+00:07:05,311 --> 00:07:12,353
+Three countries, three eras, one lesson: when money grows faster than goods, money loses its value.
+
+64
+00:07:12,767 --> 00:07:18,178
+Then a doubt: doesn't RBI print new notes every year?
+
+65
+00:07:18,178 --> 00:07:24,924
+Yes. Last financial year, the value of notes in circulation grew by about 12%.
+
+66
+00:07:24,924 --> 00:07:33,075
+Because the economy is growing: more shops, more jobs, more goods. Buying and selling them needs more money.
+
+67
+00:07:33,075 --> 00:07:40,102
+Worn-out notes need replacing too. Old ones are shredded by machines and pressed into briquettes.
+
+68
+00:07:40,102 --> 00:07:49,467
+The danger isn't printing. It's money growing much faster than goods. Guarding that balance is RBI's main job.
+
+69
+00:07:53,867 --> 00:08:00,441
+How is that balance today? In October, India's retail inflation was 6.09%.
+
+70
+00:08:00,441 --> 00:08:08,790
+RBI's target is 4%, with an upper limit of 6%. This is the highest this year, and above that limit.
+
+71
+00:08:08,790 --> 00:08:13,524
+In October, RBI had already raised the repo rate to 5.50%.
+
+72
+00:08:13,524 --> 00:08:23,714
+Raising interest rates works like the opposite of printing money. When loans cost more, people borrow less, and banks create less new money.
+
+73
+00:08:23,714 --> 00:08:35,847
+RBI's monetary policy committee meets again from 2 to 4 December, with the decision on the 4th. Many economists expect another 0.25% hike, but it isn't certain.
+
+74
+00:08:36,233 --> 00:08:43,341
+Now see how this touches you. Say you keep ₹1 lakh in cash in your almirah.
+
+75
+00:08:43,341 --> 00:08:48,642
+The count never drops. Ten years later, it still adds up to ₹1 lakh.
+
+76
+00:08:48,642 --> 00:08:59,304
+But with 6% inflation a year, in ten years it buys only what about ₹55,800 buys today.
+
+77
+00:08:59,304 --> 00:09:05,290
+In about 12 years, its buying power halves, without a single thief entering your home.
+
+78
+00:09:05,290 --> 00:09:09,893
+That's why many call inflation a silent tax.
+
+79
+00:09:10,300 --> 00:09:16,718
+What about a bank FD? Say it pays 7%, and inflation is 6.09%.
+
+80
+00:09:16,718 --> 00:09:23,201
+Then your money's real growth is under 1%, and less after tax.
+
+81
+00:09:23,201 --> 00:09:30,582
+This is the sum many miss: not just how much interest, but how far above inflation it is.
+
+82
+00:09:30,582 --> 00:09:36,102
+For borrowers there's another side: when inflation rises, rates can rise, and so can EMIs.
+
+83
+00:09:36,102 --> 00:09:44,040
+This isn't investment advice. To check your own numbers, try the free calculators on calcsouq.com.
+
+84
+00:09:44,433 --> 00:09:50,363
+Now, the question we began with. What happens if everyone is printed ₹1 crore?
+
+85
+00:09:50,363 --> 00:09:55,080
+A few days of celebration. Then prices shoot up. Thousands for a cup of tea.
+
+86
+00:09:55,080 --> 00:10:03,976
+Who loses the most? People who saved all their lives, pensioners, and those whose pay doesn't rise.
+
+87
+00:10:03,976 --> 00:10:12,093
+A country gets rich not by printing money, but by making more, learning more and working better.
+
+88
+00:10:12,500 --> 00:10:19,179
+One. RBI issues the notes, but most money is born through bank loans.
+
+89
+00:10:19,179 --> 00:10:25,554
+Two. Notes and coins are only about 13% of all the money in India.
+
+90
+00:10:25,554 --> 00:10:29,653
+Three. A note's strength is trust, not just gold.
+
+91
+00:10:29,653 --> 00:10:33,675
+Four. More money without more goods means higher prices.
+
+92
+00:10:33,675 --> 00:10:39,899
+Five. Always check how far your interest is above inflation.
+
+93
+00:10:39,899 --> 00:10:54,240
+If you got ₹1 crore tonight, what would you buy first? Tell us in the comments. Send this to a friend who should know this, and subscribe to CalcSouq for more.
