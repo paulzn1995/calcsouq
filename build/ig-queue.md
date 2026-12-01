@@ -250,8 +250,8 @@ Rule: every long YouTube video gets a 20–25 s vertical teaser reel (reading pa
 | 2026-11-25 | 19:30 | reel | no | 3000 | cinematic | 2026-11-25-100rs-ml-teaser.mp4 | /sip-calculator/ | posted 25 Nov 21:10 Dubai (approved: YouTube teaser rule), media 17881136370566992 |
 | 2026-11-25 | 17:45 | reel | no | 1500 | cinematic | 2026-11-25-fd-ml-teaser.mp4 | /compound-interest-calculator/ | posted 25 Nov 18:07 Dubai (approved: YouTube teaser rule), media 18119550557015812 |
 | 2026-11-26 | 20:30 | reel | no | 1500 | cinematic | 2026-11-25-gold-loan-danger-ml-teaser.mp4 | /gold-price-calculator/ | approved (quality re-render 25 Nov EOD: file had no audio track; added soundtrack, hook line fully visible on frame 1, stronger top scrim, 44 px footnote; same facts and caption) |
-| 2026-12-01 | 16:45 IST | reel | no | 800 | cinematic | 2026-12-01-print-money-ml-teaser.mp4 | /compound-interest-calculator/ | approved (Paulson asked 1 Dec 16:35 IST to publish) |
-| 2026-12-01 | 16:45 IST | story | no | - | - | 2026-12-01-print-money-story.jpg | / | approved (Paulson asked 1 Dec 16:35 IST to publish) |
+| 2026-12-01 | 16:45 IST | reel | no | 800 | cinematic | 2026-12-01-print-money-ml-teaser.mp4 | /compound-interest-calculator/ | posted 1 Dec 16:55 IST (Paulson asked 16:35) · media 17902499781611168 |
+| 2026-12-01 | 16:45 IST | story | no | - | - | 2026-12-01-print-money-story.jpg | / | posted 1 Dec 16:55 IST (Paulson asked 16:35) · media 17897609199436945 |
 
 [2026-11-22 17:30]
 ```
