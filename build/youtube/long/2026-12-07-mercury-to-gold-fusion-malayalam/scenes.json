@@ -1,0 +1,701 @@
+{
+ "S01": {
+  "head": [
+   "രണ്ടായിരം വർഷത്തെ സ്വപ്നം",
+   "A 2,000-year-old dream"
+  ],
+  "fx": "hook",
+  "bg": [
+   "S01A",
+   "R_bars"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A candle-lit medieval alchemist's workshop at night, glass flasks and a copper alembic bubbling, a small pool of liquid silver mercury in a clay dish glowing next to a single gleaming gold nugget, old leather books and parchment, smoke curling. Deep teal shadows and molten golden highlights, dramatic soft lighting, shallow depth of field, rich detail. No text, no letters, no numbers, no readable signs, no logos, no recognisable real people.",
+  "s": [
+   [
+    "രണ്ടായിരം വർഷത്തോളം മനുഷ്യൻ ഒരു സ്വപ്നത്തിന് പിന്നാലെ ഓടി. വിലയില്ലാത്ത ഒരു ലോഹത്തെ സ്വർണമാക്കി മാറ്റുക.",
+    "For about two thousand years, humans chased one dream: turning a cheap metal into gold.",
+    null,
+    null
+   ],
+   [
+    "രാജാക്കന്മാരും, മന്ത്രവാദികളും, ഐസക് ന്യൂട്ടനെപ്പോലെയുള്ള വലിയ ശാസ്ത്രജ്ഞരും വരെ രഹസ്യമായി ഇത് പരീക്ഷിച്ചു. ആരും വിജയിച്ചില്ല.",
+    "Kings, mystics, and even great scientists like Isaac Newton secretly tried it. Nobody succeeded.",
+    null,
+    null
+   ],
+   [
+    "പക്ഷേ ഇപ്പോൾ, സാൻ ഫ്രാൻസിസ്കോയിലെ മാരത്തൺ ഫ്യൂഷൻ എന്ന ഒരു ചെറിയ കമ്പനി പറയുന്നു. ഞങ്ങൾ മെർക്കുറിയെ സ്വർണമാക്കി. അതും ഒരു ഫ്യൂഷൻ റിയാക്ടറിന്റെ സഹായത്തോടെ.",
+    "But now a small San Francisco company, Marathon Fusion, says: we turned mercury into gold, with the help of fusion.",
+    null,
+    "Marathon Fusion · mercury → gold"
+   ],
+   [
+    "ഭാവിയിൽ ഒരു റിയാക്ടറിൽ നിന്ന് വർഷം ടൺ കണക്കിന് സ്വർണം ഉണ്ടാക്കാമെന്നും അവർ അവകാശപ്പെടുന്നു.",
+    "They even claim a future reactor could make tonnes of gold a year.",
+    null,
+    "Claim · tonnes of gold a year"
+   ],
+   [
+    "ഇത് സത്യമാണോ? ഇത് എങ്ങനെ സാധിക്കും? അങ്ങനെയെങ്കിൽ നമ്മുടെ വീട്ടിലെ സ്വർണത്തിന്റെ വില ഇടിയുമോ?",
+    "Is it true? How is it even possible? And if so, will the gold in our homes lose its value?",
+    null,
+    null
+   ],
+   [
+    "ഈ വീഡിയോ കഴിയുമ്പോൾ, ഈ മാജിക്കിന് പിന്നിലെ ശാസ്ത്രം നിങ്ങൾക്ക് ആർക്കും പറഞ്ഞു കൊടുക്കാൻ പറ്റും.",
+    "By the end of this video, you'll be able to explain the science behind this magic to anyone.",
+    null,
+    null
+   ]
+  ]
+ },
+ "S02": {
+  "head": [
+   "ആൽക്കെമിസ്റ്റുകൾ തോറ്റത് എന്തുകൊണ്ട്?",
+   "Why the alchemists failed"
+  ],
+  "fx": "atom",
+  "bg": [
+   "S02A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. Close-up of old alchemy manuscripts covered in hand-drawn circles and symbolic diagrams, a brass mortar and pestle, a glass vial of shining liquid mercury catching candlelight, dust in the air. Deep teal shadows and molten golden highlights, dramatic soft lighting, shallow depth of field, rich detail. No text, no letters, no numbers, no readable signs, no logos, no recognisable real people.",
+  "s": [
+   [
+    "പഴയ ആൽക്കെമിസ്റ്റുകൾക്ക് ഏറ്റവും ഇഷ്ടമുള്ള ലോഹം മെർക്കുറി ആയിരുന്നു. നമ്മൾ രസം എന്ന് വിളിക്കുന്ന, ഒഴുകുന്ന വെള്ളിനിറമുള്ള ലോഹം.",
+    "The old alchemists' favourite metal was mercury, the flowing, silvery metal we call rasam.",
+    null,
+    "Mercury · Hg"
+   ],
+   [
+    "അവർ അതിനെ ചൂടാക്കി, ഉരുക്കി, ആസിഡിൽ ലയിപ്പിച്ചു, നൂറുകണക്കിന് വസ്തുക്കളുമായി കലർത്തി. പക്ഷേ ഒരിക്കലും സ്വർണം കിട്ടിയില്ല.",
+    "They heated it, melted it, dissolved it in acid and mixed it with hundreds of substances. They never got gold.",
+    null,
+    null
+   ],
+   [
+    "കാരണം മനസ്സിലാക്കാൻ ഒരു ആറ്റത്തിനുള്ളിലേക്ക് പോകണം. ഓരോ ആറ്റത്തിന്റെയും നടുവിൽ ഒരു ചെറിയ കാമ്പുണ്ട്. ന്യൂക്ലിയസ്. അതിനു ചുറ്റും ഇലക്ട്രോണുകൾ കറങ്ങുന്നു.",
+    "To see why, we have to go inside an atom. At the centre of every atom is a tiny core, the nucleus. Electrons whirl around it.",
+    null,
+    "Nucleus + electrons"
+   ],
+   [
+    "ന്യൂക്ലിയസിനുള്ളിൽ രണ്ടു തരം കണങ്ങൾ. പ്രോട്ടോണുകളും ന്യൂട്രോണുകളും.",
+    "Inside the nucleus are two kinds of particles: protons and neutrons.",
+    null,
+    "Protons · neutrons"
+   ],
+   [
+    "തീയും ആസിഡും പോലെയുള്ള രാസപ്രവർത്തനങ്ങൾ ഇലക്ട്രോണുകളെ മാത്രമേ തൊടുന്നുള്ളൂ. ന്യൂക്ലിയസിനെ അവ തൊടുന്നു പോലുമില്ല.",
+    "Chemistry, like fire and acid, only touches the electrons. It never even reaches the nucleus.",
+    null,
+    "Chemistry touches only electrons"
+   ],
+   [
+    "ആൽക്കെമിസ്റ്റുകൾ ആയിരം വർഷം മുട്ടിയത് തെറ്റായ വാതിലിൽ ആയിരുന്നു.",
+    "For a thousand years, the alchemists were knocking on the wrong door.",
+    null,
+    null
+   ]
+  ]
+ },
+ "S03": {
+  "head": [
+   "79 എന്ന മാന്ത്രിക സംഖ്യ",
+   "The magic number 79"
+  ],
+  "fx": "table",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "ഒരു ലോഹം ഏതാണെന്ന് തീരുമാനിക്കുന്നത് ഒരൊറ്റ കാര്യമാണ്. അതിന്റെ ന്യൂക്ലിയസിലെ പ്രോട്ടോണുകളുടെ എണ്ണം.",
+    "One single thing decides which element something is: the number of protons in its nucleus.",
+    null,
+    "Protons decide the element"
+   ],
+   [
+    "എഴുപത്തിയൊമ്പത് പ്രോട്ടോൺ ഉണ്ടെങ്കിൽ, അത് സ്വർണമാണ്. എവിടെ നിന്ന് വന്നാലും, എങ്ങനെ ഉണ്ടാക്കിയാലും.",
+    "If it has 79 protons, it is gold. Wherever it came from, however it was made.",
+    null,
+    "79 protons = gold"
+   ],
+   [
+    "ഇനി പീരിയോഡിക് ടേബിളിൽ സ്വർണത്തിന്റെ തൊട്ടടുത്തുള്ളത് നോക്കൂ. എൺപത് പ്രോട്ടോൺ. അതാണ് മെർക്കുറി.",
+    "Now look right next to gold on the periodic table: 80 protons. That is mercury.",
+    null,
+    "80 protons = mercury"
+   ],
+   [
+    "ഇടതുവശത്ത് എഴുപത്തിയെട്ട്, പ്ലാറ്റിനം. കുറച്ചപ്പുറത്ത് എൺപത്തിരണ്ട്, ലെഡ്. ആൽക്കെമിസ്റ്റുകൾ സ്വപ്നം കണ്ട ഈയം.",
+    "To the left, 78: platinum. A little further, 82: lead, the alchemists' dream metal.",
+    null,
+    null
+   ],
+   [
+    "അപ്പോൾ മെർക്കുറിയും സ്വർണവും തമ്മിലുള്ള ദൂരം വെറും ഒരു പ്രോട്ടോൺ മാത്രം.",
+    "So the distance between mercury and gold is just one proton.",
+    null,
+    "Hg − 1 proton = Au"
+   ],
+   [
+    "ആ ഒരൊറ്റ പ്രോട്ടോണിനെ മാറ്റാൻ പറ്റിയാൽ, മെർക്കുറി സ്വർണമാകും. പക്ഷേ ന്യൂക്ലിയസിനെ തൊടാൻ വേണ്ടത് തീയല്ല. ആണവ ശക്തിയാണ്.",
+    "Change that one proton and mercury becomes gold. But to touch the nucleus, you don't need fire. You need nuclear power.",
+    null,
+    null
+   ]
+  ]
+ },
+ "S03X": {
+  "head": [
+   "സ്വർണം വന്നത് ആകാശത്ത് നിന്ന്",
+   "Gold came from the sky"
+  ],
+  "fx": "cosmic",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "ഇനി ഒരു കൗതുക ചോദ്യം. എഴുപത്തിയൊമ്പത് പ്രോട്ടോൺ ഉള്ള ഈ സ്വർണം ഭൂമിയിൽ ആദ്യം എത്തിയത് എങ്ങനെ?",
+    "Now a curious question: how did gold, with its 79 protons, first reach Earth?",
+    null,
+    null
+   ],
+   [
+    "ഉത്തരം ഭൂമിയിലല്ല. ബഹിരാകാശത്താണ്.",
+    "The answer isn't on Earth. It's in space.",
+    null,
+    null
+   ],
+   [
+    "മരിച്ച നക്ഷത്രങ്ങളുടെ അതിഭാരമുള്ള കാമ്പുകളാണ് ന്യൂട്രോൺ നക്ഷത്രങ്ങൾ. രണ്ട് ന്യൂട്രോൺ നക്ഷത്രങ്ങൾ കൂട്ടിയിടിക്കുമ്പോൾ ന്യൂട്രോണുകളുടെ ഒരു കൊടുങ്കാറ്റ് ഉണ്ടാകും. ആറ്റങ്ങൾ ആ ന്യൂട്രോണുകളെ വിഴുങ്ങി, സ്വർണം പോലെയുള്ള ഭാരമേറിയ മൂലകങ്ങളായി വളരും.",
+    "Neutron stars are the super-dense cores of dead stars. When two of them collide, they unleash a storm of neutrons. Atoms swallow those neutrons and grow into heavy elements like gold.",
+    null,
+    "Neutron-star crash → gold"
+   ],
+   [
+    "രണ്ടായിരത്തി പതിനേഴിൽ, പതിമൂന്ന് കോടി പ്രകാശവർഷം അകലെ നടന്ന ഇങ്ങനെയൊരു കൂട്ടിയിടി ശാസ്ത്രജ്ഞർ ആദ്യമായി നേരിട്ട് കണ്ടു. അതിന്റെ വെളിച്ചത്തിൽ പുതുതായി ഉണ്ടായ ഭാരമേറിയ മൂലകങ്ങളുടെ അടയാളങ്ങൾ ഉണ്ടായിരുന്നു.",
+    "In 2017, scientists saw such a collision directly for the first time, 130 million light years away. Its light carried signs of freshly made heavy elements.",
+    null,
+    "2017 · first neutron-star crash seen"
+   ],
+   [
+    "നിങ്ങളുടെ വിരലിലെ സ്വർണ മോതിരം, ഭൂമി ഉണ്ടാകുന്നതിനും മുമ്പ്, ഇങ്ങനെയൊരു നക്ഷത്ര കൂട്ടിയിടിയിൽ പിറന്നതാകാം.",
+    "The gold ring on your finger was probably born in a crash like this, before Earth even existed.",
+    null,
+    "Your gold · older than Earth"
+   ],
+   [
+    "പ്രകൃതി സ്വർണം ഉണ്ടാക്കാൻ ഉപയോഗിക്കുന്ന ആയുധവും ന്യൂട്രോൺ തന്നെ. ഈ കാര്യം ഓർത്തുവെക്കുക.",
+    "Nature's tool for making gold is also the neutron. Keep that in mind.",
+    null,
+    "Nature's tool · the neutron"
+   ]
+  ]
+ },
+ "S04": {
+  "head": [
+   "ഐസോടോപ്പ് എന്ന രഹസ്യം",
+   "The isotope secret"
+  ],
+  "fx": "isotope",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "ഇനി ഒരു ചെറിയ ട്വിസ്റ്റ്. ഒരേ ലോഹത്തിന്റെ ആറ്റങ്ങൾക്ക് പ്രോട്ടോൺ ഒരുപോലെ ആയിരിക്കും. പക്ഷേ ന്യൂട്രോണുകളുടെ എണ്ണം മാറാം.",
+    "Now a small twist. Atoms of the same element always have the same protons, but the number of neutrons can vary.",
+    null,
+    null
+   ],
+   [
+    "ഇങ്ങനെയുള്ള വകഭേദങ്ങളെ ഐസോടോപ്പുകൾ എന്ന് പറയും. പ്രോട്ടോണും ന്യൂട്രോണും ചേർന്ന ആകെ എണ്ണമാണ് അതിന്റെ പേരിലെ സംഖ്യ.",
+    "These variants are called isotopes. The number in an isotope's name is protons plus neutrons.",
+    null,
+    "Isotope · protons + neutrons"
+   ],
+   [
+    "പ്രകൃതിയിൽ സ്ഥിരതയുള്ള സ്വർണം ഒരു തരം മാത്രം. ഗോൾഡ് നൂറ്റിത്തൊണ്ണൂറ്റിയേഴ്. എഴുപത്തിയൊമ്പത് പ്രോട്ടോൺ, നൂറ്റിപ്പതിനെട്ട് ന്യൂട്രോൺ.",
+    "Nature has only one stable kind of gold: gold-197. 79 protons, 118 neutrons.",
+    null,
+    "Gold-197 · 79 p + 118 n"
+   ],
+   [
+    "മെർക്കുറിക്ക് ഏഴ് സ്ഥിരതയുള്ള ഐസോടോപ്പുകൾ ഉണ്ട്. അതിൽ ഒന്നാണ് നമ്മുടെ ഹീറോ. മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയെട്ട്. എൺപത് പ്രോട്ടോൺ, നൂറ്റിപ്പതിനെട്ട് ന്യൂട്രോൺ.",
+    "Mercury has seven stable isotopes. One of them is our hero: mercury-198. 80 protons, 118 neutrons.",
+    null,
+    "Mercury-198 · 80 p + 118 n"
+   ],
+   [
+    "ശ്രദ്ധിച്ചോ? രണ്ടിലും ന്യൂട്രോൺ നൂറ്റിപ്പതിനെട്ട്. വ്യത്യാസം ഒരു പ്രോട്ടോൺ മാത്രം.",
+    "Did you notice? Both have 118 neutrons. The only difference is one proton.",
+    null,
+    "Same 118 neutrons"
+   ],
+   [
+    "പക്ഷേ ഒരു പ്രശ്നമുണ്ട്. ലോകത്തിലെ മെർക്കുറിയിൽ ഏകദേശം പത്ത് ശതമാനം മാത്രമേ ഈ മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയെട്ട് ഉള്ളൂ. ഈ കാര്യം പിന്നീട് പ്രധാനമാകും.",
+    "But there's a catch. Only about 10% of the world's mercury is mercury-198. Remember this; it matters later.",
+    null,
+    "Hg-198 · only ~10% of mercury"
+   ]
+  ]
+ },
+ "S05": {
+  "head": [
+   "ഇത് മുമ്പും നടന്നിട്ടുണ്ട്",
+   "It has been done before"
+  ],
+  "fx": "history",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "സത്യത്തിൽ മനുഷ്യൻ ഒരു മൂലകത്തെ മറ്റൊന്നാക്കാൻ പഠിച്ചിട്ട് നൂറിലധികം വർഷമായി.",
+    "In truth, humans learned to turn one element into another more than a hundred years ago.",
+    null,
+    null
+   ],
+   [
+    "ആയിരത്തി തൊള്ളായിരത്തി പത്തൊമ്പതിൽ, ഏണസ്റ്റ് റഥർഫോർഡ് നൈട്രജനെ ഓക്സിജനാക്കി മാറ്റി. ലോകത്തിലെ ആദ്യത്തെ കൃത്രിമ മൂലക മാറ്റം.",
+    "In 1919, Ernest Rutherford turned nitrogen into oxygen: the world's first artificial transmutation.",
+    null,
+    "1919 · nitrogen → oxygen"
+   ],
+   [
+    "ആയിരത്തി തൊള്ളായിരത്തി നാല്പത്തിയൊന്നിൽ, ഹാർവാർഡിലെ ശാസ്ത്രജ്ഞർ ന്യൂട്രോണുകൾ ഉപയോഗിച്ച് മെർക്കുറിയിൽ നിന്ന് സ്വർണം ഉണ്ടാക്കി. പക്ഷേ അത് റേഡിയോ ആക്ടീവ് സ്വർണമായിരുന്നു.",
+    "In 1941, Harvard scientists made gold from mercury using neutrons, but it was radioactive gold.",
+    null,
+    "1941 · mercury → radioactive gold"
+   ],
+   [
+    "ആയിരത്തി തൊള്ളായിരത്തി എൺപതിൽ, ഗ്ലെൻ സീബോർഗിന്റെ സംഘം ബിസ്മത്തിൽ നിന്ന് വളരെ ചെറിയ അളവിൽ സ്വർണം ഉണ്ടാക്കി.",
+    "In 1980, Glenn Seaborg's team made a tiny amount of gold from bismuth.",
+    null,
+    "1980 · bismuth → gold"
+   ],
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയഞ്ചിൽ, സേണിലെ ലാർജ് ഹാഡ്രോൺ കൊളൈഡറിൽ, ലെഡ് ആറ്റങ്ങൾ കൂട്ടിയിടിക്കുമ്പോൾ എൺപത്തിയാറ് ബില്യൺ സ്വർണ ന്യൂക്ലിയസുകൾ ഉണ്ടായതായി കണ്ടെത്തി.",
+    "In 2025, at CERN's Large Hadron Collider, scientists found that 86 billion gold nuclei had formed in lead collisions.",
+    null,
+    "2025 · CERN · 86 billion gold nuclei"
+   ],
+   [
+    "കേൾക്കുമ്പോൾ വലുതാണ്. പക്ഷേ നാല് വർഷം കൊണ്ട് ആകെ കിട്ടിയത് ഇരുപത്തിയൊമ്പത് പിക്കോഗ്രാം. ഒരു ഗ്രാമിന്റെ ലക്ഷം കോടിയിൽ ഇരുപത്തിയൊമ്പത് ഭാഗം. കാണാൻ പോലും പറ്റില്ല.",
+    "Sounds huge. But in four years, the total was 29 picograms: 29 trillionths of a gram. You can't even see it.",
+    null,
+    "Total · 29 picograms"
+   ],
+   [
+    "അതായത് സ്വർണം ഉണ്ടാക്കാൻ പറ്റും. ചോദ്യം ഇതാണ്. ലാഭത്തിൽ, വലിയ അളവിൽ ഉണ്ടാക്കാൻ പറ്റുമോ?",
+    "So gold can be made. The real question is: can it be made in large amounts, at a profit?",
+    null,
+    null
+   ]
+  ]
+ },
+ "S06": {
+  "head": [
+   "സൂര്യന്റെ രഹസ്യം: ഫ്യൂഷൻ",
+   "The Sun's secret: fusion"
+  ],
+  "fx": "fusion",
+  "bg": [
+   "S06A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. Inside a huge futuristic tokamak fusion reactor chamber, a glowing violet-pink ring of plasma swirling inside a doughnut-shaped steel vessel lined with tiles, giant magnets around it, engineers as tiny silhouettes far below. Deep teal shadows and molten golden highlights, dramatic soft lighting, shallow depth of field, rich detail. No text, no letters, no numbers, no readable signs, no logos, no recognisable real people.",
+  "s": [
+   [
+    "ഇവിടെയാണ് ഫ്യൂഷൻ കഥയിലേക്ക് വരുന്നത്. സൂര്യൻ കത്തുന്നത് എങ്ങനെയാണെന്ന് അറിയാമോ?",
+    "This is where fusion enters the story. Do you know how the Sun shines?",
+    null,
+    null
+   ],
+   [
+    "സൂര്യനുള്ളിൽ ചെറിയ ആറ്റങ്ങൾ കൂട്ടിയിടിച്ച് ഒന്നായി ചേരുന്നു. അപ്പോൾ ഭീമമായ ഊർജം പുറത്തുവരുന്നു. ഇതാണ് ന്യൂക്ലിയർ ഫ്യൂഷൻ.",
+    "Inside the Sun, small atoms smash together and merge into one, releasing huge energy. That is nuclear fusion.",
+    null,
+    "Fusion · small atoms merge"
+   ],
+   [
+    "ഭൂമിയിൽ ഇത് ചെയ്യാൻ ശാസ്ത്രജ്ഞർ ഉപയോഗിക്കുന്നത് ഹൈഡ്രജന്റെ രണ്ട് രൂപങ്ങളാണ്. ഡ്യൂട്ടീരിയവും ട്രിറ്റിയവും.",
+    "On Earth, scientists use two forms of hydrogen: deuterium and tritium.",
+    null,
+    "Deuterium + tritium"
+   ],
+   [
+    "ഇവ ചേരുമ്പോൾ ഒരു ഹീലിയം ആറ്റവും, അതിവേഗത്തിൽ പായുന്ന ഒരു ന്യൂട്രോണും ഉണ്ടാകും. പതിനാല് മെഗാ ഇലക്ട്രോൺ വോൾട്ട് ഊർജമുള്ള ഒരു ബുള്ളറ്റ് പോലെ.",
+    "When they merge, they make a helium atom and a very fast neutron, a bullet carrying 14 MeV of energy.",
+    null,
+    "→ helium + 14 MeV neutron"
+   ],
+   [
+    "ഇതിനായി പ്ലാസ്മയെ പതിനഞ്ച് കോടി ഡിഗ്രിയോളം ചൂടാക്കണം. സൂര്യന്റെ കാമ്പിനേക്കാൾ പല മടങ്ങ് ചൂട്. ഇതിനെ പിടിച്ചു നിർത്തുന്നത് ടോക്കമാക് എന്ന ഡോനട്ട് ആകൃതിയുള്ള കാന്തിക കൂട്ടാണ്.",
+    "The plasma must be heated to around 150 million degrees, many times hotter than the Sun's core. It's held in a doughnut-shaped magnetic cage called a tokamak.",
+    null,
+    "Plasma · ~150 million °C"
+   ],
+   [
+    "ഓർക്കുക. ഈ കഥയിലെ യഥാർത്ഥ നായകൻ ആ വേഗമേറിയ ന്യൂട്രോൺ ആണ്.",
+    "Remember: the real hero of this story is that fast neutron.",
+    null,
+    "Hero · the fast neutron"
+   ]
+  ]
+ },
+ "S07": {
+  "head": [
+   "ഫ്യൂഷന്റെ പണപ്രശ്നം",
+   "Fusion's money problem"
+  ],
+  "fx": "blanket",
+  "bg": [
+   "S07A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A futuristic fusion power plant on a coastline at blue-hour dusk, a large domed reactor building with glowing windows, cooling structures and power lines, calm sea reflecting golden lights, no logos. Deep teal shadows and molten golden highlights, dramatic soft lighting, shallow depth of field, rich detail. No text, no letters, no numbers, no readable signs, no logos, no recognisable real people.",
+  "s": [
+   [
+    "ഫ്യൂഷൻ ഊർജം വർഷങ്ങളായി ഭാവിയുടെ ഊർജം എന്നാണ് വിളിക്കപ്പെടുന്നത്. പക്ഷേ ഇന്നും ഒരു വാണിജ്യ ഫ്യൂഷൻ വൈദ്യുത നിലയവും ലോകത്ത് പ്രവർത്തിക്കുന്നില്ല.",
+    "Fusion has been called the energy of the future for decades. But even today, no commercial fusion power plant runs anywhere in the world.",
+    null,
+    "No commercial fusion plant yet"
+   ],
+   [
+    "ഒരു കാരണം ചെലവാണ്. ഇത്ര വലിയ യന്ത്രം നിർമ്മിച്ചിട്ട്, വൈദ്യുതി വിറ്റ് മാത്രം ലാഭമുണ്ടാക്കുക എളുപ്പമല്ല.",
+    "One reason is cost. After building such a huge machine, making a profit from selling electricity alone isn't easy.",
+    null,
+    null
+   ],
+   [
+    "ഇനി റിയാക്ടറിന്റെ ഭിത്തി നോക്കാം. ന്യൂട്രോണുകൾ വന്നിടിക്കുന്ന ആ ഭിത്തിയെ ബ്ലാങ്കറ്റ് എന്ന് വിളിക്കും. ഒരു പുതപ്പ് പോലെ റിയാക്ടറിനെ പൊതിഞ്ഞു നിൽക്കുന്നു.",
+    "Now look at the reactor's wall. The wall the neutrons crash into is called the blanket; it wraps around the reactor like a quilt.",
+    null,
+    "The blanket"
+   ],
+   [
+    "ബ്ലാങ്കറ്റിലെ ലിഥിയത്തിൽ ന്യൂട്രോൺ തട്ടുമ്പോൾ പുതിയ ട്രിറ്റിയം ഉണ്ടാകും. അതായത് റിയാക്ടർ സ്വന്തം ഇന്ധനം സ്വയം ഉണ്ടാക്കുന്നു.",
+    "When neutrons hit lithium in the blanket, new tritium forms. So the reactor makes its own fuel.",
+    null,
+    "Lithium + neutron → tritium fuel"
+   ],
+   [
+    "പക്ഷേ ഇതിന് ന്യൂട്രോണുകൾ തികയില്ല. അതുകൊണ്ട് ബ്ലാങ്കറ്റിൽ ലെഡ് പോലെയുള്ള ഒരു ന്യൂട്രോൺ മൾട്ടിപ്ലയർ വെക്കും. ഒരു ന്യൂട്രോൺ ഉള്ളിലേക്ക്, രണ്ട് ന്യൂട്രോൺ പുറത്തേക്ക്.",
+    "But there aren't enough neutrons for this. So the blanket gets a neutron multiplier, like lead: one neutron in, two neutrons out.",
+    null,
+    "Multiplier · 1 neutron in, 2 out"
+   ],
+   [
+    "മാരത്തൺ ഫ്യൂഷന്റെ ബുദ്ധി ഇവിടെയാണ്. ആ മൾട്ടിപ്ലയർ സ്വർണം കൂടി ഉണ്ടാക്കിയാലോ?",
+    "Here's Marathon Fusion's clever idea: what if that multiplier also made gold?",
+    null,
+    null
+   ]
+  ]
+ },
+ "S08": {
+  "head": [
+   "മെർക്കുറി സ്വർണമാകുന്ന നിമിഷം",
+   "The moment mercury becomes gold"
+  ],
+  "fx": "reaction",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "മൾട്ടിപ്ലയർ ആയി ലെഡിന് പകരം മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയെട്ട് വെക്കുക. ഇനി സ്ലോ മോഷനിൽ നോക്കാം.",
+    "Use mercury-198 as the multiplier instead of lead. Now let's watch in slow motion.",
+    null,
+    "Mercury-198 as multiplier"
+   ],
+   [
+    "പതിനാല് മെഗാ ഇലക്ട്രോൺ വോൾട്ടിൽ പായുന്ന ന്യൂട്രോൺ, മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയെട്ടിന്റെ ന്യൂക്ലിയസിൽ ഇടിക്കുന്നു.",
+    "A 14 MeV neutron slams into a mercury-198 nucleus.",
+    null,
+    "Step 1 · neutron hits Hg-198"
+   ],
+   [
+    "ഇടിയുടെ ശക്തിയിൽ ന്യൂക്ലിയസിൽ നിന്ന് ഒരു ന്യൂട്രോൺ കൂടി തെറിച്ചു പോകുന്നു. ഒന്ന് വന്നു, രണ്ട് പോയി. ഇതിനെ എൻ ടു എൻ റിയാക്ഷൻ എന്ന് വിളിക്കും.",
+    "The impact knocks one more neutron out. One came in, two leave. This is called an (n,2n) reaction.",
+    null,
+    "Step 2 · (n,2n): 1 in, 2 out"
+   ],
+   [
+    "ബാക്കിയാവുന്നത് മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയേഴ്. ഇത് സ്ഥിരതയില്ലാത്ത ഒരു ഐസോടോപ്പാണ്. ഏകദേശം അറുപത്തിനാല് മണിക്കൂർ കൊണ്ട് പകുതിയും മാറിപ്പോകും.",
+    "What's left is mercury-197, an unstable isotope. In about 64 hours, half of it changes.",
+    null,
+    "Step 3 · Hg-197 · half-life ~64 h"
+   ],
+   [
+    "എങ്ങനെ മാറുന്നു? ന്യൂക്ലിയസ് ചുറ്റുമുള്ള ഒരു ഇലക്ട്രോണിനെ വലിച്ചെടുക്കും. ഒരു പ്രോട്ടോൺ ആ ഇലക്ട്രോണുമായി ചേർന്ന് ന്യൂട്രോണായി മാറും. ഇതിനെ ഇലക്ട്രോൺ ക്യാപ്ചർ എന്ന് പറയും.",
+    "How? The nucleus pulls in one of its own electrons. A proton joins that electron and becomes a neutron. This is called electron capture.",
+    null,
+    "Step 4 · electron capture: p → n"
+   ],
+   [
+    "എൺപത് പ്രോട്ടോൺ എഴുപത്തിയൊമ്പത് ആയി. ആ നിമിഷം, മെർക്കുറി സ്വർണമായി. സ്ഥിരതയുള്ള ഗോൾഡ് നൂറ്റിത്തൊണ്ണൂറ്റിയേഴ്.",
+    "80 protons become 79. In that instant, mercury becomes gold: stable gold-197.",
+    null,
+    "80 → 79 protons = gold-197"
+   ],
+   [
+    "ഏറ്റവും വലിയ ബോണസ്? പുറത്തേക്ക് പോയ രണ്ട് ന്യൂട്രോണുകളും ട്രിറ്റിയം ഉണ്ടാക്കാൻ ഇനിയും ഉപയോഗിക്കാം. ഇന്ധനവും കിട്ടും, സ്വർണവും കിട്ടും.",
+    "The biggest bonus? The two neutrons that flew out can still make tritium. You get fuel and gold.",
+    null,
+    "Fuel + gold"
+   ]
+  ]
+ },
+ "S09": {
+  "head": [
+   "എത്ര സ്വർണം?",
+   "How much gold?"
+  ],
+  "fx": "yield",
+  "bg": [
+   "R_bars",
+   "R_vault"
+  ],
+  "s": [
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയഞ്ച് ജൂലൈയിൽ മാരത്തൺ ഫ്യൂഷനിലെ ആഡം റുട്കോവ്സ്കിയും സംഘവും ഈ ആശയം ഒരു ഗവേഷണ പ്രബന്ധമായി പ്രസിദ്ധീകരിച്ചു.",
+    "In July 2025, Adam Rutkowski and his team at Marathon Fusion published the idea as a research paper.",
+    null,
+    "Paper · July 2025"
+   ],
+   [
+    "അതിലെ കമ്പ്യൂട്ടർ സിമുലേഷനുകൾ പ്രകാരം, ഒരു ഗിഗാവാട്ട് താപോർജം ഉള്ള റിയാക്ടറിൽ നിന്ന് വർഷം ഏകദേശം രണ്ട് ടൺ സ്വർണം.",
+    "Its computer simulations say a reactor with one gigawatt of heat output could make about 2 tonnes of gold a year.",
+    null,
+    "~2 tonnes / year per GW (heat)"
+   ],
+   [
+    "വൈദ്യുതി ഉത്പാദനം കുറയാതെ, പ്ലാന്റിന്റെ വരുമാനം ഇരട്ടിയാക്കാമെന്നാണ് അവരുടെ അവകാശവാദം.",
+    "They claim it could double the plant's revenue without cutting its electricity output.",
+    null,
+    "Claim · revenue × 2"
+   ],
+   [
+    "ജർമനിയിലെ മാക്സ് പ്ലാങ്ക് ഇൻസ്റ്റിറ്റ്യൂട്ടിലെ ഫ്യൂഷൻ വിദഗ്ധൻ കാൾ ലാക്ക്നർ കണക്കാക്കിയത്, ഒരു ഗിഗാവാട്ട് വൈദ്യുത നിലയത്തിൽ നിന്ന് വർഷം ഏകദേശം അഞ്ച് ടൺ.",
+    "Karl Lackner, a fusion expert at Germany's Max Planck Institute, estimated about 5 tonnes a year from a one-gigawatt power plant.",
+    null,
+    "Max Planck estimate · ~5 t / year"
+   ],
+   [
+    "അദ്ദേഹത്തിന്റെ കണക്കിൽ, ആ സ്വർണത്തിന്റെ വില ഏകദേശം റിയാക്ടർ വിൽക്കുന്ന വൈദ്യുതിയുടെ അത്രയും വരും.",
+    "By his estimate, that gold would be worth roughly as much as all the electricity the reactor sells.",
+    null,
+    "Gold ≈ value of the electricity"
+   ],
+   [
+    "ഓർക്കുക. ഇതെല്ലാം കണക്കുകൂട്ടലുകൾ മാത്രം. ഈ പ്രബന്ധം ഇതുവരെ മറ്റ് ശാസ്ത്രജ്ഞർ പരിശോധിച്ച് അംഗീകരിച്ചിട്ടില്ല.",
+    "Remember: these are only calculations. The paper hasn't yet been peer reviewed by other scientists.",
+    null,
+    "Not peer reviewed yet"
+   ]
+  ]
+ },
+ "S10": {
+  "head": [
+   "ഒക്ടോബറിലെ വലിയ പ്രഖ്യാപനം",
+   "The big October announcement"
+  ],
+  "fx": "claim",
+  "bg": [
+   "S10A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A compact experimental neutron source machine in a modern research lab, a glowing blue-violet core inside a steel cylinder, cables and shielding blocks around it, a small sealed vial of silver liquid mercury on a sample holder in the foreground, cool blue light. Deep teal shadows and molten golden highlights, dramatic soft lighting, shallow depth of field, rich detail. No text, no letters, no numbers, no readable signs, no logos, no recognisable real people.",
+  "s": [
+   [
+    "ഇനി ഏറ്റവും പുതിയ വാർത്ത. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഒക്ടോബർ ഇരുപത്തിയൊന്നിന് മാരത്തൺ ഫ്യൂഷൻ ഒരു പ്രഖ്യാപനം നടത്തി.",
+    "Now the latest news. On 21 October 2026, Marathon Fusion made an announcement.",
+    null,
+    "21 Oct 2026"
+   ],
+   [
+    "ഫ്യൂഷൻ ന്യൂട്രോണുകൾ ഉപയോഗിച്ച് മെർക്കുറിയെ സ്ഥിരതയുള്ള സ്വർണമാക്കി എന്നും, അത് സേണിന്റെ റെക്കോർഡിനേക്കാൾ പത്ത് മടങ്ങ് വേഗത്തിലാണെന്നും.",
+    "It said fusion neutrons had turned mercury into stable gold, at ten times CERN's rate.",
+    null,
+    "Claim · 10× CERN's rate"
+   ],
+   [
+    "തെളിവായി അവർ ഗാമാ റേ സ്പെക്ട്രം എന്ന ഒരു ഗ്രാഫ് പുറത്തുവിട്ടു. മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയേഴിന്റെ വിരലടയാളം പോലെയുള്ള ഒരു സിഗ്നൽ.",
+    "As evidence, they posted a gamma-ray spectrum: a signal that works like mercury-197's fingerprint.",
+    null,
+    "Evidence · gamma-ray fingerprint"
+   ],
+   [
+    "പക്ഷേ ഈ പരീക്ഷണം നടന്നത് ഏകദേശം ഒരു കിലോവാട്ട് ഫ്യൂഷൻ ശേഷിയുള്ള ഒരു ചെറിയ യന്ത്രത്തിലാണ്. ഒരു ഗിഗാവാട്ടിന്റെ പത്ത് ലക്ഷത്തിൽ ഒരു ഭാഗം.",
+    "But the test ran on a small machine of about 1 kilowatt of fusion power: a millionth of a gigawatt.",
+    null,
+    "Device · ~1 kW (a millionth of 1 GW)"
+   ],
+   [
+    "എത്ര സ്വർണം കിട്ടി, എത്ര ശുദ്ധമാണ്, എത്ര ചെലവായി. ഇതൊന്നും കമ്പനി പറഞ്ഞിട്ടില്ല. പുറത്തുനിന്നുള്ള ആരും ഇതുവരെ ഡാറ്റ സ്വതന്ത്രമായി പരിശോധിച്ചിട്ടുമില്ല.",
+    "How much gold, how pure, at what cost: the company hasn't said. And no outside group has checked the data yet.",
+    null,
+    "Not disclosed · amount, purity, cost"
+   ],
+   [
+    "അതുകൊണ്ട് ശാസ്ത്രീയമായി ഇപ്പോൾ പറയാവുന്നത് ഇത്രമാത്രം. ആശയം സാധ്യമാണ്. പക്ഷേ വലിയ അളവിൽ ഇത് ഇനിയും തെളിയിക്കപ്പെടാനുണ്ട്.",
+    "So, scientifically, this is all we can say for now: the idea is possible, but at large scale it is still unproven.",
+    null,
+    "Possible · unproven at scale"
+   ]
+  ]
+ },
+ "S11": {
+  "head": [
+   "നാല് വലിയ കടമ്പകൾ",
+   "Four big hurdles"
+  ],
+  "fx": "hurdles",
+  "bg": [
+   "S11A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A thick lead-lined steel storage vault door slightly open, inside rows of sealed metal canisters with a faint golden glow leaking out, yellow-black hazard stripes on the floor, cold industrial light, no readable text. Deep teal shadows and molten golden highlights, dramatic soft lighting, shallow depth of field, rich detail. No text, no letters, no numbers, no readable signs, no logos, no recognisable real people.",
+  "s": [
+   [
+    "ഇനി ആരും പറയാത്ത ഭാഗം. ഈ സ്വർണ ഫാക്ടറിക്ക് മുന്നിൽ നാല് വലിയ കടമ്പകളുണ്ട്.",
+    "Now the part few people mention. This gold factory faces four big hurdles.",
+    null,
+    null
+   ],
+   [
+    "ഒന്ന്. ഫ്യൂഷൻ വൈദ്യുത നിലയങ്ങൾ തന്നെ ഇതുവരെ ഇല്ല. റിയാക്ടർ ഇല്ലെങ്കിൽ സ്വർണവുമില്ല.",
+    "One: fusion power plants don't exist yet. No reactor, no gold.",
+    null,
+    "1 · No fusion power plants yet"
+   ],
+   [
+    "രണ്ട്. മെർക്കുറിയിൽ പത്ത് ശതമാനം മാത്രമാണ് മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയെട്ട്. അതിനെ തൊണ്ണൂറ് ശതമാനത്തിലേക്ക് സമ്പുഷ്ടമാക്കണം. ആണവ നിലയത്തിനുള്ള യുറേനിയം വെറും അഞ്ച് ശതമാനം വരെയേ സമ്പുഷ്ടമാക്കാറുള്ളൂ.",
+    "Two: only 10% of mercury is mercury-198, and it must be enriched to 90%. Uranium for power reactors is enriched to only about 5%.",
+    null,
+    "2 · Enrich Hg-198: 10% → 90%"
+   ],
+   [
+    "മൂന്ന്. റിയാക്ടറിൽ മറ്റ് ഐസോടോപ്പുകളിൽ നിന്ന് കുറച്ച് റേഡിയോ ആക്ടീവ് സ്വർണവും ഉണ്ടാകും. അതുകൊണ്ട് ഈ സ്വർണം ഏകദേശം പതിനാല് മുതൽ പതിനെട്ട് വർഷം വരെ സൂക്ഷിച്ചു വെക്കേണ്ടി വരാം.",
+    "Three: the reactor also makes some radioactive gold from other isotopes, so this gold may need to be stored for about 14 to 18 years.",
+    null,
+    "3 · Store gold ~14–18 years"
+   ],
+   [
+    "അതിനു ശേഷം അതിന്റെ റേഡിയേഷൻ ഏകദേശം ഒരു വാഴപ്പഴത്തിന്റേത് പോലെ മാത്രം ആകും എന്നാണ് ലാക്ക്നർ പറയുന്നത്.",
+    "After that, Lackner says, its radiation would be about the level of a banana.",
+    null,
+    "Then ≈ a banana's radiation"
+   ],
+   [
+    "നാല്. മെർക്കുറി ഭൂമിയിൽ പരിമിതമാണ്. അത് വിഷവുമാണ്. അതിനെ റിയാക്ടറിനുള്ളിൽ സുരക്ഷിതമായി കൈകാര്യം ചെയ്യുന്നത് വലിയ എഞ്ചിനീയറിംഗ് വെല്ലുവിളിയാണ്.",
+    "Four: mercury is limited on Earth, and it's toxic. Handling it safely inside a reactor is a big engineering challenge.",
+    null,
+    "4 · Mercury is limited and toxic"
+   ]
+  ]
+ },
+ "S12": {
+  "head": [
+   "സ്വർണവില ഇടിയുമോ?",
+   "Will gold prices crash?"
+  ],
+  "fx": "supply",
+  "bg": [
+   "R_coins",
+   "R_necklace"
+  ],
+  "s": [
+   [
+    "ഇനി എല്ലാവരുടെയും ചോദ്യം. ഫാക്ടറിയിൽ സ്വർണം ഉണ്ടാക്കാൻ തുടങ്ങിയാൽ, നമ്മുടെ സ്വർണത്തിന് വില ഇല്ലാതാകുമോ?",
+    "Now everyone's question: if factories start making gold, will our gold become worthless?",
+    null,
+    null
+   ],
+   [
+    "ലോകത്ത് ഖനികളിൽ നിന്ന് വർഷം ഏകദേശം മൂവായിരം ടൺ സ്വർണം കുഴിച്ചെടുക്കുന്നുണ്ട്.",
+    "Mines around the world dig up about 3,000 tonnes of gold a year.",
+    null,
+    "Mines · ~3,000 t / year"
+   ],
+   [
+    "ലാക്ക്നറുടെ കണക്കിൽ, ഭൂമിയുടെ പുറംപാളിയിലെ ഏകദേശം ആറ് ലക്ഷം ടൺ മെർക്കുറി മുഴുവൻ ഉപയോഗിച്ചാൽ പോലും, വർഷം ഏകദേശം അറുനൂറ് ടൺ മാത്രം. ഇന്നത്തെ ഉത്പാദനത്തിന്റെ അഞ്ചിലൊന്ന്.",
+    "By Lackner's estimate, even using all of the roughly 600,000 tonnes of mercury in Earth's crust would give only about 600 tonnes a year: a fifth of today's output.",
+    null,
+    "Even all Hg · ~600 t / year"
+   ],
+   [
+    "തുടക്കത്തിൽ ലോകം സൂക്ഷിച്ചു വെച്ചിരിക്കുന്ന ഏകദേശം ഇരുപതിനായിരം ടൺ മാലിന്യ മെർക്കുറി ഉപയോഗിക്കാം. അതിൽ നിന്ന് വർഷം ഏകദേശം ഇരുപത് ടൺ സ്വർണം.",
+    "At first, the world's roughly 20,000 tonnes of stored waste mercury could be used, giving about 20 tonnes of gold a year.",
+    null,
+    "Waste mercury · ~20 t gold / year"
+   ],
+   [
+    "അതുകൊണ്ട് സ്വർണം വിലയില്ലാത്തതാകും എന്ന പേടി വേണ്ട എന്നാണ് വിദഗ്ധർ പറയുന്നത്. സ്വർണവിലയെ നിയന്ത്രിക്കുന്നത് ഇപ്പോഴും മറ്റ് പല കാര്യങ്ങളാണ്. ഇത് നിക്ഷേപ ഉപദേശമല്ല.",
+    "So experts say there's no need to fear gold becoming worthless; many other things still drive the gold price. This isn't investment advice.",
+    null,
+    "Not investment advice"
+   ],
+   [
+    "ഒരു നല്ല വശം കൂടിയുണ്ട്. വിഷമുള്ള മെർക്കുറിയെ സ്ഥിരതയുള്ള സ്വർണമാക്കുമ്പോൾ, ആ മെർക്കുറി പ്രകൃതിയിൽ നിന്ന് എന്നെന്നേക്കുമായി ഇല്ലാതാകും.",
+    "There's a bright side too: turning toxic mercury into stable gold removes that mercury from nature for good.",
+    null,
+    "Bonus · toxic mercury removed"
+   ]
+  ]
+ },
+ "S13": {
+  "head": [
+   "ചുരുക്കത്തിൽ",
+   "In short"
+  ],
+  "fx": "recap",
+  "bg": [
+   "S13A"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A single small gleaming gold bar resting on a dark glass surface beside a drop of liquid silver mercury, a faint violet plasma glow reflected in both, elegant studio product lighting, deep black background. Deep teal shadows and molten golden highlights, dramatic soft lighting, shallow depth of field, rich detail. No text, no letters, no numbers, no readable signs, no logos, no recognisable real people.",
+  "s": [
+   [
+    "ചുരുക്കത്തിൽ. സ്വർണം എന്നാൽ എഴുപത്തിയൊമ്പത് പ്രോട്ടോൺ. മെർക്കുറിയിൽ നിന്ന് ഒരു പ്രോട്ടോൺ മാറിയാൽ സ്വർണം.",
+    "In short: gold means 79 protons. Change one proton in mercury and you get gold.",
+    null,
+    "Gold = 79 protons"
+   ],
+   [
+    "ഫ്യൂഷൻ ന്യൂട്രോൺ മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയെട്ടിൽ ഇടിച്ചാൽ, മെർക്കുറി നൂറ്റിത്തൊണ്ണൂറ്റിയേഴ് ഉണ്ടാകും. ദിവസങ്ങൾക്കുള്ളിൽ അത് സ്വർണമാകും.",
+    "A fusion neutron hitting mercury-198 makes mercury-197, which becomes gold within days.",
+    null,
+    "Neutron + Hg-198 → gold"
+   ],
+   [
+    "ഇത് ഫ്യൂഷൻ നിലയങ്ങൾക്ക് വൈദ്യുതിയോടൊപ്പം ഒരു വലിയ അധിക വരുമാനമാകാം.",
+    "It could become a big extra income for fusion plants, on top of electricity.",
+    null,
+    "Extra income for fusion"
+   ],
+   [
+    "പക്ഷേ വലിയ തോതിൽ ഇത് ഇനിയും തെളിയിക്കപ്പെടാനുണ്ട്. സമ്പുഷ്ടീകരണവും, വർഷങ്ങളുടെ സംഭരണവും വലിയ കടമ്പകളാണ്.",
+    "But it's still unproven at scale, and enrichment and years of storage are big hurdles.",
+    null,
+    "Still unproven at scale"
+   ],
+   [
+    "നമ്മുടെ വീട്ടിലെ സ്വർണത്തിന് വില പോകും എന്ന പേടി ഇപ്പോൾ വേണ്ട.",
+    "No need to fear for the gold in our homes right now.",
+    null,
+    "Your gold · no need to panic"
+   ],
+   [
+    "ആൽക്കെമിസ്റ്റുകളുടെ സ്വപ്നം ഒടുവിൽ ശാസ്ത്രമായി. ഇത് സത്യമാകും എന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ? കമന്റിൽ പറയൂ. ഇതുപോലെയുള്ള വീഡിയോകൾക്കായി ചാനൽ സബ്സ്ക്രൈബ് ചെയ്യൂ.",
+    "The alchemists' dream has finally become science. Do you think it will come true? Tell us in the comments, and subscribe for more videos like this.",
+    null,
+    null
+   ]
+  ]
+ }
+}

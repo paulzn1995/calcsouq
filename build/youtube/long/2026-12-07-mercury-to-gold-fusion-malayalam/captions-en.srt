@@ -1,0 +1,343 @@
+1
+00:00:00,000 --> 00:00:06,589
+For about two thousand years, humans chased one dream: turning a cheap metal into gold.
+
+2
+00:00:06,589 --> 00:00:14,559
+Kings, mystics, and even great scientists like Isaac Newton secretly tried it. Nobody succeeded.
+
+3
+00:00:14,559 --> 00:00:24,223
+But now a small San Francisco company, Marathon Fusion, says: we turned mercury into gold, with the help of fusion.
+
+4
+00:00:24,223 --> 00:00:29,997
+They even claim a future reactor could make tonnes of gold a year.
+
+5
+00:00:29,997 --> 00:00:35,896
+Is it true? How is it even possible? And if so, will the gold in our homes lose its value?
+
+6
+00:00:35,896 --> 00:00:42,220
+By the end of this video, you'll be able to explain the science behind this magic to anyone.
+
+7
+00:00:42,733 --> 00:00:50,717
+The old alchemists' favourite metal was mercury, the flowing, silvery metal we call rasam.
+
+8
+00:00:50,717 --> 00:00:58,326
+They heated it, melted it, dissolved it in acid and mixed it with hundreds of substances. They never got gold.
+
+9
+00:00:58,326 --> 00:01:07,869
+To see why, we have to go inside an atom. At the centre of every atom is a tiny core, the nucleus. Electrons whirl around it.
+
+10
+00:01:07,869 --> 00:01:12,111
+Inside the nucleus are two kinds of particles: protons and neutrons.
+
+11
+00:01:12,111 --> 00:01:19,159
+Chemistry, like fire and acid, only touches the electrons. It never even reaches the nucleus.
+
+12
+00:01:19,159 --> 00:01:23,513
+For a thousand years, the alchemists were knocking on the wrong door.
+
+13
+00:01:24,000 --> 00:01:30,499
+One single thing decides which element something is: the number of protons in its nucleus.
+
+14
+00:01:30,499 --> 00:01:36,933
+If it has 79 protons, it is gold. Wherever it came from, however it was made.
+
+15
+00:01:36,933 --> 00:01:43,173
+Now look right next to gold on the periodic table: 80 protons. That is mercury.
+
+16
+00:01:43,173 --> 00:01:50,322
+To the left, 78: platinum. A little further, 82: lead, the alchemists' dream metal.
+
+17
+00:01:50,322 --> 00:01:55,066
+So the distance between mercury and gold is just one proton.
+
+18
+00:01:55,066 --> 00:02:03,100
+Change that one proton and mercury becomes gold. But to touch the nucleus, you don't need fire. You need nuclear power.
+
+19
+00:02:03,600 --> 00:02:10,533
+Now a curious question: how did gold, with its 79 protons, first reach Earth?
+
+20
+00:02:10,533 --> 00:02:14,000
+The answer isn't on Earth. It's in space.
+
+21
+00:02:14,000 --> 00:02:29,760
+Neutron stars are the super-dense cores of dead stars. When two of them collide, they unleash a storm of neutrons. Atoms swallow those neutrons and grow into heavy elements like gold.
+
+22
+00:02:29,760 --> 00:02:42,560
+In 2017, scientists saw such a collision directly for the first time, 130 million light years away. Its light carried signs of freshly made heavy elements.
+
+23
+00:02:42,560 --> 00:02:48,560
+The gold ring on your finger was probably born in a crash like this, before Earth even existed.
+
+24
+00:02:48,560 --> 00:02:55,020
+Nature's tool for making gold is also the neutron. Keep that in mind.
+
+25
+00:02:55,533 --> 00:03:02,964
+Now a small twist. Atoms of the same element always have the same protons, but the number of neutrons can vary.
+
+26
+00:03:02,964 --> 00:03:10,024
+These variants are called isotopes. The number in an isotope's name is protons plus neutrons.
+
+27
+00:03:10,024 --> 00:03:18,199
+Nature has only one stable kind of gold: gold-197. 79 protons, 118 neutrons.
+
+28
+00:03:18,199 --> 00:03:27,984
+Mercury has seven stable isotopes. One of them is our hero: mercury-198. 80 protons, 118 neutrons.
+
+29
+00:03:27,984 --> 00:03:33,124
+Did you notice? Both have 118 neutrons. The only difference is one proton.
+
+30
+00:03:33,124 --> 00:03:42,713
+But there's a catch. Only about 10% of the world's mercury is mercury-198. Remember this; it matters later.
+
+31
+00:03:43,200 --> 00:03:48,205
+In truth, humans learned to turn one element into another more than a hundred years ago.
+
+32
+00:03:48,205 --> 00:03:56,265
+In 1919, Ernest Rutherford turned nitrogen into oxygen: the world's first artificial transmutation.
+
+33
+00:03:56,265 --> 00:04:07,185
+In 1941, Harvard scientists made gold from mercury using neutrons, but it was radioactive gold.
+
+34
+00:04:07,185 --> 00:04:14,140
+In 1980, Glenn Seaborg's team made a tiny amount of gold from bismuth.
+
+35
+00:04:14,140 --> 00:04:24,215
+In 2025, at CERN's Large Hadron Collider, scientists found that 86 billion gold nuclei had formed in lead collisions.
+
+36
+00:04:24,215 --> 00:04:34,680
+Sounds huge. But in four years, the total was 29 picograms: 29 trillionths of a gram. You can't even see it.
+
+37
+00:04:34,680 --> 00:04:40,700
+So gold can be made. The real question is: can it be made in large amounts, at a profit?
+
+38
+00:04:41,200 --> 00:04:46,505
+This is where fusion enters the story. Do you know how the Sun shines?
+
+39
+00:04:46,505 --> 00:04:54,529
+Inside the Sun, small atoms smash together and merge into one, releasing huge energy. That is nuclear fusion.
+
+40
+00:04:54,529 --> 00:05:01,558
+On Earth, scientists use two forms of hydrogen: deuterium and tritium.
+
+41
+00:05:01,558 --> 00:05:10,775
+When they merge, they make a helium atom and a very fast neutron, a bullet carrying 14 MeV of energy.
+
+42
+00:05:10,775 --> 00:05:22,314
+The plasma must be heated to around 150 million degrees, many times hotter than the Sun's core. It's held in a doughnut-shaped magnetic cage called a tokamak.
+
+43
+00:05:22,314 --> 00:05:26,460
+Remember: the real hero of this story is that fast neutron.
+
+44
+00:05:26,967 --> 00:05:36,003
+Fusion has been called the energy of the future for decades. But even today, no commercial fusion power plant runs anywhere in the world.
+
+45
+00:05:36,003 --> 00:05:42,574
+One reason is cost. After building such a huge machine, making a profit from selling electricity alone isn't easy.
+
+46
+00:05:42,574 --> 00:05:52,241
+Now look at the reactor's wall. The wall the neutrons crash into is called the blanket; it wraps around the reactor like a quilt.
+
+47
+00:05:52,241 --> 00:06:00,139
+When neutrons hit lithium in the blanket, new tritium forms. So the reactor makes its own fuel.
+
+48
+00:06:00,139 --> 00:06:10,502
+But there aren't enough neutrons for this. So the blanket gets a neutron multiplier, like lead: one neutron in, two neutrons out.
+
+49
+00:06:10,502 --> 00:06:15,667
+Here's Marathon Fusion's clever idea: what if that multiplier also made gold?
+
+50
+00:06:16,167 --> 00:06:22,307
+Use mercury-198 as the multiplier instead of lead. Now let's watch in slow motion.
+
+51
+00:06:22,307 --> 00:06:29,650
+A 14 MeV neutron slams into a mercury-198 nucleus.
+
+52
+00:06:29,650 --> 00:06:38,575
+The impact knocks one more neutron out. One came in, two leave. This is called an (n,2n) reaction.
+
+53
+00:06:38,575 --> 00:06:47,754
+What's left is mercury-197, an unstable isotope. In about 64 hours, half of it changes.
+
+54
+00:06:47,754 --> 00:06:58,578
+How? The nucleus pulls in one of its own electrons. A proton joins that electron and becomes a neutron. This is called electron capture.
+
+55
+00:06:58,578 --> 00:07:05,541
+80 protons become 79. In that instant, mercury becomes gold: stable gold-197.
+
+56
+00:07:05,541 --> 00:07:14,387
+The biggest bonus? The two neutrons that flew out can still make tritium. You get fuel and gold.
+
+57
+00:07:14,900 --> 00:07:22,638
+In July 2025, Adam Rutkowski and his team at Marathon Fusion published the idea as a research paper.
+
+58
+00:07:22,638 --> 00:07:29,584
+Its computer simulations say a reactor with one gigawatt of heat output could make about 2 tonnes of gold a year.
+
+59
+00:07:29,584 --> 00:07:34,885
+They claim it could double the plant's revenue without cutting its electricity output.
+
+60
+00:07:34,885 --> 00:07:44,147
+Karl Lackner, a fusion expert at Germany's Max Planck Institute, estimated about 5 tonnes a year from a one-gigawatt power plant.
+
+61
+00:07:44,147 --> 00:07:50,118
+By his estimate, that gold would be worth roughly as much as all the electricity the reactor sells.
+
+62
+00:07:50,118 --> 00:07:57,120
+Remember: these are only calculations. The paper hasn't yet been peer reviewed by other scientists.
+
+63
+00:07:57,633 --> 00:08:04,521
+Now the latest news. On 21 October 2026, Marathon Fusion made an announcement.
+
+64
+00:08:04,521 --> 00:08:12,668
+It said fusion neutrons had turned mercury into stable gold, at ten times CERN's rate.
+
+65
+00:08:12,668 --> 00:08:20,574
+As evidence, they posted a gamma-ray spectrum: a signal that works like mercury-197's fingerprint.
+
+66
+00:08:20,574 --> 00:08:28,661
+But the test ran on a small machine of about 1 kilowatt of fusion power: a millionth of a gigawatt.
+
+67
+00:08:28,661 --> 00:08:37,765
+How much gold, how pure, at what cost: the company hasn't said. And no outside group has checked the data yet.
+
+68
+00:08:37,765 --> 00:08:45,373
+So, scientifically, this is all we can say for now: the idea is possible, but at large scale it is still unproven.
+
+69
+00:08:45,867 --> 00:08:50,950
+Now the part few people mention. This gold factory faces four big hurdles.
+
+70
+00:08:50,950 --> 00:08:56,644
+One: fusion power plants don't exist yet. No reactor, no gold.
+
+71
+00:08:56,644 --> 00:09:10,268
+Two: only 10% of mercury is mercury-198, and it must be enriched to 90%. Uranium for power reactors is enriched to only about 5%.
+
+72
+00:09:10,268 --> 00:09:22,061
+Three: the reactor also makes some radioactive gold from other isotopes, so this gold may need to be stored for about 14 to 18 years.
+
+73
+00:09:22,061 --> 00:09:28,975
+After that, Lackner says, its radiation would be about the level of a banana.
+
+74
+00:09:28,975 --> 00:09:38,967
+Four: mercury is limited on Earth, and it's toxic. Handling it safely inside a reactor is a big engineering challenge.
+
+75
+00:09:39,467 --> 00:09:46,131
+Now everyone's question: if factories start making gold, will our gold become worthless?
+
+76
+00:09:46,131 --> 00:09:51,130
+Mines around the world dig up about 3,000 tonnes of gold a year.
+
+77
+00:09:51,130 --> 00:10:01,895
+By Lackner's estimate, even using all of the roughly 600,000 tonnes of mercury in Earth's crust would give only about 600 tonnes a year: a fifth of today's output.
+
+78
+00:10:01,895 --> 00:10:10,867
+At first, the world's roughly 20,000 tonnes of stored waste mercury could be used, giving about 20 tonnes of gold a year.
+
+79
+00:10:10,867 --> 00:10:21,312
+So experts say there's no need to fear gold becoming worthless; many other things still drive the gold price. This isn't investment advice.
+
+80
+00:10:21,312 --> 00:10:30,327
+There's a bright side too: turning toxic mercury into stable gold removes that mercury from nature for good.
+
+81
+00:10:30,833 --> 00:10:37,403
+In short: gold means 79 protons. Change one proton in mercury and you get gold.
+
+82
+00:10:37,403 --> 00:10:46,163
+A fusion neutron hitting mercury-198 makes mercury-197, which becomes gold within days.
+
+83
+00:10:46,163 --> 00:10:50,418
+It could become a big extra income for fusion plants, on top of electricity.
+
+84
+00:10:50,418 --> 00:10:56,987
+But it's still unproven at scale, and enrichment and years of storage are big hurdles.
+
+85
+00:10:56,987 --> 00:11:00,929
+No need to fear for the gold in our homes right now.
+
+86
+00:11:00,929 --> 00:11:11,053
+The alchemists' dream has finally become science. Do you think it will come true? Tell us in the comments, and subscribe for more videos like this.
