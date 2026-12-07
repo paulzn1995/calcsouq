@@ -19,6 +19,7 @@ SC = json.load(open(os.path.join(FOLDER, "scenes.json")))
 ORDER = list(SC.keys())
 AUDIO = json.load(open(os.path.join(FOLDER, "audio.json")))
 PAD = 0.8
+CLEAN = os.environ.get("HG_CLEAN") == "1"
 GOLD = (245, 195, 60); WHITE = (255, 255, 255); RED = (232, 72, 64); AMBER = (245, 160, 40); GREEN = (60, 200, 130)
 TEAL = (40, 190, 200); INKD = (8, 14, 20); SOFT = (205, 215, 220); SILVER = (190, 200, 212); VIOLET = (170, 110, 255)
 PROTON = (236, 84, 72); NEUTRON = (120, 150, 190)
@@ -250,7 +251,7 @@ def fx_table(lay, d, s, t, a, p):
             d = ImageDraw.Draw(lay)
         tile(d, x, yb, w, h, z, sym if not (sym == "Hg" and qm > .5) else "Au", nm if not (sym == "Hg" and qm > .5) else "Gold!", col, aa, hi, fg)
     d = ImageDraw.Draw(lay)
-    label(d, W / 2, 200, "THE NUMBER OF PROTONS DECIDES THE ELEMENT", F("k", 38), GOLD, int(a * ease(seg(t, .5, 1.3))))
+    if not CLEAN: label(d, W / 2, 200, "THE NUMBER OF PROTONS DECIDES THE ELEMENT", F("k", 38), GOLD, int(a * ease(seg(t, .5, 1.3))))
     if qarr > 0:
         xa = x0 + 4 * (w + gap) + w / 2; xb = x0 + 3 * (w + gap) + w / 2; yy = y0 + h + 70
         d.arc((xb, yy - 70, xa, yy + 70), 0, 180, fill=GOLD + (int(a * qarr),), width=8)
@@ -709,13 +710,14 @@ def frame(s, t):
     if t > dur - .35 and i < len(ORDER) - 1: im = Image.blend(im, Image.new("RGB", (W, H)), ease(seg(t, dur - .35, dur)) * .7)
     if i > 0 and t < .35: im = Image.blend(Image.new("RGB", (W, H)), im, .3 + .7 * ease(t / .35))
     im = im.convert("RGB")
-    chapter(im, s, t)
+    if not CLEAN: chapter(im, s, t)
     fx = SC[s].get("fx")
     if fx in FX:
         p = ease(seg(t, .6, 1.3)) * (1 - ease(seg(t, L(s) - .5, L(s))))
         if p > .02:
             lay = layer(); d = ImageDraw.Draw(lay); FX[fx](lay, d, s, t, int(255 * p), p); im.paste(lay, (0, 0), lay)
     if fx == "recap": recap(im, s, t)
+    if CLEAN: return im
     card(im, s, t); subtitle(im, s, t)
     d = ImageDraw.Draw(im); d.text((W - 60, 1062), "CalcSouq", font=F("b", 22), fill=(220, 220, 225), anchor="rm")
     return im
