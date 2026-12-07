@@ -252,6 +252,11 @@ Rule: every long YouTube video gets a 20–25 s vertical teaser reel (reading pa
 | 2026-11-26 | 20:30 | reel | no | 1500 | cinematic | 2026-11-25-gold-loan-danger-ml-teaser.mp4 | /gold-price-calculator/ | approved (quality re-render 25 Nov EOD: file had no audio track; added soundtrack, hook line fully visible on frame 1, stronger top scrim, 44 px footnote; same facts and caption) |
 | 2026-12-01 | 16:45 IST | reel | no | 800 | cinematic | 2026-12-01-print-money-ml-teaser.mp4 | /compound-interest-calculator/ | posted 1 Dec 16:55 IST (Paulson asked 16:35) · media 17902499781611168 |
 | 2026-12-01 | 16:45 IST | story | no | - | - | 2026-12-01-print-money-story.jpg | / | posted 1 Dec 16:55 IST (Paulson asked 16:35) · media 17897609199436945 |
+| 2026-12-07 | 20:15 IST | reel | no | - | cinematic | 2026-12-07-gold-lab-made-reel.mp4 | / | posted 7 Dec (Paulson asked 19:53) · media 17971647618213937 |
+| 2026-12-07 | 20:15 IST | reel | no | - | cinematic | 2026-12-07-gold-older-than-earth-reel.mp4 | / | posted 7 Dec (Paulson asked 19:53) · media 18035085587919227 |
+| 2026-12-07 | 20:15 IST | reel | no | - | cinematic | 2026-12-07-gold-one-proton-reel.mp4 | / | posted 7 Dec (Paulson asked 19:53) · media 17896719252621979 |
+| 2026-12-07 | 20:15 IST | story | no | - | - | 2026-12-07-gold-lab-made-story.jpg | / | posted 7 Dec · media 18126465808941528 |
+| 2026-12-07 | 20:15 IST | story | no | - | - | 2026-12-07-gold-quiz-story.jpg | / | posted 7 Dec · media 18113496365261462 |
 
 [2026-11-22 17:30]
 ```
