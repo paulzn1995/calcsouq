@@ -258,8 +258,8 @@ Rule: every long YouTube video gets a 20–25 s vertical teaser reel (reading pa
 | 2026-12-07 | 20:15 IST | reel | no | - | cinematic | 2026-12-07-gold-one-proton-reel.mp4 | / | posted 7 Dec (Paulson asked 19:53) · media 17896719252621979 |
 | 2026-12-07 | 20:15 IST | story | no | - | - | 2026-12-07-gold-lab-made-story.jpg | / | posted 7 Dec · media 18126465808941528 |
 | 2026-12-07 | 20:15 IST | story | no | - | - | 2026-12-07-gold-quiz-story.jpg | / | posted 7 Dec · media 18113496365261462 |
-| 2026-12-09 | 18:00 IST | reel | no | 1500 | cinematic | 2026-12-08-temple-ml-teaser.mp4 | / | approved (YouTube teaser rule; post only after Paulson confirms the Temple video is live on YouTube) |
-| 2026-12-09 | 18:00 IST | story | no | - | - | 2026-12-08-temple-story.jpg | / | approved (same condition) |
+| 2026-12-08 | 19:50 IST | reel | no | 1500 | cinematic | 2026-12-08-temple-ml-teaser.mp4 | / | posted 8 Dec 19:50 IST (Paulson asked 18:19 Dubai) · media 18028581086926505 |
+| 2026-12-08 | 19:50 IST | story | no | - | - | 2026-12-08-temple-story.jpg | / | posted 8 Dec 19:50 IST (Paulson asked) · media 17964517362258628 |
 | 2026-12-09 | 20:30 IST | reel | no | 1500 | cinematic | 2026-12-08-whoop-vs-temple-ml-teaser.mp4 | / | approved (YouTube teaser rule; post only after Paulson confirms the WHOOP vs Temple video is live) |
 | 2026-12-09 | 20:30 IST | story | no | - | - | 2026-12-08-whoop-vs-temple-story.jpg | / | approved (same condition) |
 
