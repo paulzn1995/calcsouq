@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:07,733
+Two devices. Neither has a screen. Both watch your body around the clock.
+
+2
+00:00:07,733 --> 00:00:15,136
+One sits on the wrist: WHOOP, from the US. In India it starts at 21,990 rupees.
+
+3
+00:00:15,136 --> 00:00:23,120
+The other sits on the side of the head: Deepinder Goyal's Temple, at 85,000 rupees.
+
+4
+00:00:23,120 --> 00:00:31,500
+Which is better? Which has more evidence? Which costs more over three years? Let's find out in five minutes.
+
+5
+00:00:32,300 --> 00:00:41,287
+First, WHOOP. A Boston company. Reports say many athletes wear it, from Cristiano Ronaldo to Virat Kohli.
+
+6
+00:00:41,287 --> 00:00:49,633
+The latest model, WHOOP 5.0, launched in May 2025, with more than 14 days of battery per charge.
+
+7
+00:00:49,633 --> 00:01:02,913
+No screen. Instead the app gives three main scores: Sleep, Strain and Recovery, which hints how hard you can train today.
+
+8
+00:01:02,913 --> 00:01:09,020
+In September 2026, WHOOP officially arrived in India. So you can buy it today.
+
+9
+00:01:09,020 --> 00:01:14,440
+Temple? Pre-order only for now. Delivery in early 2027.
+
+10
+00:01:15,233 --> 00:01:21,793
+Both use the same basic idea: shine light into the skin, and measure the light the blood sends back.
+
+11
+00:01:21,793 --> 00:01:28,220
+WHOOP does it at the wrist: heart rate, HRV, sleep and skin temperature.
+
+12
+00:01:28,220 --> 00:01:40,380
+Temple does it at the temple. Its special feature is BrainFlow, a marker of change in brain blood volume. It now also tracks heart rate, HRV, sleep and VO2 max.
+
+13
+00:01:40,380 --> 00:01:50,034
+Temple also has a voice AI. No microphone: it hears only your voice, through vibrations in the skull. Goyal calls it roomdeaf AI.
+
+14
+00:01:50,034 --> 00:01:57,053
+WHOOP's top plan adds heart features like ECG, but that plan has no price on the Indian website.
+
+15
+00:01:57,867 --> 00:02:01,308
+Now the biggest difference: how you pay.
+
+16
+00:02:01,308 --> 00:02:15,309
+WHOOP is a subscription. The band comes with it, but the membership renews every year. In India, One costs 21,990 rupees a year, and Peak 28,990.
+
+17
+00:02:15,309 --> 00:02:21,389
+Temple is a one-time 85,000 rupees, with lifetime software. No subscription.
+
+18
+00:02:21,389 --> 00:02:32,536
+Look at three years. If prices stay the same, WHOOP One comes to about 66,000 rupees and Peak about 87,000, almost the same as Temple.
+
+19
+00:02:32,536 --> 00:02:39,287
+One difference: you can try WHOOP for a year and stop if you don't like it. With Temple, you pay everything up front.
+
+20
+00:02:40,100 --> 00:02:44,793
+Now the science. Evidence matters more than price.
+
+21
+00:02:44,793 --> 00:02:57,600
+WHOOP's heart rate and sleep have been tested by outside researchers for years: against lab sleep tests at the University of Arizona, and against ECG in a study in Australia.
+
+22
+00:02:57,600 --> 00:03:06,260
+But it's not perfect. One review says sleep stages and HRV still have room to improve.
+
+23
+00:03:06,260 --> 00:03:15,273
+Temple so far has one company-run study: 60 people, with Goyal among the authors. Independent checks are still to come.
+
+24
+00:03:15,273 --> 00:03:26,000
+So for heart rate and sleep, WHOOP has more evidence today. Temple's headline claim, brain blood flow, is still new science.
+
+25
+00:03:26,800 --> 00:03:33,520
+Neither is a medical device. Both are wellness devices. Don't use them to diagnose disease.
+
+26
+00:03:33,520 --> 00:03:43,301
+This line has caught WHOOP too. In July 2025, the US FDA sent WHOOP a warning letter over its blood pressure feature.
+
+27
+00:03:43,301 --> 00:03:49,494
+WHOOP changed the feature, and in June 2026 the FDA closed the matter.
+
+28
+00:03:49,494 --> 00:03:56,300
+Doctors raise the same worry about Temple: that people will read health numbers as medical advice.
+
+29
+00:03:57,100 --> 00:04:02,780
+So which should you buy? That's your call. But here's a simple guide.
+
+30
+00:04:02,780 --> 00:04:10,300
+If you want to track sleep, training and recovery, buy today, and want more evidence, WHOOP is the safer pick.
+
+31
+00:04:10,300 --> 00:04:21,181
+If you love trying new tech first, you're curious about brain data, 85,000 rupees isn't a worry and you can wait, Temple could be fun.
+
+32
+00:04:21,181 --> 00:04:27,021
+Either way, remember: neither replaces a doctor. If you have a health problem, see a doctor first.
+
+33
+00:04:27,021 --> 00:04:31,960
+Which would you pick: WHOOP, Temple, or neither? Tell us in the comments.
+
+34
+00:04:32,767 --> 00:04:39,249
+If you liked this video, give it a like, and share it with friends who love tech and health.
+
+35
+00:04:39,249 --> 00:04:46,385
+For more unique explainers and fresh updates like this, subscribe to the channel, and don't forget the bell icon.
+
+36
+00:04:46,385 --> 00:04:53,164
+And follow our Instagram page, calcsouq, for big ideas in short reels every day.
+
+37
+00:04:53,164 --> 00:04:55,307
+See you in the next video. Thank you.

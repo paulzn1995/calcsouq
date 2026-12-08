@@ -260,6 +260,8 @@ Rule: every long YouTube video gets a 20–25 s vertical teaser reel (reading pa
 | 2026-12-07 | 20:15 IST | story | no | - | - | 2026-12-07-gold-quiz-story.jpg | / | posted 7 Dec · media 18113496365261462 |
 | 2026-12-09 | 18:00 IST | reel | no | 1500 | cinematic | 2026-12-08-temple-ml-teaser.mp4 | / | approved (YouTube teaser rule; post only after Paulson confirms the Temple video is live on YouTube) |
 | 2026-12-09 | 18:00 IST | story | no | - | - | 2026-12-08-temple-story.jpg | / | approved (same condition) |
+| 2026-12-09 | 20:30 IST | reel | no | 1500 | cinematic | 2026-12-08-whoop-vs-temple-ml-teaser.mp4 | / | approved (YouTube teaser rule; post only after Paulson confirms the WHOOP vs Temple video is live) |
+| 2026-12-09 | 20:30 IST | story | no | - | - | 2026-12-08-whoop-vs-temple-story.jpg | / | approved (same condition) |
 
 [2026-11-22 17:30]
 ```
@@ -900,4 +902,22 @@ Would you wear it, or wait for independent tests? Tell us below 👇
 
 Sources: company preprint (Sept 2026), Business Today, TechCrunch. Education only, not medical advice.
 #Temple #DeepinderGoyal #Wearables #MalayalamTech #CalcSouq
+```
+
+[2026-12-09 reel · WHOOP vs Temple teaser]
+```
+വൂപ്പ് vs ടെമ്പിൾ: ഏത് വാങ്ങും? ⌚🧠
+WHOOP on the wrist or Deepinder Goyal's Temple on the head?
+
+💳 WHOOP: ₹21,990 a year (One) · Temple: ₹85,000 once
+📊 3 years of WHOOP Peak ≈ ₹87,000 ≈ one Temple (at today's prices)
+🔬 Who has the evidence? We compare in 5 minutes.
+
+Full Malayalam video on YouTube: link in bio (youtube.com/@calcsouq).
+
+WHOOP, Temple or neither? Tell us below 👇
+കൂടുതൽ അറിയാൻ ചാനൽ സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+
+Prices: whoop.in and Temple pre-order price, 8 Dec 2026. Education only, not medical or financial advice.
+#WHOOP #Temple #Wearables #MalayalamTech #CalcSouq
 ```
