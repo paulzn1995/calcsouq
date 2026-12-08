@@ -139,3 +139,6 @@ Goal: each long video gets 3–5 short cinematic 3D clips that make it feel prem
 - Change the accent colour every video (yellow, teal, orange, lime, sky blue…); keep red only when the story is a crash.
 - The sandbox cannot download ElevenLabs files; `creative_get_generations` saves a 768x432 preview into the tool-results folder, which is the background file to use (`--shift 0.2` slides the subject right so the text sits over sky).
 - Example: youtube/long/2026-11-23-emi-rbi-malayalam/thumbnail.jpg
+
+## Ending
+Follow build/youtube/GROWTH_PLAN.md "## Ending (every video)": a 20–25 s Malayalam subscribe + Instagram @calcsouq follow scene and a ≥12 s end card in every long video.

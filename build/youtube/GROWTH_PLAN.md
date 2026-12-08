@@ -1,8 +1,6 @@
 # YouTube growth plan (set 22 Nov 2026)
 
-> **CREDIT-SAVING MODE (Paulson, 23 Nov 2026) — in force until he says otherwise or ElevenLabs credits are back above 12,000:**
-> - Long-video agent: do NOT generate anything in ElevenLabs. Only research the topic, write the script, thumbnail and upload pack, save them, and tell Paulson it is ready to produce when credits return.
-> - Shorts agent: 3 Shorts a day on the top world news worth watching (no narration, no credits) — this is the channel's main output for now.
+> **8 Dec 2026 (Paulson): all agents are back on. ElevenLabs credits were topped up, so long videos are produced again (still check credits first). Paulson's aim: make this the top informative Malayalam channel — more subscribers here and more followers on Instagram @calcsouq. Follow "## Ending (every video)" below in every long video and Short.**
 
 **Goal (Paulson):** 4,000 public watch hours + 1,000 subscribers in 1–3 months, so the channel can join the YouTube Partner Programme. Every YouTube/Instagram agent reads this file first.
 
@@ -52,3 +50,13 @@ The Malayalam video got about 15× the views. English money explainers compete w
 - Upload the long video the same day it is delivered, before 18:00 Dubai.
 - Reply to every comment in the first 2 hours (YouTube rewards early engagement).
 - Share each Malayalam video once in his own WhatsApp groups and family groups (his choice, from his own phone; agents never post in groups or forums).
+
+## Ending (every video) — Paulson, 8 Dec 2026
+Every long video ends with a clear, warm call to subscribe and follow, spoken AND on screen:
+- **Last narrated scene (about 20–25 s), Malayalam,** in this spirit (vary the wording a little each time, keep it natural):
+  "ഇതുപോലെയുള്ള വ്യത്യസ്തമായ വിവരങ്ങൾക്കും പുതിയ അപ്ഡേറ്റുകൾക്കും ഈ ചാനൽ സബ്സ്ക്രൈബ് ചെയ്യൂ, ബെൽ ഐക്കൺ അമർത്തൂ. ഞങ്ങളുടെ ഇൻസ്റ്റാഗ്രാം പേജ് കാൽക്സൂക്ക് ഫോളോ ചെയ്യൂ. വീഡിയോ ഇഷ്ടപ്പെട്ടെങ്കിൽ ലൈക്ക് ചെയ്ത് കൂട്ടുകാർക്ക് ഷെയർ ചെയ്യൂ. അടുത്ത വീഡിയോയിൽ കാണാം."
+  Before it, one line asking a comment question about the topic.
+- **End card on screen (hold ≥ 12 s, so YouTube end-screen elements fit):** big "SUBSCRIBE ചെയ്യൂ" button, a bell, "Instagram: @calcsouq", "calcsouq.com", leave the right half calm for the end-screen video tile.
+- **Shorts and Instagram reels:** end card "കൂടുതൽ അറിയാൻ ചാനൽ സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ" (≥ 3 s, readable).
+- **Descriptions and pinned comments:** add "🔔 Subscribe for more Malayalam explainers · Instagram: https://www.instagram.com/calcsouq/".
+- Never promise rewards for subscribing, never use fake urgency.
