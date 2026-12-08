@@ -1,0 +1,910 @@
+{
+ "S01": {
+  "head": [
+   "തലയിലെ ആ സ്വർണ കല്ല്",
+   "The gold pebble on his head"
+  ],
+  "fx": "hook",
+  "bg": [
+   "S01A",
+   "S01B"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. Extreme close-up of the side of a man's head near the temple, a tiny smooth gold pebble-shaped sensor stuck to the skin between the eye and the ear, studio podcast lights glowing behind, the face itself cropped out of frame. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "B": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A dark podcast studio at night, two microphones on boom arms and two empty leather chairs, warm practical lamps, one small gold pebble-shaped gadget resting on the table in sharp focus. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ജനുവരി മൂന്ന്. ഒരു പോഡ്കാസ്റ്റ് വീഡിയോ പുറത്തുവരുന്നു. പക്ഷേ ആളുകൾ സംസാരിച്ചത് അതിലെ വർത്തമാനമല്ല.",
+    "3 January 2026. A podcast episode goes live. But people weren't talking about the conversation.",
+    null,
+    "3 Jan 2026 · the podcast"
+   ],
+   [
+    "അതിഥിയുടെ തലയുടെ വശത്ത്, കണ്ണിനും ചെവിക്കും ഇടയിൽ, ഒട്ടിച്ചുവെച്ച ഒരു ചെറിയ ലോഹക്കഷണം.",
+    "On the side of the guest's head, between the eye and the ear, a tiny piece of metal was stuck on.",
+    null,
+    null
+   ],
+   [
+    "ആ അതിഥി സൊമാറ്റോയുടെ സ്ഥാപകൻ ദീപീന്ദർ ഗോയൽ ആയിരുന്നു. ആ ചെറിയ ഉപകരണത്തിന്റെ പേര് ടെമ്പിൾ.",
+    "The guest was Zomato's founder, Deepinder Goyal. The little device was called Temple.",
+    null,
+    "Deepinder Goyal · Temple"
+   ],
+   [
+    "ഇന്ന് അതിന്റെ വില എൺപത്തിയയ്യായിരം രൂപ. തലച്ചോറിലേക്കുള്ള രക്തയോട്ടം അളക്കും എന്ന് കമ്പനി പറയുന്നു. മനുഷ്യരാശിയുടെ അവസാനത്തെ പേഴ്സണൽ ഡിവൈസ് എന്നാണ് ഗോയൽ ഇപ്പോൾ അതിനെ വിളിക്കുന്നത്.",
+    "Today it costs 85,000 rupees. The company says it tracks blood flow to the brain. Goyal now calls it humanity's last personal device.",
+    null,
+    "₹85,000 · 'humanity's last personal device'"
+   ],
+   [
+    "പക്ഷേ ഒരു കൂട്ടം ഡോക്ടർമാർ അതിനെ വിളിച്ചത് പണക്കാരുടെ ഫാൻസി കളിപ്പാട്ടം എന്നാണ്.",
+    "But a group of doctors called it a fancy toy for the rich.",
+    null,
+    "Doctors: 'fancy toy'"
+   ],
+   [
+    "ഇത് ഭാവിയുടെ ഉപകരണമോ, അതോ വെറും ഹൈപ്പോ? ഇത് എങ്ങനെ പ്രവർത്തിക്കുന്നു? ശാസ്ത്രം എന്ത് പറയുന്നു? എല്ലാം ഈ വീഡിയോയിൽ, ലളിതമായി.",
+    "Is it the future, or just hype? How does it work? What does the science say? Everything, simply, in this video.",
+    null,
+    null
+   ]
+  ]
+ },
+ "S02": {
+  "head": [
+   "ആരാണ് ദീപീന്ദർ ഗോയൽ?",
+   "Who is Deepinder Goyal?"
+  ],
+  "fx": "bio",
+  "bg": [
+   "S02A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A busy Indian city street at dusk seen from above, food delivery riders on scooters with insulated boxes weaving through traffic, glowing shop lights, motion blur, no logos on the boxes. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "ഓൺലൈനിൽ ഭക്ഷണം ഓർഡർ ചെയ്യുന്ന മിക്ക ഇന്ത്യക്കാർക്കും ഈ പേര് അറിയാം. സൊമാറ്റോയുടെ സഹസ്ഥാപകൻ.",
+    "Most Indians who order food online know the name: the co-founder of Zomato.",
+    null,
+    "Co-founder · Zomato"
+   ],
+   [
+    "സൊമാറ്റോയും ബ്ലിങ്കിറ്റും ഉൾപ്പെടുന്ന മാതൃകമ്പനിയുടെ പേര് എറ്റേണൽ. അതിന്റെ സി ഇ ഒ ആയിരുന്നു ഗോയൽ.",
+    "Zomato and Blinkit sit under a parent company called Eternal. Goyal was its CEO.",
+    null,
+    "CEO · Eternal"
+   ],
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ജനുവരിയിൽ അദ്ദേഹം ആ സ്ഥാനം ഒഴിഞ്ഞു. ബ്ലിങ്കിറ്റിനെ നയിക്കുന്ന അൽബീന്ദർ ധിൻഡ്സ പുതിയ സി ഇ ഒ ആയി.",
+    "In January 2026 he stepped down. Albinder Dhindsa, who runs Blinkit, became the new CEO.",
+    null,
+    "Jan 2026 · steps down as CEO"
+   ],
+   [
+    "എന്തിന്? കൂടുതൽ റിസ്കുള്ള പരീക്ഷണങ്ങൾക്കും ഗവേഷണത്തിനും സമയം കൊടുക്കാൻ എന്നാണ് അദ്ദേഹം പറഞ്ഞത്.",
+    "Why? To spend his time on higher-risk exploration and experiments, he said.",
+    null,
+    null
+   ],
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയഞ്ച് ഒക്ടോബറിൽ, മനുഷ്യന്റെ ആയുസ്സ് കൂട്ടാനുള്ള വഴികൾ പഠിക്കുന്ന കണ്ടിന്യൂ റിസർച്ച് എന്ന ലാബിൽ സ്വന്തം പണമായി രണ്ടര കോടി ഡോളർ വെച്ചു. ലാറ്റ് എയ്റോസ്പേസ് എന്ന വ്യോമയാന സ്റ്റാർട്ടപ്പും തുടങ്ങി.",
+    "In October 2025 he put 25 million dollars of his own money into Continue Research, a lab studying how to extend human lifespan. He also co-founded an aviation startup, LAT Aerospace.",
+    null,
+    "Continue Research · $25M"
+   ],
+   [
+    "ഈ യാത്രയിലെ ഏറ്റവും വിവാദമായ അധ്യായമാണ് ടെമ്പിൾ. അതിന്റെ തുടക്കം ഒരു വിചിത്രമായ ആശയത്തിൽ നിന്നാണ്.",
+    "The most controversial chapter of this journey is Temple. And it started with a strange idea.",
+    null,
+    null
+   ]
+  ]
+ },
+ "S03": {
+  "head": [
+   "ഗുരുത്വാകർഷണം നമ്മളെ വയസ്സാക്കുമോ?",
+   "Does gravity age us?"
+  ],
+  "fx": "gravity",
+  "bg": [
+   "S03A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A lone person in silhouette standing upright on a cliff at golden hour, seen from far behind, a faint glowing visualisation of blood vessels inside the body flowing downward toward the feet, cinematic and calm. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയഞ്ച് നവംബറിൽ ഗോയൽ എക്സിൽ ഒരു സിദ്ധാന്തം പങ്കുവെച്ചു. ഗ്രാവിറ്റി ഏജിംഗ് ഹൈപ്പോതെസിസ്.",
+    "In November 2025, Goyal shared a theory on X: the Gravity Ageing Hypothesis.",
+    null,
+    "Nov 2025 · Gravity Ageing Hypothesis"
+   ],
+   [
+    "ആശയം ലളിതമാണ്. നമ്മൾ ദിവസവും മണിക്കൂറുകളോളം നിവർന്ന് നിൽക്കുന്നു, ഇരിക്കുന്നു. ഭൂമിയുടെ ആകർഷണം രക്തത്തെ എപ്പോഴും താഴേക്ക് വലിക്കുന്നു.",
+    "The idea is simple. We spend hours every day standing and sitting upright, and Earth's gravity always pulls our blood downward.",
+    null,
+    null
+   ],
+   [
+    "തലച്ചോർ ശരീരത്തിന്റെ ഏറ്റവും മുകളിലാണ്. ഹൃദയത്തിന് രക്തം മുകളിലേക്ക് പമ്പ് ചെയ്യേണ്ടി വരുന്നു. പതിറ്റാണ്ടുകൾ കൊണ്ട് തലച്ചോറിലേക്കുള്ള രക്തയോട്ടം കുറയുന്നത് വാർധക്യത്തിന് ഒരു കാരണമാകാമോ എന്നാണ് ചോദ്യം.",
+    "The brain sits at the very top, so the heart must pump blood uphill. Could a slow drop in brain blood flow over decades be one driver of ageing? That's the question.",
+    null,
+    "Less brain blood flow → ageing?"
+   ],
+   [
+    "പരിഹാരമായി അദ്ദേഹം ചൂണ്ടിക്കാട്ടിയത് ആളെ തലകീഴായി ചരിക്കുന്ന ഇൻവേർഷൻ ടേബിളുകൾ പോലെയുള്ള കാര്യങ്ങളാണ്.",
+    "As a possible fix, he pointed to things like inversion tables that tilt you upside down.",
+    null,
+    "Idea · inversion tables"
+   ],
+   [
+    "സോഷ്യൽ മീഡിയയിൽ വലിയ വിമർശനം വന്നു. തെളിവില്ല എന്ന് പല ഡോക്ടർമാരും ശാസ്ത്രജ്ഞരും പറഞ്ഞു. ആദ്യ തവണ ഞാൻ ഇത് നന്നായി വിശദീകരിച്ചില്ല എന്ന് ഗോയൽ തന്നെ സമ്മതിച്ചു.",
+    "There was heavy criticism. Many doctors and scientists said there was no evidence. Goyal himself admitted, I did not explain it well the first time.",
+    null,
+    "Critics: 'no evidence'"
+   ],
+   [
+    "പിന്നീട് പരീക്ഷിച്ച് തെറ്റാണെന്ന് തെളിയിക്കാൻ കഴിയുന്ന രീതിയിൽ അദ്ദേഹം സിദ്ധാന്തം വീണ്ടും അവതരിപ്പിച്ചു. ആ പരീക്ഷണത്തിന് വേണ്ടിയാണ് തലച്ചോറിലെ രക്തയോട്ടം അളക്കുന്ന ഒരു ഉപകരണം വേണ്ടി വന്നത്.",
+    "He then re-framed it so it could be tested and proven wrong. And testing it needed a device that tracks blood flow to the brain.",
+    null,
+    null
+   ]
+  ]
+ },
+ "S04": {
+  "head": [
+   "ആ നിഗൂഢ ഉപകരണം",
+   "The mystery device"
+  ],
+  "fx": "timeline",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "ആ സമയത്ത് ഗോയലിന്റെ ഒരു ഫോട്ടോ വൈറലായി. വലത് ചെന്നിയിൽ ഒരു ചെറിയ സ്വർണ നിറമുള്ള ഉപകരണം.",
+    "Around then a photo of Goyal went viral: a small gold-coloured device on his right temple.",
+    null,
+    "Viral photo · gold device"
+   ],
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയഞ്ച് ഡിസംബറിൽ അദ്ദേഹം വിശദീകരിച്ചു. തലച്ചോറിലേക്കുള്ള രക്തയോട്ടം തുടർച്ചയായി നിരീക്ഷിക്കുന്ന ഒരു പരീക്ഷണ ഉപകരണമാണ് ടെമ്പിൾ.",
+    "In December 2025 he explained: Temple is an experimental device that continuously monitors blood flow to the brain.",
+    null,
+    "Dec 2025 · 'continuous brain blood flow'"
+   ],
+   [
+    "ഏകദേശം ഒരു വർഷമായി താൻ ഇത് സ്വയം ധരിച്ച് പരീക്ഷിക്കുകയാണെന്നും പറഞ്ഞു.",
+    "He said he had been wearing and testing it himself for about a year.",
+    null,
+    "Self-tested for ~1 year"
+   ],
+   [
+    "പിന്നെ ജനുവരി മൂന്നിലെ ആ പോഡ്കാസ്റ്റ്. ആ ചെറിയ ഉപകരണം ഇന്റർനെറ്റ് മുഴുവൻ ചർച്ചയായി.",
+    "Then came the 3 January podcast, and the little device became the talk of the internet.",
+    null,
+    null
+   ],
+   [
+    "ജനുവരി ഒമ്പതിന് ഗോയൽ എഴുതി. ഇത് ഇതുവരെ വിൽപനയ്ക്ക് വെച്ചിട്ടില്ല. പരിശോധനകൾ പൂർത്തിയായിട്ടില്ല. ശാസ്ത്രത്തിനായി കാത്തിരിക്കൂ.",
+    "On 9 January Goyal wrote: it isn't on sale yet, testing isn't finished, wait for the science.",
+    null,
+    "9 Jan 2026 · 'wait for the science'"
+   ],
+   [
+    "ഇനി അതിന്റെ മറുവശം. ഡോക്ടർമാർ എന്തുകൊണ്ടാണ് ഇത്ര ശക്തമായി എതിർത്തത്?",
+    "Now the other side. Why did doctors push back so hard?",
+    null,
+    null
+   ]
+  ]
+ },
+ "S04B": {
+  "head": [
+   "പേരിലെ രഹസ്യം",
+   "Why the name 'Temple'?"
+  ],
+  "fx": "name",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "ടെമ്പിൾ എന്ന് കേൾക്കുമ്പോൾ നമ്മൾ മലയാളികൾ ആദ്യം ഓർക്കുക ക്ഷേത്രമായിരിക്കും. പക്ഷേ ഇംഗ്ലീഷിൽ ഈ വാക്കിന് മറ്റൊരു അർത്ഥം കൂടിയുണ്ട്.",
+    "Hearing Temple, we Malayalis first think of a kshetram. But in English the word has another meaning too.",
+    null,
+    "Temple = ക്ഷേത്രം?"
+   ],
+   [
+    "കണ്ണിന്റെ വശത്ത്, ചെവിക്ക് മുന്നിലുള്ള തലയുടെ ആ ഭാഗത്തിന് ഇംഗ്ലീഷിൽ ടെമ്പിൾ എന്നാണ് പേര്. മലയാളത്തിൽ ചെന്നി.",
+    "The side of the head, beside the eye and in front of the ear, is called the temple in English. In Malayalam, chenni.",
+    null,
+    "Temple = ചെന്നി"
+   ],
+   [
+    "ഉപകരണം ഇരിക്കുന്നത് അവിടെയാണ്. അതുകൊണ്ടാണ് ആ പേര്. ശരീരം ഒരു ക്ഷേത്രം പോലെ കാക്കണം എന്ന ആശയവും ആ പേരിൽ ഒളിഞ്ഞിരിപ്പുണ്ടെന്ന് പലരും വായിക്കുന്നു.",
+    "That's where the device sits, hence the name. Many also read into it the idea that the body should be cared for like a temple.",
+    null,
+    "Worn on the temple"
+   ],
+   [
+    "ചെന്നിയിൽ ചർമ്മം നേർത്തതാണ്. മുടിയില്ല. തലയോട്ടിയും അവിടെ താരതമ്യേന നേർത്തതാണ്. ഒരു സെൻസർ വെക്കാൻ തലച്ചോറിനോട് ഏറ്റവും അടുത്തുള്ള ഒരു സ്ഥലം.",
+    "At the temple the skin is thin, there's no hair, and the skull is relatively thin too. One of the closest spots to the brain to place a sensor.",
+    null,
+    "Thin skin · no hair · thin skull"
+   ]
+  ]
+ },
+ "S05": {
+  "head": [
+   "ഡോക്ടർമാരുടെ പ്രതിഷേധം",
+   "The doctors push back"
+  ],
+  "fx": "quotes",
+  "bg": [
+   "S05A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A dim hospital radiology reading room, a doctor in a white coat seen from behind looking at several brain scan images glowing on monitors, cool blue light, contemplative. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "ഡൽഹി എയിംസിലെ റേഡിയോളജിസ്റ്റും എ ഐ ഗവേഷകനുമായ ഡോക്ടർ സുവ്രങ്കർ ദത്ത പറഞ്ഞു. ഇന്നത്തെ രൂപത്തിൽ ഈ ഉപകരണത്തിന് ശാസ്ത്രീയമായ അടിസ്ഥാനം പൂജ്യമാണ്.",
+    "Dr Suvrankar Datta, a radiologist and AI researcher at AIIMS Delhi, said that in its current form the device has zero scientific standing.",
+    null,
+    "Dr Datta, AIIMS: 'zero scientific standing'"
+   ],
+   [
+    "പണം കളയരുത്, ഇത് പണക്കാരുടെ ഫാൻസി കളിപ്പാട്ടമാണ് എന്നും അദ്ദേഹം എഴുതി.",
+    "He wrote: don't waste your money, it's a fancy toy for billionaires.",
+    null,
+    "'Don't waste money'"
+   ],
+   [
+    "ലിവർ ഡോക്ടർ എന്ന പേരിൽ അറിയപ്പെടുന്ന മലയാളി ഹെപ്പറ്റോളജിസ്റ്റ് ഡോക്ടർ സിറിയക് ആബി ഫിലിപ്സും ശാസ്ത്രീയ തെളിവുകളെ ചോദ്യം ചെയ്തു.",
+    "Malayali hepatologist Dr Cyriac Abby Philips, known online as the Liver Doc, also questioned the evidence.",
+    null,
+    "Dr Cyriac Abby Philips"
+   ],
+   [
+    "പ്രധാന ചോദ്യം ഇതാണ്. ചർമ്മത്തിനും തലയോട്ടിക്കും പുറത്ത് ഇരിക്കുന്ന ഒരു സെൻസറിന് അതിനുള്ളിലെ തലച്ചോറിലെ രക്തയോട്ടം ശരിക്കും അളക്കാൻ പറ്റുമോ?",
+    "The core question: can a sensor sitting on the skin, outside the skull, really measure blood flow in the brain inside?",
+    null,
+    "Core question · skin vs brain"
+   ],
+   [
+    "ഗോയലിന്റെ മറുപടി ഇതായിരുന്നു. ഇത് പണത്തിന് വേണ്ടിയല്ല. ഇത് ഒരു ഫിറ്റ്നസ് ട്രാക്കർ ആണ്, മെഡിക്കൽ ഉപകരണമല്ല.",
+    "Goyal's reply: this is not about money. It's a fitness tracker, not a medical device.",
+    null,
+    "Goyal: 'fitness tracker, not medical'"
+   ],
+   [
+    "ഈ തർക്കം മനസ്സിലാക്കാൻ, ആദ്യം തലച്ചോറിലെ രക്തയോട്ടം എന്താണെന്ന് നോക്കാം.",
+    "To understand this fight, let's first see what brain blood flow is.",
+    null,
+    null
+   ]
+  ]
+ },
+ "S06": {
+  "head": [
+   "തലച്ചോറും രക്തവും",
+   "The brain and its blood"
+  ],
+  "fx": "brain",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "നമ്മുടെ തലച്ചോറിന് ശരീരഭാരത്തിന്റെ ഏകദേശം രണ്ട് ശതമാനം ഭാരമേയുള്ളൂ. പക്ഷേ ശരീരം ഉപയോഗിക്കുന്ന ഓക്സിജന്റെ ഏകദേശം ഇരുപത് ശതമാനം അത് എടുക്കുന്നു.",
+    "Our brain is only about 2% of body weight, yet it uses about 20% of the body's oxygen.",
+    null,
+    "Brain · 2% of weight, ~20% of oxygen"
+   ],
+   [
+    "ആ ഓക്സിജനും ഗ്ലൂക്കോസും എത്തിക്കുന്നത് രക്തമാണ്. ഇതിനെയാണ് സെറിബ്രൽ ബ്ലഡ് ഫ്ലോ, അഥവാ തലച്ചോറിലെ രക്തയോട്ടം എന്ന് പറയുന്നത്.",
+    "Blood delivers that oxygen and glucose. This is called cerebral blood flow.",
+    null,
+    "Cerebral blood flow (CBF)"
+   ],
+   [
+    "ആശുപത്രികളിൽ ഇത് അളക്കാൻ വലിയ എം ആർ ഐ മെഷീനുകളും, ട്രാൻസ്ക്രേനിയൽ ഡോപ്ലർ അൾട്രാസൗണ്ടും ഒക്കെയാണ് ഉപയോഗിക്കുന്നത്. ചെലവേറിയതും, കൊണ്ടുനടക്കാൻ പറ്റാത്തതും.",
+    "Hospitals measure it with big MRI machines or transcranial Doppler ultrasound. Expensive, and not something you can carry around.",
+    null,
+    "Hospital: MRI · Doppler"
+   ],
+   [
+    "വ്യായാമം ചെയ്യുമ്പോഴും, തണുപ്പ് ഏൽക്കുമ്പോഴും, ധ്യാനിക്കുമ്പോഴും ഇത് കൂടുമെന്നും, ദീർഘനേരം ഇരിക്കുമ്പോൾ കുറയുമെന്നുമാണ് ടെമ്പിളിന്റെ വാദം.",
+    "Temple argues it rises with exercise, cold exposure and meditation, and falls when you sit for long.",
+    null,
+    "Temple's claim: rises with exercise"
+   ],
+   [
+    "ഇത് ദിവസം മുഴുവൻ, വീട്ടിലിരുന്ന് അളക്കാൻ പറ്റിയാൽ? അതാണ് ടെമ്പിളിന്റെ വാഗ്ദാനം.",
+    "What if you could track it all day, at home? That's Temple's promise.",
+    null,
+    "The promise · all-day tracking"
+   ]
+  ]
+ },
+ "S06B": {
+  "head": [
+   "തലച്ചോറിന്റെ സ്വയം നിയന്ത്രണം",
+   "The brain protects its own supply"
+  ],
+  "fx": "autoreg",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "ഇവിടെ ഒരു പ്രധാന ശാസ്ത്രവസ്തുത അറിയണം. ഇതിനെ സെറിബ്രൽ ഓട്ടോറെഗുലേഷൻ എന്ന് പറയും. തലച്ചോറിന്റെ സ്വയം നിയന്ത്രണം.",
+    "There's one key fact to know here. It's called cerebral autoregulation: the brain regulating its own supply.",
+    null,
+    "Cerebral autoregulation"
+   ],
+   [
+    "രക്തസമ്മർദം ഒരു പരിധി വരെ കൂടിയാലും കുറഞ്ഞാലും, തലച്ചോറിലെ ചെറിയ രക്തക്കുഴലുകൾ വികസിച്ചും ചുരുങ്ങിയും രക്തയോട്ടം ഏകദേശം സ്ഥിരമായി നിർത്തും.",
+    "Even when blood pressure rises or falls within a range, the brain's small vessels widen or narrow to keep flow fairly steady.",
+    null,
+    "Vessels widen & narrow → flow stays steady"
+   ],
+   [
+    "നമ്മൾ പെട്ടെന്ന് എഴുന്നേൽക്കുമ്പോൾ ചിലർക്ക് തലകറക്കം വരുന്നത് കണ്ടിട്ടില്ലേ? ആ നിമിഷങ്ങളിൽ ഈ സംവിധാനം ഒന്ന് പിന്നിലായിപ്പോകുന്നതാണ്. സെക്കൻഡുകൾക്കുള്ളിൽ അത് ശരിയാകും.",
+    "Ever felt dizzy standing up too fast? That's this system lagging for a moment. Within seconds it catches up.",
+    null,
+    "Head rush · a brief lag"
+   ],
+   [
+    "അതേസമയം, പ്രായം കൂടുന്തോറും തലച്ചോറിലെ ശരാശരി രക്തയോട്ടം പതുക്കെ കുറയുന്നതായി പല പഠനങ്ങളിലും കണ്ടിട്ടുണ്ട്.",
+    "At the same time, many studies have seen average brain blood flow slowly decline as we get older.",
+    null,
+    "Brain blood flow tends to fall with age"
+   ],
+   [
+    "പക്ഷേ അതിന് കാരണം ഗുരുത്വാകർഷണമാണോ, അതോ രക്തക്കുഴലുകളുടെ സ്വാഭാവിക വാർധക്യമാണോ, അതോ രണ്ടും കൂടിയാണോ എന്ന് ഇതുവരെ ആർക്കും തെളിയിക്കാനായിട്ടില്ല.",
+    "But whether that's caused by gravity, by natural ageing of the vessels, or both, nobody has proven yet.",
+    null,
+    "Cause? Not proven"
+   ],
+   [
+    "അതുകൊണ്ടാണ് ഗോയലിന്റെ സിദ്ധാന്തം ഒരു ചോദ്യം മാത്രമായി നിൽക്കുന്നത്, ഉത്തരമായിട്ടല്ല. ആ ചോദ്യം പരിശോധിക്കാനുള്ള ഉപകരണമാണ് ടെമ്പിൾ എന്നാണ് കമ്പനിയുടെ വാദം.",
+    "That's why Goyal's theory is still a question, not an answer. Temple, the company says, is the tool to test that question.",
+    null,
+    "A question, not an answer"
+   ]
+  ]
+ },
+ "S07": {
+  "head": [
+   "വെളിച്ചം കൊണ്ടുള്ള അളവ്",
+   "Measuring with light"
+  ],
+  "fx": "ppg",
+  "bg": [
+   "S07A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. Macro shot of the underside of a smartwatch glowing with tiny green and red LEDs and photodiodes, resting on dark slate, light scattering in soft beams, no logos. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "നിങ്ങളുടെ സ്മാർട്ട് വാച്ചിന്റെ അടിയിൽ മിന്നുന്ന പച്ച വെളിച്ചം കണ്ടിട്ടുണ്ടോ? ടെമ്പിളും ഏതാണ്ട് അതേ തത്വമാണ് ഉപയോഗിക്കുന്നത്.",
+    "Ever seen the green light blinking under your smartwatch? Temple uses roughly the same principle.",
+    null,
+    null
+   ],
+   [
+    "ഇതിന്റെ പേര് ഫോട്ടോപ്ലെത്തിസ്മോഗ്രഫി. ചുരുക്കത്തിൽ പി പി ജി. സെൻസർ ചർമ്മത്തിലേക്ക് വെളിച്ചം അടിക്കും.",
+    "It's called photoplethysmography, PPG for short. The sensor shines light into the skin.",
+    null,
+    "PPG · light into skin"
+   ],
+   [
+    "ആ വെളിച്ചത്തിന്റെ ഒരു ഭാഗം രക്തം വലിച്ചെടുക്കും. ബാക്കി തിരിച്ചുവരും. രക്തം കൂടുമ്പോഴും കുറയുമ്പോഴും തിരിച്ചുവരുന്ന വെളിച്ചം മാറും.",
+    "Blood absorbs part of that light, and the rest bounces back. As blood volume rises and falls, the returning light changes.",
+    null,
+    "More blood → less light back"
+   ],
+   [
+    "പൊതുവേ, ചുവപ്പ്, ഇൻഫ്രാറെഡ് പോലെ ആഴത്തിൽ പോകുന്ന വെളിച്ചത്തിന് തലയോട്ടിക്ക് അപ്പുറം എത്താൻ കൂടുതൽ സാധ്യതയുണ്ട്. തലച്ചോറിനെ ലക്ഷ്യമിടുന്ന ഇത്തരം ഉപകരണങ്ങൾ അതുകൊണ്ടാണ് ഈ വെളിച്ചം ഉപയോഗിക്കുന്നത്.",
+    "In general, deeper-reaching light like red and near-infrared has a better chance of getting past the skull. That is why brain-focused optical devices use it.",
+    null,
+    "Red & near-infrared reach deeper"
+   ],
+   [
+    "പക്ഷേ ഒരു വലിയ പ്രശ്നമുണ്ട്. ചെന്നിയിൽ ചർമ്മത്തിന് തൊട്ടുതാഴെ സൂപ്പർഫിഷ്യൽ ടെമ്പറൽ ആർട്ടറി എന്ന ഒരു രക്തക്കുഴലുണ്ട്. അത് രക്തം കൊടുക്കുന്നത് മുഖത്തിനും തലയോട്ടിയുടെ പുറത്തെ ചർമ്മത്തിനുമാണ്, തലച്ചോറിനല്ല.",
+    "But there's a big problem. Right under the skin at the temple runs the superficial temporal artery. It feeds the face and scalp, not the brain.",
+    null,
+    "Superficial temporal artery · feeds scalp"
+   ],
+   [
+    "അതുകൊണ്ട് സെൻസർ കാണുന്ന സിഗ്നൽ തലച്ചോറിന്റേതാണോ, അതോ ചർമ്മത്തിന്റേതാണോ? ഇതാണ് ഈ മുഴുവൻ തർക്കത്തിന്റെയും കാതൽ.",
+    "So is the signal coming from the brain, or from the skin? That's the heart of the whole debate.",
+    null,
+    "Brain or scalp?"
+   ]
+  ]
+ },
+ "S08": {
+  "head": [
+   "കമ്പനിയുടെ തെളിവുകൾ",
+   "The company's evidence"
+  ],
+  "fx": "corr",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "ടെമ്പിൾ ഇതിന് മറുപടിയായി സ്വന്തം പഠനങ്ങൾ പുറത്തുവിട്ടു. രണ്ടാമത്തെ പഠനത്തിൽ അറുപത് പേർ പങ്കെടുത്തു.",
+    "Temple answered with its own studies. Its second study had 60 participants.",
+    null,
+    "Company study · 60 people"
+   ],
+   [
+    "ടൈം ഡൊമെയ്ൻ നിയർ ഇൻഫ്രാറെഡ് സ്പെക്ട്രോസ്കോപ്പി എന്ന, തലച്ചോറിലെയും ചർമ്മത്തിലെയും രക്തമാറ്റങ്ങൾ വേർതിരിച്ചറിയാൻ കഴിയുന്ന ഒരു ലാബ് ഉപകരണവുമായാണ് താരതമ്യം ചെയ്തത്.",
+    "It was compared with time-domain near-infrared spectroscopy, a lab method that can separate blood changes in the brain from those in the scalp.",
+    null,
+    "Compared with TD-NIRS"
+   ],
+   [
+    "തല താഴ്ത്തി ചരിക്കുക, നിന്ന് കുനിഞ്ഞിരിക്കുക, നിന്ന് കിടക്കുക. ഈ മൂന്ന് പരീക്ഷണങ്ങൾ.",
+    "Three tests: head-down tilt, stand to squat, and stand to lying down.",
+    null,
+    "3 tests · tilt · squat · lie down"
+   ],
+   [
+    "ഫലം, ടെമ്പിളിന്റെ സിഗ്നൽ തലച്ചോറിലെ രക്തത്തിന്റെ അളവുമായി പൂജ്യം പോയിന്റ് എട്ട് നാല് മുതൽ പൂജ്യം പോയിന്റ് ഒമ്പത് ഒന്ന് വരെ കോറിലേഷൻ കാണിച്ചു. ഒന്ന് ആണെങ്കിൽ പൂർണമായ പൊരുത്തം.",
+    "Result: Temple's signal correlated with brain blood volume at 0.84 to 0.91, where 1 would be a perfect match.",
+    null,
+    "Brain correlation · 0.84–0.91"
+   ],
+   [
+    "തല താഴ്ത്തുന്ന പരീക്ഷണത്തിൽ തലച്ചോറുമായി പൂജ്യം പോയിന്റ് ഒമ്പത് ഒന്ന്. ചർമ്മവുമായി വെറും പൂജ്യം പോയിന്റ് നാല് ഒമ്പത്.",
+    "In head-down tilt: 0.91 with the brain, only 0.49 with the scalp.",
+    null,
+    "Tilt · brain 0.91 vs scalp 0.49"
+   ],
+   [
+    "ബോസ്റ്റൺ യൂണിവേഴ്സിറ്റി ന്യൂറോഫോട്ടോണിക്സ് സെന്ററിന്റെ ഡയറക്ടർ പ്രൊഫസർ ഡേവിഡ് ബോസ് ആണ് ഈ ഗവേഷണത്തിന് മാർഗനിർദേശം നൽകിയത്. അദ്ദേഹം ടെമ്പിളിന്റെ ശാസ്ത്ര ഉപദേശകനുമാണ്.",
+    "The work was guided by Professor David Boas, director of Boston University's Neurophotonics Center, who is also a scientific adviser to Temple.",
+    null,
+    "Guided by Prof David Boas (adviser)"
+   ],
+   [
+    "പക്ഷേ ശ്രദ്ധിക്കുക. ഇത് കമ്പനി തന്നെ നടത്തിയ പഠനമാണ്. ഗോയലും ബോസും ഇതിന്റെ എഴുത്തുകാരിൽ ഉണ്ട്. ഇത് രക്തയോട്ടം നേരിട്ട് അളക്കുന്നില്ല, രക്തത്തിന്റെ അളവിലെ മാറ്റത്തിന്റെ ഒരു ആപേക്ഷിക സൂചകം മാത്രം. സ്വതന്ത്രമായ പരിശോധന ഇനിയും വരണം.",
+    "But note: this is the company's own study, and Goyal and Boas are among its authors. It doesn't measure flow directly, only a relative marker of blood-volume change. Independent checks are still to come.",
+    null,
+    "Company study · a proxy, not direct"
+   ]
+  ]
+ },
+ "S09": {
+  "head": [
+   "ടെമ്പിൾ കയ്യിൽ കിട്ടിയാൽ",
+   "Temple in your hand"
+  ],
+  "fx": "spec",
+  "bg": [
+   "S09A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. Luxury product photography of a small smooth pebble-shaped wearable sensor in polished gold, resting in an open charging case lined with dark velvet, beside a strip of thin skin-coloured adhesive patches, soft studio light, black background. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "ഇനി ഉപകരണം. ബാച്ച് ഒന്ന് എന്ന് വിളിക്കുന്ന ആദ്യ പതിപ്പ് ഒരു ചെറിയ കല്ലിന്റെ ആകൃതിയിലാണ്. സ്ക്രീനില്ല. ബട്ടണില്ല.",
+    "Now the device. The first version, Batch 01, is shaped like a small pebble. No screen. No buttons.",
+    null,
+    "Batch 01 · no screen, no buttons"
+   ],
+   [
+    "സ്ട്രാപ്പില്ല. ഗ്രിപ്സ് എന്ന് വിളിക്കുന്ന മെഡിക്കൽ ഗ്രേഡ് പശ സ്റ്റിക്കറുകൾ കൊണ്ട് നെറ്റിക്കും ചെവിക്കും ഇടയിൽ ഒട്ടിച്ചു വെക്കും.",
+    "No strap either. It sticks between the forehead and the ear with medical-grade adhesive stickers called Grips.",
+    null,
+    "Sticks on with 'Grips'"
+   ],
+   [
+    "ആറ് നിറങ്ങൾ. ട്രൂ ഗോൾഡ്, റോസ് ഗോൾഡ്, ഡാർക്ക് മിറർ. പിന്നെ ലിമിറ്റഡ് എഡിഷനായി റിയൽ ജേഡ്, ഡീപ് ബ്ലൂ, പർപ്പിൾ ഫങ്ക്.",
+    "Six finishes: True Gold, Rose Gold, Dark Mirror, plus limited editions Real Jade, Deep Blue and Purple Funk.",
+    null,
+    "6 colours · 3 limited"
+   ],
+   [
+    "ആപ്പിൽ രണ്ട് പ്രധാന സംഖ്യകൾ. ബ്രെയിൻഫ്ലോ. പിന്നെ ഒന്ന് മുതൽ ഇരുനൂറ്റി അമ്പത് വരെയുള്ള എൻട്രോപ്പി സ്കോർ. വ്യായാമം, ഉറക്കം, സമ്മർദം, കാപ്പി ഒക്കെ ഇതിനെ ബാധിക്കും എന്ന് ഗോയൽ പറയുന്നു.",
+    "Two key numbers in the app: BrainFlow, and an Entropy score from 1 to 250 for physiological strain, which Goyal says moves with exercise, sleep, stress and caffeine.",
+    null,
+    "BrainFlow · Entropy 1–250"
+   ],
+   [
+    "ഓടുമ്പോഴും, നീന്തുമ്പോഴും, കുളിക്കുമ്പോഴും ധരിക്കാം. സ്കൂബ ഡൈവിംഗിന് പറ്റില്ല. ചാർജിംഗ് കെയ്സിൽ ഇരുപത്തിയഞ്ച് ദിവസത്തെ വരെ ചാർജ് ഉണ്ടെന്ന് ആപ്പ് ലിസ്റ്റിംഗ് പറയുന്നു.",
+    "Wear it running, swimming, showering, but not scuba diving. The app listing says the charging pod holds up to 25 days of charge.",
+    null,
+    "Swim & shower · pod holds 25 days"
+   ],
+   [
+    "വില എൺപത്തിയയ്യായിരം രൂപ. ഏകദേശം ആയിരം ഡോളർ. ആജീവനാന്ത സോഫ്റ്റ്‌വെയർ ആക്സസ് ഉൾപ്പെടെ. മാസം വരിസംഖ്യ ഇല്ല.",
+    "Price: 85,000 rupees, about 1,000 dollars, with lifetime software access. No monthly subscription.",
+    null,
+    "₹85,000 · no subscription"
+   ],
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയാറ് നവംബർ ഒന്നിന് പ്രീ ഓർഡർ തുടങ്ങി. ഓർഡർ ചെയ്ത ശേഷം കൈകൊണ്ട് നിർമ്മിക്കുന്നതിനാൽ, ഡെലിവറി രണ്ടായിരത്തി ഇരുപത്തിയേഴിന്റെ തുടക്കത്തിൽ.",
+    "Pre-orders opened on 1 November 2026. Each unit is made to order by hand, so delivery comes in early 2027.",
+    null,
+    "Pre-order 1 Nov 2026 · ships early 2027"
+   ]
+  ]
+ },
+ "S10": {
+  "head": [
+   "നവംബറിലെ വലിയ ട്വിസ്റ്റ്",
+   "The big November twist"
+  ],
+  "fx": "voice",
+  "bg": [
+   "S10A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. Side view of an anonymous person jogging along a misty seaside promenade at dawn, a tiny gold sensor glinting on the side of the head near the temple, face turned away from camera, no phone in hand. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയാറ് നവംബറിൽ ഗോയൽ ഒരു പുതിയ മുഖം അവതരിപ്പിച്ചു. ടെമ്പിൾ ഇനി ഒരു എ ഐ കൂട്ടുകാരൻ കൂടിയാണ്.",
+    "In November 2026, Goyal revealed a new side: Temple is now also an AI companion.",
+    null,
+    "Nov 2026 · AI companion"
+   ],
+   [
+    "സ്ക്രീനില്ല. ക്യാമറയില്ല. ഏറ്റവും അത്ഭുതം, മൈക്രോഫോൺ പോലുമില്ല.",
+    "No screen. No camera. And the surprise: not even a microphone.",
+    null,
+    "No screen · no camera · no mic"
+   ],
+   [
+    "പിന്നെ എങ്ങനെ നമ്മുടെ ശബ്ദം കേൾക്കും? നമ്മൾ സംസാരിക്കുമ്പോൾ തലയോട്ടിയിലൂടെ ചെറിയ കമ്പനങ്ങൾ പോകും. ടെമ്പിളിലെ മോഷൻ സെൻസറുകൾ ആ കമ്പനങ്ങൾ പിടിച്ചെടുത്ത് വാക്കുകളാക്കി മാറ്റും.",
+    "So how does it hear you? When you speak, tiny vibrations travel through your skull. Temple's motion sensors pick them up and turn them into words.",
+    null,
+    "Hears skull vibrations"
+   ],
+   [
+    "അതുകൊണ്ട് മുറിയിലെ മറ്റുള്ളവരുടെ സംസാരം അതിന് കേൾക്കാനാവില്ല. ഇതിനെ റൂം ഡെഫ് എ ഐ എന്നാണ് ഗോയൽ വിളിക്കുന്നത്.",
+    "So it can't hear other people in the room. Goyal calls it a roomdeaf AI.",
+    null,
+    "'Roomdeaf' · only your voice"
+   ],
+   [
+    "രണ്ട് തവണ തട്ടിയാൽ കേട്ടുതുടങ്ങും. ചെറിയൊരു വിറയൽ അത് അറിയിക്കും. പിറന്നാളുകൾ, മരുന്ന് സമയങ്ങൾ, ഭക്ഷണം, വ്യായാമം ഒക്കെ ഓർത്തുവെക്കും. ഫോൺ എടുക്കാതെ മെസേജ് അയക്കാം.",
+    "Double tap and it starts listening, confirmed by a small vibration. It remembers birthdays, medicine times, meals and workouts, and can send messages without your phone.",
+    null,
+    "Double tap · remembers · messages"
+   ],
+   [
+    "ഹൃദയമിടിപ്പ്, എച്ച് ആർ വി, ഉറക്കം, വി ഒ ടു മാക്സ് ഇപ്പോൾ അളക്കും. ചവയ്ക്കുന്നത്, കൂർക്കംവലി, പല്ലിറുമ്മൽ, ശരീര താപനില എന്നിവ വികസിപ്പിക്കുന്നു എന്നും കമ്പനി പറയുന്നു.",
+    "It now tracks heart rate, HRV, sleep and VO2 max. Chewing, snoring, jaw clenching and body temperature are in development, the company says.",
+    null,
+    "Now: HR · HRV · sleep · VO2 max"
+   ],
+   [
+    "സംഭാഷണങ്ങൾ എൻഡ് ടു എൻഡ് എൻക്രിപ്റ്റഡ് ആണെന്നും സ്വന്തം ടീമിന് പോലും വായിക്കാനാവില്ലെന്നും ഗോയൽ പറയുന്നു. പക്ഷേ ഈ സ്വകാര്യതാ അവകാശവാദങ്ങൾ ഇതുവരെ ആരും സ്വതന്ത്രമായി പരിശോധിച്ചിട്ടില്ല.",
+    "Goyal says conversations are end-to-end encrypted and unreadable even by his own team. But these privacy claims haven't been independently verified.",
+    null,
+    "Privacy claims · not yet verified"
+   ]
+  ]
+ },
+ "S11": {
+  "head": [
+   "പണം എവിടെ നിന്ന്?",
+   "Where the money came from"
+  ],
+  "fx": "funding",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഫെബ്രുവരിയിൽ ടെമ്പിൾ അഞ്ച് കോടി നാല്പത് ലക്ഷം ഡോളർ സമാഹരിച്ചു. ഏകദേശം നാനൂറ്റി അമ്പത് കോടി രൂപ.",
+    "In February 2026, Temple raised 54 million dollars, roughly 450 crore rupees.",
+    null,
+    "Feb 2026 · $54M raised"
+   ],
+   [
+    "കമ്പനിയുടെ മൂല്യം ഏകദേശം പത്തൊമ്പത് കോടി ഡോളർ. ഏറ്റവും വലിയ നിക്ഷേപം ഗോയലിന്റെ സ്വന്തം.",
+    "The company was valued at about 190 million dollars. Goyal himself led the round.",
+    null,
+    "Valuation ~$190M · Goyal leads"
+   ],
+   [
+    "സ്റ്റെഡ്‌വ്യൂ ക്യാപിറ്റൽ, പീക്ക് എക്സ് വി, ഇൻഫോഎഡ്ജ് വെഞ്ചേഴ്സ്, ധരണ ക്യാപിറ്റൽ എന്നിവരും ചേർന്നു.",
+    "Steadview Capital, Peak XV, InfoEdge Ventures and Dharana Capital joined too.",
+    null,
+    "Steadview · Peak XV · InfoEdge · Dharana"
+   ],
+   [
+    "പേടിഎമ്മിന്റെ വിജയ് ശേഖർ ശർമ, ക്രെഡിന്റെ കുണാൽ ഷാ, സെറോദയുടെ നിതിൻ കാമത്ത്, നിഖിൽ കാമത്ത് എന്നിവർ വ്യക്തിപരമായി നിക്ഷേപിച്ചു.",
+    "Paytm's Vijay Shekhar Sharma, CRED's Kunal Shah, and Zerodha's Nithin and Nikhil Kamath invested personally.",
+    null,
+    "Angels · Sharma · Shah · Kamaths"
+   ],
+   [
+    "മുപ്പതിലധികം ജീവനക്കാരും അതേ മൂല്യത്തിൽ കമ്പനിയിൽ നിക്ഷേപിച്ചു. ബ്രെയിൻ കമ്പ്യൂട്ടർ ഇന്റർഫേസ്, ന്യൂറോസയൻസ് എഞ്ചിനീയർമാരെയാണ് അവർ തേടുന്നത്.",
+    "More than 30 employees also put money in at the same valuation. The company is hiring brain-computer interface and neuroscience engineers.",
+    null,
+    "30+ employees invested"
+   ],
+   [
+    "ഇത് നിക്ഷേപ ഉപദേശമല്ല. പക്ഷേ ഒരു കാര്യം വ്യക്തമാണ്. ഇന്ത്യയിലെ വലിയ സ്റ്റാർട്ടപ്പ് സ്ഥാപകർ ഈ ആശയത്തിൽ വലിയ പന്തയം വെച്ചിരിക്കുന്നു.",
+    "This isn't investment advice. But one thing is clear: some of India's biggest founders have placed a big bet on this idea.",
+    null,
+    "Not investment advice"
+   ]
+  ]
+ },
+ "S12": {
+  "head": [
+   "വിപണിയിലെ എതിരാളികൾ",
+   "The competition"
+  ],
+  "fx": "compare",
+  "bg": [
+   "S12A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. Flat-lay on dark wood of anonymous unbranded wearables: a fitness band, a smart ring, a smartwatch and a small gold pebble sensor, arranged in a neat row, dramatic top light, no logos or text. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "ടെമ്പിൾ ഒറ്റയ്ക്കല്ല. ഹൂപ്, ഊറ, ഗാർമിൻ, ആപ്പിൾ വാച്ച് പോലെയുള്ളവ ഇതിനകം വിപണിയിലുണ്ട്.",
+    "Temple isn't alone. Whoop, Oura, Garmin and the Apple Watch are already out there.",
+    null,
+    "Rivals · Whoop · Oura · Garmin · Apple"
+   ],
+   [
+    "അവയെല്ലാം കൈത്തണ്ടയിലോ വിരലിലോ ആണ്. ടെമ്പിൾ തലയുടെ വശത്ത്. തലച്ചോറിനോട് ഏറ്റവും അടുത്ത്. അതാണ് അതിന്റെ വ്യത്യാസം.",
+    "They all sit on the wrist or finger. Temple sits on the side of the head, closest to the brain. That's its difference.",
+    null,
+    "Wrist & finger vs the temple"
+   ],
+   [
+    "വിലയും വ്യത്യാസമാണ്. എൺപത്തിയയ്യായിരം രൂപ, ഈ വിഭാഗത്തിലെ സാധാരണ ഉപകരണങ്ങളേക്കാൾ വളരെ കൂടുതലാണ്.",
+    "Price is different too: 85,000 rupees is far above typical devices in this category.",
+    null,
+    null
+   ],
+   [
+    "പിന്നെ ഒരു പാഠവുമുണ്ട്. സ്ക്രീനില്ലാത്ത മറ്റൊരു എ ഐ ഉപകരണമായ ഹ്യൂമേന്റെ എ ഐ പിൻ രണ്ടായിരത്തി ഇരുപത്തിനാലിൽ പുറത്തിറങ്ങി. മോശം റിവ്യൂകൾ കിട്ടി. രണ്ടായിരത്തി ഇരുപത്തിയഞ്ചിൽ കമ്പനി എച്ച് പി ഏറ്റെടുത്തു, ഉൽപ്പന്നം നിർത്തി.",
+    "And there's a lesson. Humane's AI Pin, another screenless AI gadget, launched in 2024, got poor reviews, and in 2025 the company was bought by HP and the product discontinued.",
+    null,
+    "Lesson · Humane AI Pin"
+   ],
+   [
+    "ഓപ്പൺ എ ഐയും സ്ക്രീനില്ലാത്ത ഒരു എ ഐ കൂട്ടുകാരൻ ഉപകരണം രണ്ടായിരത്തി ഇരുപത്തിയേഴിൽ കൊണ്ടുവരുമെന്ന് റിപ്പോർട്ടുകളുണ്ട്. ഈ മത്സരം ഇനിയും കടുക്കും.",
+    "Reports say OpenAI is also bringing a screenless AI companion device in 2027. This race will only get tougher.",
+    null,
+    "OpenAI device · reported for 2027"
+   ]
+  ]
+ },
+ "S13": {
+  "head": [
+   "രണ്ടാം റൗണ്ട് വിമർശനം",
+   "Round two of criticism"
+  ],
+  "fx": "claims",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "പ്രീ ഓർഡർ തുടങ്ങിയതോടെ ഇന്ത്യയിലെ ചില കായിക താരങ്ങൾ ടെമ്പിൾ പ്രൊമോട്ട് ചെയ്തു. ഒപ്പം വിമർശനവും തിരിച്ചുവന്നു.",
+    "Once pre-orders opened, some Indian sports stars promoted Temple, and the criticism came back.",
+    null,
+    null
+   ],
+   [
+    "ഡോക്ടർ സിറിയക് ഫിലിപ്സും ഡോക്ടർ സഞ്ജീവ് ബഗായിയും പറഞ്ഞു. പിയർ റിവ്യൂ ചെയ്ത തെളിവില്ല. വ്യക്തമായ മെഡിക്കൽ അംഗീകാരവുമില്ല.",
+    "Dr Cyriac Philips and Dr Sanjeev Bagai said: no peer-reviewed evidence, and no clear medical clearance.",
+    null,
+    "No peer review · no medical clearance"
+   ],
+   [
+    "ചെന്നിയിലെ സിഗ്നൽ കൂടുതലും ചർമ്മത്തിലെ ധമനിയിൽ നിന്നാകാം എന്ന് ഡോക്ടർ ജേസൺ ഫിലിപ്പ് വാദിച്ചു.",
+    "Dr Jason Philip argued the signal at the temple is likely dominated by the skin's artery.",
+    null,
+    "Signal may be mostly scalp"
+   ],
+   [
+    "ഇത് ഒരു വെൽനസ് ഉപകരണമാണ്, ഇനിയും ഗവേഷണം വരും എന്നാണ് കമ്പനിയുടെ മറുപടി. ടെമ്പിൾ തുടർന്നുകൊണ്ടിരിക്കുന്ന ഒരു ഗവേഷണ പദ്ധതിയാണെന്നും ഇത് വെറും തുടക്കമാണെന്നും ഗോയൽ പറയുന്നു.",
+    "The company says it's a wellness device and more research is coming. Goyal calls Temple an ongoing research project, and this just the start.",
+    null,
+    "Company: 'wellness device'"
+   ],
+   [
+    "ഓർക്കുക. വെൽനസ് ഉപകരണവും മെഡിക്കൽ ഉപകരണവും തമ്മിൽ വലിയ വ്യത്യാസമുണ്ട്. ഒരു രോഗം കണ്ടെത്താനോ ചികിത്സിക്കാനോ വെൽനസ് ഉപകരണത്തെ ആശ്രയിക്കരുത്.",
+    "Remember: a wellness device is very different from a medical device. Never rely on a wellness gadget to diagnose or treat an illness.",
+    null,
+    "Wellness ≠ medical"
+   ]
+  ]
+ },
+ "S13B": {
+  "head": [
+   "വെൽനസ് vs മെഡിക്കൽ",
+   "Wellness vs medical, by law"
+  ],
+  "fx": "law",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "എന്തുകൊണ്ടാണ് കമ്പനി വീണ്ടും വീണ്ടും വെൽനസ് ഉപകരണം എന്ന് പറയുന്നത്? അതിന് പിന്നിൽ നിയമമുണ്ട്.",
+    "Why does the company keep saying wellness device? There's law behind that.",
+    null,
+    null
+   ],
+   [
+    "ഒരു രോഗം കണ്ടെത്തുന്നു, ചികിത്സിക്കുന്നു എന്ന് അവകാശപ്പെടുന്ന ഉപകരണം മെഡിക്കൽ ഉപകരണമാണ്. ഇന്ത്യയിൽ സി ഡി എസ് സി ഒ യും, അമേരിക്കയിൽ എഫ് ഡി എ യും അതിനെ നിയന്ത്രിക്കും.",
+    "A device that claims to diagnose or treat a disease is a medical device. In India CDSCO regulates it, and in the US, the FDA.",
+    null,
+    "Medical claims → CDSCO / FDA"
+   ],
+   [
+    "അതിന് കർശനമായ പരിശോധനകളും ക്ലിനിക്കൽ തെളിവുകളും അംഗീകാരവും വേണം. വർഷങ്ങൾ എടുക്കാം.",
+    "That needs strict testing, clinical evidence and approval, which can take years.",
+    null,
+    "Clinical evidence · approval · years"
+   ],
+   [
+    "പൊതുവായ ആരോഗ്യം, ഉറക്കം, ഫിറ്റ്നസ് എന്നിവ മാത്രം പറയുന്ന ഉപകരണങ്ങൾക്ക് ഇത്ര കർശനമായ നിയമങ്ങൾ സാധാരണ ബാധകമല്ല. മിക്ക ഫിറ്റ്നസ് ബാൻഡുകളും ഈ വിഭാഗത്തിലാണ്.",
+    "Devices that only talk about general wellness, sleep and fitness usually face much lighter rules. Most fitness bands sit here.",
+    null,
+    "General wellness · lighter rules"
+   ],
+   [
+    "അതുകൊണ്ട് ടെമ്പിൾ ഒരു രോഗവും കണ്ടെത്തുമെന്ന് അവകാശപ്പെടുന്നില്ല. ഡോക്ടർമാരുടെ ആശങ്ക ഇതാണ്. ആളുകൾ ആ സംഖ്യകളെ മെഡിക്കൽ ഉപദേശമായി കണ്ടാലോ?",
+    "So Temple doesn't claim to detect any disease. The doctors' worry: what if people treat those numbers as medical advice?",
+    null,
+    "Worry · numbers read as medical advice"
+   ]
+  ]
+ },
+ "S14": {
+  "head": [
+   "വാങ്ങണോ, കാത്തിരിക്കണോ?",
+   "Buy or wait?"
+  ],
+  "fx": "checklist",
+  "bg": [
+   "S14A",
+   "proc"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A thoughtful anonymous person seen from behind at a desk by a rain-streaked window at night, a small gold wearable sensor in a box on the desk, warm lamp light, a notebook and pen, no screens visible. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "അപ്പോൾ ഇത് വാങ്ങണോ? അത് നിങ്ങളുടെ തീരുമാനമാണ്. പക്ഷേ വാങ്ങും മുമ്പ് ഈ അഞ്ച് ചോദ്യങ്ങൾ ചോദിക്കുക.",
+    "So should you buy it? That's your call. But ask these five questions first.",
+    null,
+    null
+   ],
+   [
+    "ഒന്ന്. സ്വതന്ത്രമായ, പിയർ റിവ്യൂ ചെയ്ത പഠനങ്ങൾ ഉണ്ടോ?",
+    "One: are there independent, peer-reviewed studies?",
+    null,
+    "1 · Independent peer review?"
+   ],
+   [
+    "രണ്ട്. ഈ സംഖ്യകൾ കണ്ടിട്ട് ഞാൻ എന്ത് മാറ്റം വരുത്തും? ഉറക്കം, വ്യായാമം, ഇരിപ്പ് എന്നിവയിൽ ശരിക്കും മാറ്റം വരുത്തുമോ?",
+    "Two: what will I actually change based on these numbers? Sleep, exercise, how long I sit?",
+    null,
+    "2 · Will I act on the data?"
+   ],
+   [
+    "മൂന്ന്. എന്റെ ഡാറ്റ എവിടെ പോകുന്നു? അത് ആരൊക്കെ കാണും?",
+    "Three: where does my data go, and who can see it?",
+    null,
+    "3 · Where does my data go?"
+   ],
+   [
+    "നാല്. എൺപത്തിയയ്യായിരം രൂപ, ഒരു ഡോക്ടറുടെ പരിശോധനയ്ക്കോ, നല്ല ഷൂസിനോ, ജിമ്മിനോ ചെലവാക്കിയാൽ എത്ര ഗുണം കിട്ടും?",
+    "Four: what would 85,000 rupees do if spent on a check-up with a doctor, good shoes or a gym instead?",
+    null,
+    "4 · ₹85,000 vs alternatives"
+   ],
+   [
+    "അഞ്ച്. ഇതൊരു ആദ്യ പതിപ്പാണ്. ടെമ്പിൾ ഇരുപത് വരെയുള്ള ഭാവി പതിപ്പുകളെക്കുറിച്ച് ഗോയൽ തന്നെ സംസാരിക്കുന്നു. കാത്തിരുന്നാൽ നഷ്ടമുണ്ടോ?",
+    "Five: this is a first version. Goyal himself talks about future versions up to Temple 20. Do you lose anything by waiting?",
+    null,
+    "5 · Version 1 · can you wait?"
+   ],
+   [
+    "ശാസ്ത്രവും പരീക്ഷണവും ഇഷ്ടപ്പെടുന്ന, പണം ഒരു പ്രശ്നമല്ലാത്ത ആളാണെങ്കിൽ ഇത് രസകരമായിരിക്കാം. ആരോഗ്യപ്രശ്നം ഉണ്ടെങ്കിൽ, ആദ്യം ഡോക്ടറെ കാണുക.",
+    "If you love science and experiments and money isn't a worry, it could be fun. If you have a health problem, see a doctor first.",
+    null,
+    "Health problem? See a doctor first"
+   ]
+  ]
+ },
+ "S15": {
+  "head": [
+   "ചുരുക്കത്തിൽ",
+   "In short"
+  ],
+  "fx": "recap",
+  "bg": [
+   "S15A"
+  ],
+  "A": "Hyper-realistic cinematic film still, shot on a full-frame cinema camera, 35mm lens, rich natural texture, widescreen 16:9. A small gold pebble-shaped wearable sensor floating above a dark reflective surface, a soft glowing translucent outline of a human brain behind it, elegant studio lighting, deep black background. Moody teal shadows with warm gold highlights, soft dramatic light, shallow depth of field. No text, no letters, no numbers, no logos, no brand names, no readable screens, no recognisable real people, faces out of frame or turned away.",
+  "s": [
+   [
+    "ചുരുക്കത്തിൽ. ടെമ്പിൾ ചെന്നിയിൽ ഒട്ടിക്കുന്ന, സ്ക്രീനില്ലാത്ത ഒരു ഉപകരണം. തലച്ചോറിലെ രക്തയോട്ടത്തിന്റെ സൂചകം വെളിച്ചം കൊണ്ട് അളക്കാൻ ശ്രമിക്കുന്നു.",
+    "In short: Temple is a screenless device stuck on your temple that uses light to estimate a proxy for brain blood flow.",
+    null,
+    "Screenless · light-based · temple"
+   ],
+   [
+    "കമ്പനിയുടെ പഠനങ്ങൾ നല്ല ഫലം കാണിക്കുന്നു. പക്ഷേ സ്വതന്ത്ര, പിയർ റിവ്യൂ ചെയ്ത തെളിവ് ഇനിയും വരാനുണ്ട്.",
+    "The company's studies look good, but independent peer-reviewed proof is still to come.",
+    null,
+    "Independent proof · still pending"
+   ],
+   [
+    "ഇപ്പോൾ ഇത് ശബ്ദം കമ്പനത്തിലൂടെ കേൾക്കുന്ന എ ഐ കൂട്ടുകാരൻ കൂടിയാണ്. വില എൺപത്തിയയ്യായിരം രൂപ. ഡെലിവറി രണ്ടായിരത്തി ഇരുപത്തിയേഴിൽ.",
+    "It's now also an AI companion that hears through vibration. 85,000 rupees, shipping in 2027.",
+    null,
+    "AI companion · ₹85,000 · 2027"
+   ],
+   [
+    "ഇത് ഭാവിയുടെ ഉപകരണമാകുമോ, അതോ മറ്റൊരു ഹൈപ്പ് ആകുമോ എന്ന് സമയം പറയും.",
+    "Whether it becomes the device of the future or just more hype, time will tell.",
+    null,
+    "Future or hype? Time will tell"
+   ],
+   [
+    "എന്തായാലും, ഒരു ഇന്ത്യൻ കമ്പനി ലോകത്തിന് മുന്നിൽ ഇത്ര വലിയ ഒരു ഹാർഡ്‌വെയർ പരീക്ഷണം നടത്തുന്നത് അപൂർവമാണ്.",
+    "Either way, it's rare to see an Indian company attempt such a big hardware experiment on the world stage.",
+    null,
+    null
+   ],
+   [
+    "നിങ്ങൾ എൺപത്തിയയ്യായിരം രൂപ കൊടുത്ത് ഇത് വാങ്ങുമോ? അതോ കാത്തിരിക്കുമോ? നിങ്ങളുടെ ഉത്തരം കമന്റിൽ പറയൂ. എല്ലാ കമന്റുകളും ഞങ്ങൾ വായിക്കും.",
+    "Would you pay 85,000 rupees for it, or wait? Tell us in the comments. We read every one.",
+    null,
+    "Buy or wait? Comment below"
+   ]
+  ]
+ },
+ "S16": {
+  "head": [
+   "സബ്സ്ക്രൈബ് ചെയ്യൂ",
+   "Subscribe & follow"
+  ],
+  "fx": "outro",
+  "bg": [
+   "proc"
+  ],
+  "s": [
+   [
+    "ഈ വീഡിയോ ഇഷ്ടപ്പെട്ടെങ്കിൽ ഒരു ലൈക്ക് ചെയ്യൂ. ടെക്കും ആരോഗ്യവും ഇഷ്ടപ്പെടുന്ന കൂട്ടുകാർക്ക് ഇത് ഷെയർ ചെയ്യൂ.",
+    "If you liked this video, give it a like, and share it with friends who love tech and health.",
+    null,
+    "Like · Share"
+   ],
+   [
+    "ഇതുപോലെയുള്ള വ്യത്യസ്തമായ വിവരങ്ങൾക്കും പുതിയ അപ്ഡേറ്റുകൾക്കും ഈ ചാനൽ സബ്സ്ക്രൈബ് ചെയ്യൂ. ബെൽ ഐക്കൺ അമർത്താൻ മറക്കല്ലേ.",
+    "For more unique explainers and fresh updates like this, subscribe to the channel, and don't forget the bell icon.",
+    null,
+    "Subscribe · 🔔"
+   ],
+   [
+    "ഞങ്ങളുടെ ഇൻസ്റ്റാഗ്രാം പേജ് കാൽക്സൂക്ക് ഫോളോ ചെയ്യൂ. എല്ലാ ദിവസവും ചെറിയ റീലുകളിലൂടെ വലിയ വിവരങ്ങൾ അവിടെ കിട്ടും.",
+    "And follow our Instagram page, calcsouq, for big ideas in short reels every day.",
+    null,
+    "Instagram · @calcsouq"
+   ],
+   [
+    "അടുത്ത വീഡിയോയിൽ കാണാം. നന്ദി.",
+    "See you in the next video. Thank you.",
+    null,
+    null
+   ]
+  ]
+ }
+}

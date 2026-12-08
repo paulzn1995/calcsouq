@@ -258,6 +258,8 @@ Rule: every long YouTube video gets a 20–25 s vertical teaser reel (reading pa
 | 2026-12-07 | 20:15 IST | reel | no | - | cinematic | 2026-12-07-gold-one-proton-reel.mp4 | / | posted 7 Dec (Paulson asked 19:53) · media 17896719252621979 |
 | 2026-12-07 | 20:15 IST | story | no | - | - | 2026-12-07-gold-lab-made-story.jpg | / | posted 7 Dec · media 18126465808941528 |
 | 2026-12-07 | 20:15 IST | story | no | - | - | 2026-12-07-gold-quiz-story.jpg | / | posted 7 Dec · media 18113496365261462 |
+| 2026-12-09 | 18:00 IST | reel | no | 1500 | cinematic | 2026-12-08-temple-ml-teaser.mp4 | / | approved (YouTube teaser rule; post only after Paulson confirms the Temple video is live on YouTube) |
+| 2026-12-09 | 18:00 IST | story | no | - | - | 2026-12-08-temple-story.jpg | / | approved (same condition) |
 
 [2026-11-22 17:30]
 ```
@@ -880,4 +882,22 @@ Link in bio → EMI calculator
 Sources: RBI, Business Standard, ETV Bharat, 4–5 Dec 2026. Example numbers. Education only, not financial advice.
 Follow @calcsouq for more
 #HomeLoan #EMI #RepoRate #ഹോംലോൺ #MalayalamReels #calcsouq
+```
+
+[2026-12-09 reel · Temple teaser]
+```
+തലയിൽ ഒട്ടിക്കുന്ന ₹85,000-ന്റെ ഉപകരണം! 🤯
+Zomato founder Deepinder Goyal's 'Temple' claims to track blood flow to your brain.
+
+🧠 Company study, 60 people: brain 0.91 vs scalp 0.49
+⚠️ It's the company's own study, and doctors still doubt it
+💸 ₹85,000 · Batch 01 · delivery early 2027
+
+Everything explained in Malayalam. Full video on YouTube: link in bio (youtube.com/@calcsouq).
+
+Would you wear it, or wait for independent tests? Tell us below 👇
+കൂടുതൽ അറിയാൻ ചാനൽ സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+
+Sources: company preprint (Sept 2026), Business Today, TechCrunch. Education only, not medical advice.
+#Temple #DeepinderGoyal #Wearables #MalayalamTech #CalcSouq
 ```
