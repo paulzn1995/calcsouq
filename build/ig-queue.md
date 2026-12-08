@@ -859,3 +859,25 @@ Send this to the friend who says "just print more money".
 Biju is a fictional character. Education only, not investment advice.
 #Malayalam #RBI #Inflation #MoneyExplained #Economics #CalcSouq
 ```
+
+## 2026-12-08 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_08.py, pack build/youtube/2026-12-08-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Instagram copy (short 4 in the script) ends on a share/comment card with "Instagram @calcsouq ഫോളോ ചെയ്യൂ · YouTube-ൽ സബ്സ്ക്രൈബ് ചെയ്യൂ"; 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | 21:30 | reel | no | 4000 | lofi | 2026-12-08-emi-952-banks-hike-reel.mp4 | /loan-emi-calculator/ | approved |
+
+```captions
+[2026-12-08 21:30]
+ഹോം ലോൺ EMI എത്ര കൂടി? 🏠 Your home-loan EMI just went up.
+
+RBI raised the repo rate to 6.00% on 4 Dec. On 4–5 Dec, 9 banks (PNB, ICICI, BoB, Union Bank and more) raised loan rates by 0.50%.
+₹30 lakh, 20 years: 8.35% → 8.85% = EMI ₹25,751 → ₹26,703 (+₹952 a month, about ₹2.3 lakh more over 20 years if the rate stays).
+Your bank may raise the EMI or add months instead: check your new rate.
+
+EMI up or tenure up? Tell us below, and send this to someone with a home loan 👇
+Link in bio → EMI calculator
+Sources: RBI, Business Standard, ETV Bharat, 4–5 Dec 2026. Example numbers. Education only, not financial advice.
+Follow @calcsouq for more
+#HomeLoan #EMI #RepoRate #ഹോംലോൺ #MalayalamReels #calcsouq
+```

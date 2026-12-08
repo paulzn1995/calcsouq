@@ -19,3 +19,6 @@
 | 2026-11-25 | 2026-11-25-gold-2360-one-go-short.mp4 | — | പവന് ഒറ്റയടിക്ക് ₹2,360 കുറഞ്ഞു! Gold ₹91,360 #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload |
 | 2026-11-25 | 2026-11-25-sensex-1502-jump-short.mp4 | — | ഷെയർ വിപണി ഇന്ന് എത്ര കയറി? Sensex +1,502 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-11-25 | 2026-11-25-bitcoin-58600-half-short.mp4 | — | ബിറ്റ്കോയിൻ പകുതിയിലും താഴെ? Bitcoin $58,600 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-08 | 2026-12-08-emi-952-banks-hike-short.mp4 | — | ഹോം ലോൺ EMI എത്ര കൂടി? EMI +₹952 a month #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-08 | 2026-12-08-tesla-spacex-deal-off-short.mp4 | — | ഏറ്റവും വലിയ ഡീൽ പൊളിഞ്ഞു? Tesla −10.4% in a day #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-08 | 2026-12-08-mercury-to-gold-teaser-short.mp4 | — | മെർക്കുറി സ്വർണമാക്കാമോ? Mercury → Gold by fusion #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload |
