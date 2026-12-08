@@ -532,12 +532,104 @@ A(group="uae", slug="how-much-does-a-quarter-point-rate-rise-cost", tool="loan-e
 <p>A quick shortcut is 0.25% of the loan divided by 12: {_inr(_Q50[0])} × 0.25% ÷ 12 = {_inr(_SIMPLE)}. The true increase is lower, {_inr(_Q50[2])}, because the extra interest is spread over 240 payments while the balance falls. The shortcut is a fair upper bound for long loans.</p>
 <p>The real figure for you depends on three things: your outstanding balance, the months left, and whether the lender raises the EMI or extends the tenure. Extending the tenure costs more in total; see our guide on <a href="/guides/higher-emi-or-longer-tenure-after-rate-hike/">higher EMI or longer tenure</a>.</p>
 <h2>Why rates are in the news</h2>
-<p>In India, the Reserve Bank raised the repo rate by 0.25 points to 5.50% in October 2026, and October retail inflation came in at 6.09%, above the 6% upper tolerance band. The next policy decision is due on 4 December 2026. Loans linked to an external benchmark such as the repo rate usually reset at the next reset date set in your loan agreement, not on the day of the announcement.</p>
+<p>In India, the Reserve Bank raised the repo rate by 0.25 points to 5.50% in October 2026, and October retail inflation came in at 6.09%, above the 6% upper tolerance band. On 4 December 2026 it raised the rate again, by 0.50 points to 6.00%; see <a href="/guides/emi-increase-after-50-bps-repo-hike/">how much the 50 bps hike adds</a>. Loans linked to an external benchmark such as the repo rate usually reset at the next reset date set in your loan agreement, not on the day of the announcement.</p>
 <p>Elsewhere the same arithmetic applies to any floating-rate mortgage: put your balance, new rate and remaining term into the calculator.</p>
 """,
   faqs=[("How much does EMI increase for a 0.25% rate rise on ₹50 lakh?", f"About {_inr(_Q50[2])} a month on a 20-year loan moving from 8.50% to 8.75%, if the tenure stays the same."),
         ("When will my EMI change after a repo rate rise?", "Repo-linked loans change on the reset date in your loan agreement, often the start of the next month or quarter. Your lender will confirm the new rate."),
         ("Does a 0.25% rise cost more on a longer loan?", "Yes. The longer the remaining term, the more months the higher rate applies to, so the total extra interest is larger.")])
+
+# ---------------- Loans: 50 bp hike to 6% (answer pages, 8 Dec 2026) ----------------
+_H0, _H1 = 8.75, 9.25
+_HK = []
+for _L in (2_500_000, 5_000_000, 7_500_000, 10_000_000):
+    _e0 = _emi(_L, _H0, 240); _e1 = _emi(_L, _H1, 240); _mo = _months(_L, _H1, _e0)
+    _HK.append(dict(L=_L, e0=_e0, e1=_e1, up=_e1 - _e0, ext=_mo - 240, cost=(_e0 * _mo) - (_e1 * 240)))
+HIKE50_TABLE = ('<div class="scroll"><table><thead><tr><th>Loan</th><th class="n">EMI at 8.75%</th><th class="n">EMI at 9.25%</th>'
+    '<th class="n">Extra a month</th><th class="n">Or: extra months</th><th class="n">Extra interest if tenure extended</th></tr></thead><tbody>'
+    + "".join(f'<tr><td>{"₹1 crore" if h["L"] == 10_000_000 else f"₹{h[chr(76)]/1e5:g} lakh"}</td><td class="n">{_inr(h["e0"])}</td><td class="n">{_inr(h["e1"])}</td><td class="n">+{_inr(h["up"])}</td>'
+              f'<td class="n">+{_m.ceil(h["ext"] - 1e-9)}</td><td class="n">{_lakh(h["cost"])}</td></tr>' for h in _HK)
+    + "</tbody></table></div>")
+_H50 = _HK[1]
+_T3 = _emi(5_000_000, 9.25, 240) - _emi(5_000_000, 8.5, 240)
+
+A(group="uae", slug="emi-increase-after-50-bps-repo-hike", tool="loan-emi-calculator",
+  title="Repo Rate Hiked to 6%: How Much Will Your Home Loan EMI Go Up? (Table)",
+  h1="How much will my home loan EMI go up after the 50 bps repo rate hike?",
+  desc="The RBI raised the repo rate by 0.50 points to 6% on 4 December 2026. See the extra EMI for ₹25 lakh to ₹1 crore loans, how many months a longer tenure adds, and when your rate changes.",
+  keywords="emi increase after repo rate hike, 50 bps repo hike emi, repo rate 6% emi, how much will my emi increase, repo rate hike december 2026 home loan, emi on 50 lakh after rate hike, home loan tenure increase 28 months",
+  lede="A half-point rise adds about ₹320 a month per ₹10 lakh on a 20-year loan. If your bank keeps the EMI the same instead, the loan runs more than two years longer.",
+  body=f"""
+<h2>What changed</h2>
+<p>On 4 December 2026 the Reserve Bank of India raised the policy repo rate by 50 basis points, from 5.50% to <strong>6.00%</strong>, after a 25 basis point rise in October. Several banks passed it on within a day: Bank of Baroda, Indian Bank, Indian Overseas Bank and Bank of India each raised their repo-linked lending rate by 0.50 points, mostly from 5 December. Your own rate is that benchmark plus the spread in your loan agreement.</p>
+<h2>Extra EMI by loan size</h2>
+<p>The table assumes a 20-year loan whose rate moves from {_H0}% to {_H1}%, a 0.50 point rise applied to the full balance.</p>
+{HIKE50_TABLE}
+<p class="hint">Reducing-balance EMI formula, figures rounded. "Or: extra months" is how much longer the loan runs if the EMI stays at the old amount. The last column is the extra interest that costs compared with paying the higher EMI. L = lakh.</p>
+<h2>Worked example: ₹50 lakh</h2>
+<p>At {_H0}% over 20 years the EMI is {_inr(_H50["e0"])}. At {_H1}% it becomes {_inr(_H50["e1"])}, which is {_inr(_H50["up"])} more each month. If your lender keeps the EMI at {_inr(_H50["e0"])} instead, the loan needs about {_m.ceil(_H50["ext"] - 1e-9)} more months and you pay around {_inr(_H50["cost"])} more interest than with the higher EMI.</p>
+<p>Counting October as well, a loan that was at 8.50% before both rises and is now at 9.25% pays about {_inr(_T3)} more a month on ₹50 lakh.</p>
+<p>A quick rule: 0.50 points adds roughly ₹320 a month for every ₹10 lakh on a 20-year loan at these rates. Shorter remaining terms see a smaller rise in EMI but the same pattern.</p>
+<h2>When will my EMI change?</h2>
+<ul><li><strong>Repo-linked (external benchmark) loans</strong> move on the next reset date in your agreement. RBI rules require these to reset at least once every three months.</li>
+<li><strong>MCLR-linked loans</strong> change only on your loan's reset date, often once a year, and only after the bank revises its MCLR.</li>
+<li><strong>Fixed-rate loans</strong> do not change for the fixed period.</li></ul>
+<p>At a reset the lender may raise the EMI, extend the tenure or both, and must tell you how it affects you. Check the remaining tenure on your next statement, not only the EMI. Our guide on <a href="/guides/higher-emi-or-longer-tenure-after-rate-hike/">higher EMI or longer tenure</a> compares the two.</p>
+<p>To see your own figures, put your outstanding balance, new rate and remaining months into the <a href="/loan-emi-calculator/">loan EMI calculator</a>.</p>
+""",
+  faqs=[("How much will EMI increase on a ₹50 lakh home loan after the 50 bps hike?", f"About {_inr(_H50['up'])} a month on a 20-year loan moving from {_H0}% to {_H1}%, if the tenure stays the same."),
+        ("What is the repo rate now?", "6.00%, after the RBI's 50 basis point rise on 4 December 2026. It was 5.50% before."),
+        ("Why did my tenure go up instead of my EMI?", "Many lenders keep the EMI and extend the tenure on floating-rate loans. That costs more interest overall. You can usually ask the lender to raise the EMI instead."),
+        ("Does the hike affect fixed-rate loans?", "Not during the fixed-rate period. Only floating-rate loans reset with the benchmark.")])
+
+_PP, _PR, _PX = 5_000_000, 9.25, 500_000
+_PE = _emi(_PP, _PR, 240)
+_PI = _PE * 240 - _PP
+_KM = _months(_PP - _PX, _PR, _PE)
+_KI = _PE * _KM - (_PP - _PX)
+_LE = _emi(_PP - _PX, _PR, 240)
+_LI = _LE * 240 - (_PP - _PX)
+PREPAY_TABLE = ('<div class="scroll"><table><thead><tr><th>Option</th><th class="n">EMI</th><th class="n">Loan ends in</th><th class="n">Total interest</th><th class="n">Interest saved</th></tr></thead><tbody>'
+    f'<tr><td>No prepayment</td><td class="n">{_inr(_PE)}</td><td class="n">20 yr</td><td class="n">{_lakh(_PI)}</td><td class="n">–</td></tr>'
+    f'<tr><td>Prepay ₹5 lakh, keep EMI</td><td class="n">{_inr(_PE)}</td><td class="n">{_ym(_KM)}</td><td class="n">{_lakh(_KI)}</td><td class="n">{_lakh(_PI - _KI)}</td></tr>'
+    f'<tr><td>Prepay ₹5 lakh, lower EMI</td><td class="n">{_inr(_LE)}</td><td class="n">20 yr</td><td class="n">{_lakh(_LI)}</td><td class="n">{_lakh(_PI - _LI)}</td></tr>'
+    "</tbody></table></div>")
+_FD = 7.0
+AFTERTAX_TABLE = ('<div class="scroll"><table><thead><tr><th>Your income-tax rate</th><th class="n">7% deposit after tax</th><th class="n">Loan rate saved by prepaying</th></tr></thead><tbody>'
+    + "".join(f'<tr><td>{t}%</td><td class="n">{_FD * (1 - t / 100):.2f}%</td><td class="n">{_PR}%</td></tr>' for t in (0, 10, 20, 30))
+    + "</tbody></table></div>")
+
+A(group="uae", slug="should-i-prepay-home-loan-after-rate-hike", tool="loan-emi-calculator",
+  title="Should You Prepay Your Home Loan After a Rate Hike? (₹5 Lakh Worked Example)",
+  h1="Should I prepay my home loan after the rate hike?",
+  desc="What a ₹5 lakh part-prepayment does to a ₹50 lakh loan at 9.25%: keep the EMI and finish years earlier, or lower the EMI. Plus how to compare it with keeping the money in a deposit.",
+  keywords="should i prepay home loan after rate hike, prepay home loan or invest, part prepayment home loan calculator, prepay reduce emi or tenure, home loan prepayment benefit, prepayment charges floating rate loan rbi",
+  lede="A part-prepayment earns you your loan rate, guaranteed and after tax. Whether that beats your other uses for the money depends on a few numbers you can check yourself.",
+  body=f"""
+<h2>The short answer</h2>
+<p>Every rupee you prepay stops costing your loan rate. With home loan rates now higher after the repo rate rises of October and December 2026, that saving is larger than it was a few months ago. Whether to do it depends on your emergency savings, what else the money could earn after tax, and any tax benefit you get on loan interest.</p>
+<h2>Worked example: ₹5 lakh on a ₹50 lakh loan</h2>
+<p>Outstanding {_inr(_PP)} at {_PR}% with 20 years left: EMI {_inr(_PE)}. You prepay {_inr(_PX)} now. The lender will usually let you choose between keeping the EMI (the loan ends sooner) or lowering the EMI (the loan ends on the same date).</p>
+{PREPAY_TABLE}
+<p class="hint">Reducing-balance formula, prepayment made at the start, rate unchanged afterwards. L = lakh. The ₹5 lakh itself is not counted as interest saved.</p>
+<p>Keeping the EMI saves more than three times as much interest as lowering it, because the whole EMI keeps attacking a smaller balance. Lowering the EMI still helps if your monthly budget is the tight spot after the rate rise.</p>
+<h2>Prepay or keep the money?</h2>
+<p>Prepaying gives a certain return equal to your loan rate. A deposit or bond gives its rate minus income tax on the interest. The table compares a 7% deposit with a {_PR}% loan.</p>
+{AFTERTAX_TABLE}
+<p class="hint">Illustrative 7% deposit rate; tax rates shown before any cess or surcharge.</p>
+<p>Investments that may earn more, such as equity funds, also carry risk, and their returns are not guaranteed. If you claim a tax deduction on home loan interest, your effective loan rate is lower than the headline rate, which narrows the gap.</p>
+<h2>Before you prepay</h2>
+<ul><li>Keep an emergency fund. Money prepaid into a loan is hard to get back quickly.</li>
+<li>In India, banks and most other regulated lenders cannot charge a prepayment penalty on floating-rate loans taken by individuals for non-business purposes. Check your agreement for fixed-rate loans.</li>
+<li>Ask in writing whether the prepayment should reduce the tenure or the EMI; some lenders apply a default.</li>
+<li>Get a revised repayment schedule and check the new end date.</li></ul>
+<p>Try your own balance, rate and remaining months in the <a href="/loan-emi-calculator/">loan EMI calculator</a>. For what the money might grow to elsewhere, use the <a href="/compound-interest-calculator/">compound interest calculator</a>. See also <a href="/guides/emi-increase-after-50-bps-repo-hike/">how much the 50 bps hike adds to your EMI</a>.</p>
+<p class="hint">This page explains the arithmetic; it is not personal financial advice.</p>
+""",
+  faqs=[("Is it better to reduce EMI or tenure after a prepayment?", f"Reducing the tenure saves more interest. In our example a ₹5 lakh prepayment saves about {_lakh(_PI - _KI)} by keeping the EMI, against {_lakh(_PI - _LI)} by lowering it."),
+        ("Are there charges for prepaying a floating-rate home loan in India?", "No. RBI rules bar prepayment charges on floating-rate loans to individuals for non-business purposes. Fixed-rate loans may have charges, so check your agreement."),
+        ("Does prepaying early in the loan save more?", "Yes. Early in a loan most of each EMI is interest, so cutting the balance then removes more future interest."),
+        ("Does this work for loans outside India?", "The arithmetic is the same for any reducing-balance loan. Prepayment charges and tax rules differ by country and lender.")])
 
 # ---------------- Everyday / documents (25 Nov 2026) ----------------
 A(group="everyday", slug="how-to-calculate-percentage-of-marks", tool="percentage-calculator",
