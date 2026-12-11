@@ -350,3 +350,35 @@ def main(argv, art=None, tmp=None):
         sh.save(argv[1], quality=85); print(argv[1])
     else:
         for s in argv: render(s, tmp)
+
+# ---------------------------------------------------------------- realistic photo cover (Paulson, 12 Dec 2026) ----------
+def photo_cover(path, img_path, l1, l2, sub, focus=(.5, .5), ring=None, ring_r=90, zoom=1.0, tag="ലളിതമായി മനസ്സിലാക്കാം"):
+    """Cover built on a realistic photo-style still (never a cartoon): blurred photo background, big square photo crop
+    around `focus` (fractions of the image), optional gold ring + arrow on `ring` (fractions), red hook banner, subline.
+    Key content sits in the centre 4:5 crop (y 285-1635)."""
+    src = Image.open(img_path).convert("RGB")
+    bg = src.resize((W // 8, int(W // 8 * src.height / src.width))).filter(ImageFilter.GaussianBlur(3)).resize((W, H), Image.BILINEAR)
+    sc = max(W / bg.width, H / bg.height); bg = src.resize((int(src.width * sc), int(src.height * sc))).filter(ImageFilter.GaussianBlur(28))
+    bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
+    im = Image.blend(bg, Image.new("RGB", (W, H), (6, 8, 12)), .55)
+    side = int(min(src.width, src.height) / zoom); cx, cy = focus[0] * src.width, focus[1] * src.height
+    x0 = int(min(max(cx - side / 2, 0), src.width - side)); y0 = int(min(max(cy - side / 2, 0), src.height - side))
+    sq = src.crop((x0, y0, x0 + side, y0 + side)).resize((1000, 1000), Image.LANCZOS)
+    from PIL import ImageEnhance
+    sq = ImageEnhance.Contrast(ImageEnhance.Brightness(sq).enhance(1.12)).enhance(1.08)
+    m = Image.new("L", sq.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 999, 999), 46, fill=255)
+    im.paste(sq, (40, 620), m)
+    lay = Image.new("RGBA", (W * 2, H * 2), (0, 0, 0, 0)); d = D2(lay)
+    d.rect(40, 620, 1040, 1620, outline=(255, 214, 102, 255), r=46, width=6)
+    if ring:
+        rx = 40 + (ring[0] * src.width - x0) / side * 1000; ry = 620 + (ring[1] * src.height - y0) / side * 1000
+        d.ell(rx, ry, ring_r, ring_r, outline=GOLD2 + (255,), width=12)
+        ax, ay = rx + ring_r * 1.9, ry - ring_r * 1.9; arrow(d, (ax + 120, ay - 120), (rx + ring_r * .8, ry - ring_r * .8), (255, 220, 40), 18)
+    d.rect(40, 280, 1040, 560, fill=(226, 46, 46), r=46)
+    for txt, y, col in ((l1, 362, WHITE), (l2, 475, GOLD2)):
+        size = 104
+        while d.tlen(txt, size) > 920: size -= 4
+        d.text(540, y, txt, size, col)
+    d.text(540, 1690, sub, 50, WHITE, stroke=3, sfill=(0, 0, 0, 200))
+    d.rect(250, 1745, 830, 1825, fill=GOLD2 + (255,), r=40); d.text(540, 1786, tag, 42, INK)
+    lay = lay.resize((W, H), Image.LANCZOS); im.paste(lay, (0, 0), lay); im.save(path, quality=92); print(path)

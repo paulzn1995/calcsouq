@@ -35,8 +35,9 @@ Every agent that makes Instagram reels, YouTube Shorts or videos reads this firs
   of search phrases people type (English + Malayalam, e.g. "Temple device explained in Malayalam | ടെമ്പിൾ ഡിവൈസ്"),
   then 20-25 hashtags mixing topic, broad (#Science #TechNews), and Kerala reach tags (#MalayalamReels #KeralaReels
   #Malayali #Kerala). Instagram allows at most 30 hashtags.
-- **Cover / thumbnail.** Every reel gets a separate, attractive, curiosity-hook cover image (big bold line, the host's
-  reaction, the key object), passed as cover_url. Keep the key content inside the centre 4:5 area.
+- **Cover / thumbnail.** Every reel gets a separate, attractive, curiosity-hook cover image built on a realistic
+  photo-style image, never a cartoon (Paulson, 12 Dec 2026): big bold hook, the key object ringed, passed as cover_url
+  (explainer_kit.photo_cover). No company/news photos (copyright). Keep the key content inside the centre 4:5 area.
 
 ## Format A: 3D curiosity reel (daily, when ElevenLabs credits allow)
 - 15–25 s, 1080x1920, 3–4 AI 3D scenes of original characters/objects. Model: gemini-3.1-flash-lite-image, 9:16, 1K,

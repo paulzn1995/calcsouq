@@ -7,7 +7,7 @@ no brand logos, no copyrighted characters or music. Facts: 2 sources each, saved
 ## 0. Budget (ElevenLabs credits)
 - mcp ElevenLabs account_get_usage: remaining = character_limit - character_count.
 - Narration costs about 0.56 credits per Malayalam character (about 650-750 for a 70 s reel).
-- remaining < 900: do NOT make a video. Tell Paulson credits are too low (next reset date from the usage call) and stop.
+- remaining < 1,150 (narration + one realistic cover still): do NOT make a video. Tell Paulson credits are too low (next reset date from the usage call) and stop.
 - New music bed (ElevenLabs Music, about 900 credits for 2 min, ~7.5 per second) only if remaining after narration
   is above 8,000. Otherwise no music (Paulson: new music for each video or no music; never reuse a track).
 
@@ -47,9 +47,14 @@ no brand logos, no copyrighted characters or music. Facts: 2 sources each, saved
   things popping in as the host says them (use K.ts(s, k) = start of sentence k). Labels max ~4 words, big (>= 40 px).
 - Panel area is 1000x720 (drawn at 2x via D2). Host bottom-left, speech bubble right, both automatic.
 - Poses per sentence: explain, point_up, point_left, think, shrug, surprise, count, both_up, wave, point_self, rest.
+- COVER = REALISTIC PHOTO STYLE, NEVER A CARTOON (Paulson, 12 Dec 2026). Generate one photo-realistic still of the key
+  object/place (ElevenLabs image, model gemini-3.1-flash-lite-image, ~206 credits, estimate first; "Hyper-realistic
+  cinematic photo ... no text, no logos, no recognisable real people"). The sandbox can't download it directly: open its
+  content_url in the cloud browser and save a screenshot, or reuse a realistic still already in build/reel_assets.
+  Never use a company's or a news site's photos (copyright). Then build the cover with
+  K.photo_cover(out, still, l1, l2, sub, focus=(x,y), ring=(x,y)) and look at it.
 - Check: python3 build/reel_<slug>.py --sheet /tmp/sheet.jpg and look at it (Read). Fix overlaps, cut text, empty
-  panels. Then --cover /tmp/cover.jpg with a cover_art(d) for the middle band (y 680-1000): the key object, big and
-  bright, plus sparkles. Look at it. The cover must make people curious (big question, the surprising object).
+  panels. The cover must make people curious (big question, the surprising object ringed in gold).
 - Render: python3 build/reel_<slug>.py R1 R2 ... (two processes in parallel, half the scenes each), then --segments.
   Copy the cover to build/static/media/ig/<YYYY-MM-DD>-<slug>-cover.jpg.
 
