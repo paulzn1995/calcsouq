@@ -949,3 +949,8 @@ Sources: company preprint (Sept 2026), Business Today, Deccan Herald. Education 
 ```
 
 - 2026-12-12 01:40 Dubai: Paulson asked for more tags/search words on the last two reels. Captions cannot be edited through the API, so a comment from @calcsouq with search keywords (English + Malayalam) and 22 hashtags was added to each: Temple simple reel (comment 18123301648990487) and mercury-to-gold reel (comment 17957772342125878). New cover for the gold reel: media/ig/2026-12-12-hg2au-reel-cover.jpg (posted reels cannot change cover via API).
+
+## 2026-12-12 · Card tap explainer (posted 02:25 Dubai)
+- Topic picked by Paulson from 3 options (inspired by a trending Veritasium video on how credit cards work; own script + animation).
+- Instagram media 18116211176609597 · 97 s · realistic cover static/media/ig/2026-12-13-card-tap-cover.jpg · no music.
+- Composition OKJnd5KOC00tJdskwCeh (flow Lvp3ap5rYs0BfCrbXJW2), generation 3Vy65y5xIXW8Q5g4MQTt. Script: build/reel_card_tap.py, build/youtube/reels/2026-12-13-card-tap/.

@@ -26,4 +26,5 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
 (the daily run adds what it found here, with the channel/video that inspired it and the date)
 
 ## Done
+- 2026-12-12 How a card tap works (credit/debit contactless) — IG 18116211176609597
 - 2026-12-12 Temple device, explained simply (pilot for this format)
