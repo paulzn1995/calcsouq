@@ -263,6 +263,7 @@ Rule: every long YouTube video gets a 20–25 s vertical teaser reel (reading pa
 | 2026-12-09 | 20:30 IST | reel | no | 1500 | cinematic | 2026-12-08-whoop-vs-temple-ml-teaser.mp4 | / | approved (YouTube teaser rule; post only after Paulson confirms the WHOOP vs Temple video is live) |
 | 2026-12-09 | 20:30 IST | story | no | - | - | 2026-12-08-whoop-vs-temple-story.jpg | / | approved (same condition) |
 | 2026-12-12 | 01:15 Dubai | reel | no | - | cinematic | ElevenLabs composition 4zeX7uzYvMYcbvjrtzCg (2-min Malayalam mercury-to-gold explainer, segments in media/yt/2026-12-12-hg2au-reel) | / | posted 12 Dec (Paulson asked 00:48 Dubai) · media 17933437533181812 |
+| 2026-12-12 | 08:01 Dubai | reel | no | - | new ElevenLabs music bed | ElevenLabs composition bBrXRy7PuWKHDLQ8if5c (simple animated Temple explainer, host character; segments media/yt/2026-12-12-temple-simple) · cover media/ig/2026-12-12-temple-simple-cover.jpg | / | approved (Paulson asked 01:12 Dubai to post this morning; scheduled task posts it) |
 
 [2026-11-22 17:30]
 ```
@@ -926,3 +927,23 @@ Prices: whoop.in and Temple pre-order price, 8 Dec 2026. Education only, not med
 
 [2026-12-12 reel · Mercury to gold, 2-min explainer] posted · media 17933437533181812
 Caption: Malayalam/English hook, 6 fact lines (79 vs 80 protons, neutron-star gold, Marathon Fusion Hg-198 -> Au-197, ~2 t/GWth/yr simulation, catches, ~3,500 t mines), comment + share prompt, subscribe/follow line, sources, hashtags. Script and renderer: build/youtube/reels/2026-12-12-hg2au-2min/, build/reel_hg2au_2min.py.
+
+[2026-12-12 morning reel · Temple simple]
+```
+₹85,000-ന്റെ ഈ കുഞ്ഞു കല്ല് എന്താണ്? 🤔 ടെമ്പിൾ, ലളിതമായി!
+What is this ₹85,000 gold pebble people stick on their head? Explained simply.
+
+🧠 തലച്ചോറിലേക്കുള്ള രക്തയോട്ടം അളക്കും എന്ന് കമ്പനി
+🔦 മൊബൈൽ ടോർച്ച് ട്രിക്ക്: വെളിച്ചം കൊണ്ട് അളക്കുന്ന വിധം
+❓ ഡോക്ടർമാരുടെ സംശയം: അളക്കുന്നത് തലച്ചോറോ, തൊലിയോ?
+📊 കമ്പനിയുടെ സ്വന്തം പഠനം: 60 പേർ, പുറത്തുള്ള പരിശോധന ബാക്കി
+🏷️ ₹85,000 · ഡെലിവറി 2027 · ആശുപത്രി ഉപകരണമല്ല
+
+നിങ്ങൾ വാങ്ങുമോ, കാത്തിരിക്കുമോ? കമന്റിൽ പറയൂ 👇
+Send this to a friend who loves gadgets 📲
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+
+Sources: company preprint (Sept 2026), Business Today, Deccan Herald. Education only, not medical advice.
+#Temple #DeepinderGoyal #Wearables #MalayalamTech #ScienceInMalayalam #CalcSouq
+```
