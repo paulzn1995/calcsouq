@@ -19,6 +19,21 @@ Every agent that makes Instagram reels, YouTube Shorts or videos reads this firs
 6. **Story.** A character, a problem, a turn. A 3D character on a journey beats a list.
 7. **Identity.** "Which one are you?" "Are you the 1 in 10?" Gets comments.
 
+## Paulson, 12 Dec 2026: simple, character-led, fresh music (applies to every new video and reel)
+- **Simple words for common people.** Everyday Malayalam a school student or a grandparent understands. One idea per
+  scene, everyday comparisons (the phone-torch-on-finger trick, the heart as a pump). No jargon unless it is explained
+  in the same breath. If a sentence needs a second listen, rewrite it.
+- **An animated character explains.** Use the CalcSouq host (build/reel_temple_simple.py: talking mouth synced to the
+  narration's word timings, blinks, gestures, speech-bubble captions) or another original character. Simple animated
+  drawings beside him, built step by step as he speaks.
+- **Proper pacing.** About 1.5-2 s of breathing room after each scene so the animation finishes; captions in short
+  chunks (max ~5 lines in the bubble), shown as they are spoken.
+- **Music.** Never reuse the same background track across videos. Either generate a new music bed for that video
+  (ElevenLabs Music, about 900 credits for 2 min) or use no music. The old reel_audio soundtrack is retired for
+  narrated videos.
+- **Cover / thumbnail.** Every reel gets a separate, attractive, curiosity-hook cover image (big bold line, the host's
+  reaction, the key object), passed as cover_url. Keep the key content inside the centre 4:5 area.
+
 ## Format A: 3D curiosity reel (daily, when ElevenLabs credits allow)
 - 15–25 s, 1080x1920, 3–4 AI 3D scenes of original characters/objects. Model: gemini-3.1-flash-lite-image, 9:16, 1K,
   ~206 credits per image (estimate_only first). When credits are plentiful, one Veo 3.1 Lite 4 s clip (~1,212 credits)
