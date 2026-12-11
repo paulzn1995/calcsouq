@@ -82,7 +82,7 @@ def ik(S, T, a=128, b=124, out=-1):
     ang = base + out * math.acos(c); E = (S[0] + a * math.cos(ang), S[1] + a * math.sin(ang))
     Tn = (S[0] + d * math.cos(base), S[1] + d * math.sin(base)); return E, Tn
 
-def host_sprite(t, pose_a, pose_b, mix, talk, blink, brow, glow, mouthO=0.0):
+def host_sprite(t, pose_a, pose_b, mix, talk, blink, brow, glow, mouthO=0.0, pebble=True):
     im = Image.new("RGBA", (CW * 2, CH * 2), (0, 0, 0, 0)); d = D2(im)
     bob = math.sin(t * 2.1) * 4; hy = 300 + bob; nod = math.sin(t * 9.0) * 3 * talk
     pa, pb = POSES[pose_a], POSES[pose_b]
@@ -126,6 +126,9 @@ def host_sprite(t, pose_a, pose_b, mix, talk, blink, brow, glow, mouthO=0.0):
     d.poly([(236, my - 20), (280, my - 30), (324, my - 20), (316, my - 8), (280, my - 16), (244, my - 8)], fill=HAIR)
     # the Temple pebble on his right temple (viewer's left), with a soft glow when it matters
     px, py = 176, hy - 36 + nod
+    if not pebble:
+        for Sh, T, out in arms_front: arm(Sh, T, out)
+        return im.resize((CW, CH), Image.LANCZOS)
     if glow > .02:
         for r, a in ((46, 45), (36, 80)): d.ell(px, py, r, r * .8, fill=A(GOLD2, a * glow))
     d.ell(px, py, 25, 18, fill=(176, 126, 20)); d.ell(px - 2, py - 2, 22, 15, fill=GOLD); d.ell(px - 8, py - 7, 7, 4, fill=(255, 240, 190))
