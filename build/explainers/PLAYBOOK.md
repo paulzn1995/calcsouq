@@ -1,4 +1,9 @@
 # Daily explainer reel playbook (CalcSouq Instagram, Malayalam)
+## RULE (Paulson, 12 Dec 2026) — topic confirmation + top quality
+- Never make or post a reel until Paulson has picked the topic. Each day first send him 3 options
+  (title ML+EN, cover hook, what viewers learn, why it's trending, cover image idea) and wait for "1/2/3".
+- Quality bar is top class: check frames at full size before rendering, readable pacing,
+  animated host, realistic click-bait cover, facts checked with 2 sources.
 
 Read first: AGENTS.md, build/CONTENT_STRATEGY.md (esp. "Paulson, 12 Dec 2026"), build/explainers/topics.md, the end of
 build/ig-queue.md. Never log in anywhere. Never upload to YouTube (Paulson does that). No real people's likeness,
