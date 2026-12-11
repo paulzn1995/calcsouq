@@ -262,6 +262,7 @@ Rule: every long YouTube video gets a 20–25 s vertical teaser reel (reading pa
 | 2026-12-08 | 19:50 IST | story | no | - | - | 2026-12-08-temple-story.jpg | / | posted 8 Dec 19:50 IST (Paulson asked) · media 17964517362258628 |
 | 2026-12-09 | 20:30 IST | reel | no | 1500 | cinematic | 2026-12-08-whoop-vs-temple-ml-teaser.mp4 | / | approved (YouTube teaser rule; post only after Paulson confirms the WHOOP vs Temple video is live) |
 | 2026-12-09 | 20:30 IST | story | no | - | - | 2026-12-08-whoop-vs-temple-story.jpg | / | approved (same condition) |
+| 2026-12-12 | 01:15 Dubai | reel | no | - | cinematic | ElevenLabs composition 4zeX7uzYvMYcbvjrtzCg (2-min Malayalam mercury-to-gold explainer, segments in media/yt/2026-12-12-hg2au-reel) | / | posted 12 Dec (Paulson asked 00:48 Dubai) · media 17933437533181812 |
 
 [2026-11-22 17:30]
 ```
@@ -921,3 +922,7 @@ WHOOP, Temple or neither? Tell us below 👇
 Prices: whoop.in and Temple pre-order price, 8 Dec 2026. Education only, not medical or financial advice.
 #WHOOP #Temple #Wearables #MalayalamTech #CalcSouq
 ```
+
+
+[2026-12-12 reel · Mercury to gold, 2-min explainer] posted · media 17933437533181812
+Caption: Malayalam/English hook, 6 fact lines (79 vs 80 protons, neutron-star gold, Marathon Fusion Hg-198 -> Au-197, ~2 t/GWth/yr simulation, catches, ~3,500 t mines), comment + share prompt, subscribe/follow line, sources, hashtags. Script and renderer: build/youtube/reels/2026-12-12-hg2au-2min/, build/reel_hg2au_2min.py.
