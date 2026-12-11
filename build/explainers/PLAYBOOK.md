@@ -85,6 +85,8 @@ no brand logos, no copyrighted characters or music. Facts: 2 sources each, saved
   "Follow @calcsouq for more" / a search-phrase line (English + Malayalam phrases people type) /
   20-25 hashtags (topic + broad + #MalayalamReels #KeralaReels #Malayali #Kerala #ExplainedSimply), 30 max.
   Captions can't be edited later through the API, so get it right first time.
+- Right after posting, add a create_comment on the new media with MORE search words (English + Malayalam phrases)
+  and 20 extra hashtags not used in the caption (Paulson, 12 Dec 2026: tags and search words on every video).
 - Log the post in build/ig-queue.md (row + caption block with media id), move the topic to "Done" in topics.md,
   commit and push.
 
