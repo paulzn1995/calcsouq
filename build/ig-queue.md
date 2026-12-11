@@ -263,7 +263,7 @@ Rule: every long YouTube video gets a 20–25 s vertical teaser reel (reading pa
 | 2026-12-09 | 20:30 IST | reel | no | 1500 | cinematic | 2026-12-08-whoop-vs-temple-ml-teaser.mp4 | / | approved (YouTube teaser rule; post only after Paulson confirms the WHOOP vs Temple video is live) |
 | 2026-12-09 | 20:30 IST | story | no | - | - | 2026-12-08-whoop-vs-temple-story.jpg | / | approved (same condition) |
 | 2026-12-12 | 01:15 Dubai | reel | no | - | cinematic | ElevenLabs composition 4zeX7uzYvMYcbvjrtzCg (2-min Malayalam mercury-to-gold explainer, segments in media/yt/2026-12-12-hg2au-reel) | / | posted 12 Dec (Paulson asked 00:48 Dubai) · media 17933437533181812 |
-| 2026-12-12 | 08:01 Dubai | reel | no | - | new ElevenLabs music bed | ElevenLabs composition bBrXRy7PuWKHDLQ8if5c (simple animated Temple explainer, host character; segments media/yt/2026-12-12-temple-simple) · cover media/ig/2026-12-12-temple-simple-cover.jpg | / | approved (Paulson asked 01:12 Dubai to post this morning; scheduled task posts it) |
+| 2026-12-12 | 08:01 Dubai | reel | no | - | new ElevenLabs music bed | ElevenLabs composition bBrXRy7PuWKHDLQ8if5c (simple animated Temple explainer, host character; segments media/yt/2026-12-12-temple-simple) · cover media/ig/2026-12-12-temple-simple-cover.jpg | / | posted 12 Dec 01:31 Dubai (Paulson asked "post it now" at 01:30) · media 17899456371616936 · the 08:01 scheduled reminder must NOT post it again |
 
 [2026-11-22 17:30]
 ```
