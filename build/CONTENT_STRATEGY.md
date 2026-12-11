@@ -31,6 +31,10 @@ Every agent that makes Instagram reels, YouTube Shorts or videos reads this firs
 - **Music.** Never reuse the same background track across videos. Either generate a new music bed for that video
   (ElevenLabs Music, about 900 credits for 2 min) or use no music. The old reel_audio soundtrack is retired for
   narrated videos.
+- **Tags and search words in the caption from the start** (posted captions can't be edited through the API): a line
+  of search phrases people type (English + Malayalam, e.g. "Temple device explained in Malayalam | ടെമ്പിൾ ഡിവൈസ്"),
+  then 20-25 hashtags mixing topic, broad (#Science #TechNews), and Kerala reach tags (#MalayalamReels #KeralaReels
+  #Malayali #Kerala). Instagram allows at most 30 hashtags.
 - **Cover / thumbnail.** Every reel gets a separate, attractive, curiosity-hook cover image (big bold line, the host's
   reaction, the key object), passed as cover_url. Keep the key content inside the centre 4:5 area.
 

@@ -947,3 +947,5 @@ Follow @calcsouq for more
 Sources: company preprint (Sept 2026), Business Today, Deccan Herald. Education only, not medical advice.
 #Temple #DeepinderGoyal #Wearables #MalayalamTech #ScienceInMalayalam #CalcSouq
 ```
+
+- 2026-12-12 01:40 Dubai: Paulson asked for more tags/search words on the last two reels. Captions cannot be edited through the API, so a comment from @calcsouq with search keywords (English + Malayalam) and 22 hashtags was added to each: Temple simple reel (comment 18123301648990487) and mercury-to-gold reel (comment 17957772342125878). New cover for the gold reel: media/ig/2026-12-12-hg2au-reel-cover.jpg (posted reels cannot change cover via API).
