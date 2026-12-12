@@ -954,3 +954,22 @@ Sources: company preprint (Sept 2026), Business Today, Deccan Herald. Education 
 - Topic picked by Paulson from 3 options (inspired by a trending Veritasium video on how credit cards work; own script + animation).
 - Instagram media 18116211176609597 · 97 s · realistic cover static/media/ig/2026-12-13-card-tap-cover.jpg · no music.
 - Composition OKJnd5KOC00tJdskwCeh (flow Lvp3ap5rYs0BfCrbXJW2), generation 3Vy65y5xIXW8Q5g4MQTt. Script: build/reel_card_tap.py, build/youtube/reels/2026-12-13-card-tap/.
+
+## 2026-12-12 · Runaway truck ramp explainer (posted ~20:45 Dubai)
+- Topic picked by Paulson ("2") from 3 options (inspired by Practical Engineering "Runaway Truck Ramps Are Weird", 1 Dec 2026, ~2.1M views; own script + animation).
+- Instagram media 18117918140156246 · 97 s · realistic cover (composited in the ElevenLabs sandbox from the still + build/static/media/ig/2026-12-13-truck-ramp-overlay.png; site copy static/media/ig/2026-12-13-truck-ramp-cover.jpg is an upscaled 576x1024 preview) · no music.
+- Narration nodes/sessions/gens: build/youtube/reels/2026-12-13-truck-ramp/. Composition 31g7HAWvpEiByhKP8ERp (flow Lvp3ap5rYs0BfCrbXJW2), generation XLSLLyRllxkDMCT1673S. Cover flow vLNDq3tt4ZEP1jkyxIsN (still qV5VdckaAb6xba9JX02O, export node qtd05YBkDOGFeeVlcCoO).
+- Note: R5 word timings for the last sentence came back zero-length from ElevenLabs; interpolated 7.8-10.4 s (checked against the audio's loudness).
+- Note for future runs: no cloud browser here; the still can't be downloaded. Composite covers in ElevenLabs creative_execute_sandbox, export through an image-transform node (place source op) to get a full_res_url, and look at it with creative_get_generations.
+- Search-words/hashtag comment: create_comment failed twice (Windsor "unknown error"); see report.
+Caption:
+```
+ബ്രേക്ക് പോയ ലോറി എങ്ങനെ നിൽക്കും? 🚛⛰️
+How do you stop a truck with no brakes? The gravel escape lane, explained simply.
+🔥 നീണ്ട ഇറക്കത്തിൽ ബ്രേക്ക് ചുട്ടുപഴുത്താൽ പിടുത്തം കുറയും
+🪨 എസ്കേപ്പ് റാമ്പ്: ഏകദേശം 1 മീറ്റർ ആഴത്തിൽ അയഞ്ഞ ചരൽ
+🎯 മൂർച്ചയുള്ള മെറ്റൽ അല്ല, ഉരുണ്ട കല്ല്: ചക്രം മുങ്ങി വേഗം തീരും
+🧱 മതിൽ അല്ല: ചരൽ പതുക്കെ നിർത്തും, പിന്നെ റിക്കവറി വണ്ടി
+⚙️ ചുരം ഇറങ്ങുമ്പോൾ ന്യൂട്രൽ വേണ്ട, ചെറിയ ഗിയർ
+ഏത് ചുരത്തിലാണ് ഇതുപോലൊരു റാമ്പ് വേണ്ടത്? കമന്റിൽ പറയൂ 👇 / YouTube + website + subscribe/follow lines / search phrases / 23 hashtags
+```

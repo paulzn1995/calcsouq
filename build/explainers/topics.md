@@ -29,7 +29,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   fibres (Engadget; Vocus); grapnel lift + splice, 10-20 days, ~22 repair ships (Gulf News; Vocus);
   SMW4 + IMEWE cut near Jeddah 6 Sep 2025 slowed UAE, India, Saudi, Pakistan (Al Jazeera; The National);
   SMW3 + SAFE land at Kochi (submarinenetworks.com).
-- 2026-12-12 #2 Runaway truck ramps: the gravel "escape road" that stops a truck with no brakes
+- 2026-12-12 #2 (PICKED by Paulson, posted, see Done) Runaway truck ramps: the gravel "escape road" that stops a truck with no brakes
   (inspired by Practical Engineering "Runaway Truck Ramps Are Weird", 1 Dec 2026, ~2.09M views in 5 days, vidIQ).
   Facts: brakes overheat on long downhills (Wikipedia; ADOT); loose round gravel bed sinks the wheels and soaks up
   speed (Wikipedia; ADOT); gravity/sand/net types (Wikipedia); NHAI proposed brake-failure exit ramps at Katraj, Pune
@@ -44,5 +44,6 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
 (the daily run adds what it found here, with the channel/video that inspired it and the date)
 
 ## Done
+- 2026-12-12 Runaway truck ramps (gravel escape lane) — IG 18117918140156246
 - 2026-12-12 How a card tap works (credit/debit contactless) — IG 18116211176609597
 - 2026-12-12 Temple device, explained simply (pilot for this format)
