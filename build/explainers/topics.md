@@ -22,6 +22,24 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
 - How a microwave oven heats food
 - How noise-cancelling headphones make silence
 
+## Proposed (waiting for Paulson's pick: "1", "2" or "3")
+- 2026-12-12 #1 Deep-sea internet cables: what happens when one is cut and how ships fix it
+  (inspired by Cleo Abram "So You Just Cut A Deep Sea Internet Cable", 30 Nov 2026, ~2.9M views by 8 Dec, vidIQ).
+  Facts: ~99% of international traffic on subsea cables, 500+ cables (ITU; Engadget); garden-hose thick, hair-thin
+  fibres (Engadget; Vocus); grapnel lift + splice, 10-20 days, ~22 repair ships (Gulf News; Vocus);
+  SMW4 + IMEWE cut near Jeddah 6 Sep 2025 slowed UAE, India, Saudi, Pakistan (Al Jazeera; The National);
+  SMW3 + SAFE land at Kochi (submarinenetworks.com).
+- 2026-12-12 #2 Runaway truck ramps: the gravel "escape road" that stops a truck with no brakes
+  (inspired by Practical Engineering "Runaway Truck Ramps Are Weird", 1 Dec 2026, ~2.09M views in 5 days, vidIQ).
+  Facts: brakes overheat on long downhills (Wikipedia; ADOT); loose round gravel bed sinks the wheels and soaks up
+  speed (Wikipedia; ADOT); gravity/sand/net types (Wikipedia); NHAI proposed brake-failure exit ramps at Katraj, Pune
+  (Construction World).
+- 2026-12-12 #3 Stealth planes: how a giant jet looks like a small bird on radar
+  (inspired by Veritasium "Stealth is so much weirder than I thought", 7 Dec 2026, ~5.6M views in 2 days, vidIQ).
+  Facts: angled shape bounces radar away + absorbent coating (CSIS; HowStuffWorks); B-2 RCS ~1,000x smaller than
+  B-52 at similar size (CSIS); F-117 "radar signature of a small bird" (HowStuffWorks); hidden engines, cooled exhaust
+  (CSIS); not invisible, just hard to track (CSIS).
+
 ## Trending this week
 (the daily run adds what it found here, with the channel/video that inspired it and the date)
 
