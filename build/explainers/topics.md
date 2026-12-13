@@ -40,26 +40,44 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   B-52 at similar size (CSIS); F-117 "radar signature of a small bird" (HowStuffWorks); hidden engines, cooled exhaust
   (CSIS); not invisible, just hard to track (CSIS).
 
-- 2026-12-13 #1 Rogue waves: the 25-metre "impossible" wave that rises from a calm-ish sea
+- 2026-12-13 #1 (Paulson asked for different topics) Rogue waves: the 25-metre "impossible" wave that rises from a calm-ish sea
   (inspired by Veritasium "Are Rogue Waves Real?", 25 Nov 2026, ~13.2M views by 8 Dec, vidIQ).
   Facts: rogue = more than twice the size of surrounding waves; constructive interference + current focusing
   (NOAA Ocean Service; Wikipedia "Rogue wave"); Draupner wave 1 Jan 1995, North Sea, 25.6 m when significant wave
   height was ~12 m (Wikipedia "Draupner wave"; Wikipedia "Rogue wave").
-- 2026-12-13 #2 Why astronauts float on the space station (gravity there is ~90%, they are falling!)
+- 2026-12-13 #2 (Paulson asked for different topics) Why astronauts float on the space station (gravity there is ~90%, they are falling!)
   (inspired by Veritasium short "Why do astronauts on the International Space Station float?", 1 Dec 2026,
   ~0.94M views in 7 days, vidIQ). Facts: free fall, ~90% of ground gravity, ~28,000 km/h, one lap ~90 min
   (NASA "What is microgravity"; Universe Today). India link: first Indian on the ISS was Shubhanshu Shukla (Ax-4, 2025).
-- 2026-12-13 #3 Can a person have two hearts? (piggyback heart transplant + the octopus's three hearts)
+- 2026-12-13 #3 (Paulson asked for different topics) Can a person have two hearts? (piggyback heart transplant + the octopus's three hearts)
   (inspired by Kurzgesagt "Could You Have Two Hearts?", 7 Dec 2026, ~0.96M views in 2 days, vidIQ).
   Facts: heterotopic/"piggyback" transplant, new heart beside the old, both pump; first by Christiaan Barnard 1974;
   ~150 done worldwide; done at Apollo Hyderabad 2018 (IFLScience; Scientific American; Time 1974 "One Man, Two Hearts");
   octopus: 3 hearts, blue copper blood, main heart pauses while swimming (Live Science; Scientific American).
 
+- 2026-12-13 round 2 #1 The quietest room on Earth: where you hear your own heartbeat
+  (inspired by Cleo Abram short "How Quiet Are the World's Quietest Rooms?", 13 Nov 2026, ~1.72M views, vidIQ).
+  Facts: Microsoft Building 87 anechoic chamber, Guinness ~-20 dBA (2015), beat Orfield Labs (-13 dB); wedge
+  absorbers, room isolated from the building on springs, layers of concrete and steel; visitors hear heartbeat,
+  breathing, ringing, lose balance; longest stay ~55 min (CNN; NBC News).
+- 2026-12-13 round 2 #2 Why robots still can't use hands like us (AI can write poems but can't hold an egg)
+  (inspired by Cleo Abram short "Why Robots Suck At Hands", 20 Nov 2026, ~2.97M views, vidIQ).
+  Facts: thousands of touch receptors in fingertips, no sensors like that; many motors in small space, delicate,
+  expensive; data overload; Moravec's paradox: chess easy, picking up a chess piece hard; most factory robots use
+  two-finger grippers (Columbia Engineering; Smithsonian).
+- 2026-12-13 round 2 #3 "Free" airport lounge with your card: who really pays?
+  (inspired by Wendover Productions "The Airport Lounge Race", 21 Nov 2026, ~1.15M views, vidIQ).
+  Facts: the bank / Priority Pass pays the lounge per visit (~US$25-35), airlines pay for business-class guests
+  (~US$40-60); schemes bet you won't use all visits; banks now cap free visits and charge after (One Mile at a Time;
+  Mainly Miles, Aug 2026).
+
 ## Trending this week
 - 2026-12-13 Veritasium "Are Rogue Waves Real?" (25 Nov, 13.2M); Veritasium "Randomness is a lie" (18 Nov, 5.9M);
   Cleo Abram "So You Just Cut A Deep Sea Internet Cable" (30 Nov, 2.9M); Kurzgesagt "Could You Have Two Hearts?"
   (7 Dec, 0.96M in 2 days); Real Engineering "A New Way to Achieve Nuclear Fusion" (5 Dec, 1.0M);
-  Mark Rober "I Played Tug-of-War with a Shark" (4 Dec, 0.81M); Practical Engineering truck ramps (1 Dec, 2.1M, done).
+  Mark Rober "I Played Tug-of-War with a Shark" (4 Dec, 0.81M); Practical Engineering truck ramps (1 Dec, 2.1M, done);
+  Cleo Abram "Why Robots Suck At Hands" (20 Nov, 2.97M); Cleo Abram "How Quiet Are the World's Quietest Rooms?" (13 Nov, 1.72M);
+  Wendover "The Airport Lounge Race" (21 Nov, 1.15M); Johnny Harris "How one tiny island could save our oceans" (5 Dec, 1.52M).
 (the daily run adds what it found here, with the channel/video that inspired it and the date)
 
 ## Done
