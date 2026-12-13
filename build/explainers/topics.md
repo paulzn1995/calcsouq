@@ -65,7 +65,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   Facts: thousands of touch receptors in fingertips, no sensors like that; many motors in small space, delicate,
   expensive; data overload; Moravec's paradox: chess easy, picking up a chess piece hard; most factory robots use
   two-finger grippers (Columbia Engineering; Smithsonian).
-- 2026-12-13 round 2 #3 "Free" airport lounge with your card: who really pays?
+- 2026-12-13 round 2 #3 (PICKED by Paulson, posted, see Done) "Free" airport lounge with your card: who really pays?
   (inspired by Wendover Productions "The Airport Lounge Race", 21 Nov 2026, ~1.15M views, vidIQ).
   Facts: the bank / Priority Pass pays the lounge per visit (~US$25-35), airlines pay for business-class guests
   (~US$40-60); schemes bet you won't use all visits; banks now cap free visits and charge after (One Mile at a Time;
@@ -81,6 +81,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
 (the daily run adds what it found here, with the channel/video that inspired it and the date)
 
 ## Done
+- 2026-12-13 Free airport lounge with your card: who pays? — IG 18078914678764967
 - 2026-12-13 Why robots can't use hands like us (robot hand / egg, Moravec's paradox) — IG 18138681271702754
 - 2026-12-12 Runaway truck ramps (gravel escape lane) — IG 18117918140156246
 - 2026-12-12 How a card tap works (credit/debit contactless) — IG 18116211176609597

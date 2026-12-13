@@ -994,3 +994,16 @@ Comment (not posted):
 
 #RobotArm #Automation #MachineLearning #Gadgets #TechNews #Innovation #Futurism #Sensors #Haptics #Bionics #Mechatronics #Factory #Industry40 #TechReels #ScienceReels #Curiosity #DidYouKnow #FactsDaily #MalayalamVideos #Keralam
 ```
+
+## 2026-12-13 · Airport lounge explainer (posted ~17:55 Dubai)
+- Paulson asked for option 3 too ("Add 3rd one also airport free lounge") (inspired by Wendover Productions "The Airport Lounge Race", 21 Nov 2026, ~1.15M views; own script + animation; India rules checked: HDFC Regalia Gold Rs 60,000/quarter, RuPay Platinum debit lounge ended 1 Apr 2026).
+- Instagram media 18078914678764967 · 92.1 s · realistic cover static/media/ig/2026-12-13-airport-lounge-cover.jpg (lounge at night, plain gold card ringed, no logos) · no music.
+- Files: build/reel_airport_lounge.py, build/youtube/reels/2026-12-13-airport-lounge/. Composition TX91lDNYFalUaoSXob0d (flow Lvp3ap5rYs0BfCrbXJW2), generation jhcJwF1yJBax7xSXUpW5; speech starts match scene starts; -15.9 LUFS. Cover still J9KFL3UqZwsl4yrfKCN5 (flow vLNDq3tt4ZEP1jkyxIsN).
+- Search-words/hashtag comment: create_comment failed again (Windsor "unknown error"); text below for Paulson.
+Caption: hook (ML + EN) / 5 fact lines (bank pays ~Rs 800 / $25-35, airline pays business class $40-60, the buffet bet, Rs 60,000 quarter rule on some cards, RuPay Platinum debit ended 1 Apr 2026) / comment question / share line / YouTube + website + subscribe/follow lines / search phrases / "rules differ, check your bank app" + sources / 23 hashtags.
+Comment (not posted):
+```
+🔎 free lounge access credit card India | airport lounge rules 2026 | lounge access spend condition | Priority Pass explained | who pays for lounge | business class lounge | debit card lounge access stopped | ലൗഞ്ച് ആക്സസ് | എയർപോർട്ട് ലൗഞ്ച് ഫ്രീ | കാർഡ് നിയമം മാറി | യാത്ര ടിപ്സ് മലയാളം | പണം ലളിതമായി
+
+#LoungeLife #TravelHacks #AirportLife #FlyingTips #CardBenefits #RewardPoints #CreditCardIndia #BankingTips #FinanceTips #MoneyMatters #TravelIndia #DubaiMalayali #NRIMalayali #PravasiMalayali #TravelReels #FinanceReels #SmartMoney #DidYouKnow #MalayalamVideos #Keralam
+```
