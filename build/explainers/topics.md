@@ -60,7 +60,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   Facts: Microsoft Building 87 anechoic chamber, Guinness ~-20 dBA (2015), beat Orfield Labs (-13 dB); wedge
   absorbers, room isolated from the building on springs, layers of concrete and steel; visitors hear heartbeat,
   breathing, ringing, lose balance; longest stay ~55 min (CNN; NBC News).
-- 2026-12-13 round 2 #2 Why robots still can't use hands like us (AI can write poems but can't hold an egg)
+- 2026-12-13 round 2 #2 (PICKED by Paulson, posted, see Done) Why robots still can't use hands like us (AI can write poems but can't hold an egg)
   (inspired by Cleo Abram short "Why Robots Suck At Hands", 20 Nov 2026, ~2.97M views, vidIQ).
   Facts: thousands of touch receptors in fingertips, no sensors like that; many motors in small space, delicate,
   expensive; data overload; Moravec's paradox: chess easy, picking up a chess piece hard; most factory robots use
@@ -81,6 +81,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
 (the daily run adds what it found here, with the channel/video that inspired it and the date)
 
 ## Done
+- 2026-12-13 Why robots can't use hands like us (robot hand / egg, Moravec's paradox) — IG 18138681271702754
 - 2026-12-12 Runaway truck ramps (gravel escape lane) — IG 18117918140156246
 - 2026-12-12 How a card tap works (credit/debit contactless) — IG 18116211176609597
 - 2026-12-12 Temple device, explained simply (pilot for this format)

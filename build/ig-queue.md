@@ -973,3 +973,24 @@ How do you stop a truck with no brakes? The gravel escape lane, explained simply
 ⚙️ ചുരം ഇറങ്ങുമ്പോൾ ന്യൂട്രൽ വേണ്ട, ചെറിയ ഗിയർ
 ഏത് ചുരത്തിലാണ് ഇതുപോലൊരു റാമ്പ് വേണ്ടത്? കമന്റിൽ പറയൂ 👇 / YouTube + website + subscribe/follow lines / search phrases / 23 hashtags
 ```
+
+## 2026-12-13 · Robot hands explainer (posted ~17:40 Dubai)
+- Topic picked by Paulson ("2", second round of options) (inspired by Cleo Abram "Why Robots Suck At Hands", 20 Nov 2026, ~2.97M views; own script + animation).
+- Instagram media 18138681271702754 · 93.6 s · realistic cover static/media/ig/2026-12-13-robot-hands-cover.jpg (built from the 1024 px preview of the still; a full-res composite is on cover flow vLNDq3tt4ZEP1jkyxIsN, export node 92X60JvKQCUOgxdw8zkk, but IG needs a JPEG so the site copy was used) · no music.
+- Narration nodes/sessions/gens: build/youtube/reels/2026-12-13-robot-hands/ (nodes.json maps node id -> scene; the composition's template_node_id is the node id). Composition 0cUwVGoI5mmETiwxtyPY (flow Lvp3ap5rYs0BfCrbXJW2), generation L08A3WBSD1dRgXAnnvJD; speech starts checked against scene starts (all within 0.1 s), -15.7 LUFS.
+- Note: R3 word timings came back zero-length; interpolated inside librosa speech spans (see sources.md).
+- Note for future runs: build/youtube/reels/2026-12-13-truck-ramp/nodes.json and sessions.json are mislabelled (sessions.json holds node ids).
+- Search-words/hashtag comment: create_comment failed twice again (Windsor "unknown error"); comment text below for Paulson to paste.
+Caption:
+```
+റോബോട്ടിന് മുട്ട പിടിക്കാൻ എന്താ ഇത്ര പാട്? 🤖🥚
+AI can beat a chess champion, but a robot still struggles to hold an egg. Why? Explained simply.
+🧩 മൊറാവെക് പാരഡോക്സ് / ✋ 27 എല്ലുകൾ, 30-ലധികം പേശികൾ / ✨ ഏകദേശം 17,000 സ്പർശന സെൻസറുകൾ / 📷 തൊടുന്ന ഭാഗം ക്യാമറ കാണില്ല / 🦾 ഫാക്ടറി റോബോട്ടുകൾക്ക് 2 വിരൽ
+നിങ്ങളുടെ വീട്ടിൽ റോബോട്ട് ആദ്യം ചെയ്യേണ്ട പണി ഏത്? കമന്റിൽ പറയൂ 👇 / share line / YouTube + website + subscribe/follow lines / search phrases / sources / 24 hashtags
+```
+Comment (not posted):
+```
+🔎 robot hand egg | why robots are bad at hands | robot touch sensor | tactile sensing robots | robot gripper explained | AI vs robots | how robots learn | humanoid robot hands | robot hands Malayalam | റോബോട്ട് എങ്ങനെ പ്രവർത്തിക്കുന്നു | റോബോട്ടിക്സ് മലയാളം | എഐ മലയാളം | ടെക്നോളജി മലയാളം | ശാസ്ത്രം ലളിതമായി | മനുഷ്യ കൈ അത്ഭുതം
+
+#RobotArm #Automation #MachineLearning #Gadgets #TechNews #Innovation #Futurism #Sensors #Haptics #Bionics #Mechatronics #Factory #Industry40 #TechReels #ScienceReels #Curiosity #DidYouKnow #FactsDaily #MalayalamVideos #Keralam
+```
