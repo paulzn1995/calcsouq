@@ -1007,3 +1007,17 @@ Comment (not posted):
 
 #LoungeLife #TravelHacks #AirportLife #FlyingTips #CardBenefits #RewardPoints #CreditCardIndia #BankingTips #FinanceTips #MoneyMatters #TravelIndia #DubaiMalayali #NRIMalayali #PravasiMalayali #TravelReels #FinanceReels #SmartMoney #DidYouKnow #MalayalamVideos #Keralam
 ```
+
+## 2026-12-14 · Jeddah Tower explainer (posted ~18:20 Dubai)
+- Topic picked by Paulson ("1") from 3 options (inspired by The B1M "Will They Actually Finish The World's Tallest Building?", 9 Dec 2026, ~2.3M views; own script + animation).
+- Instagram media 18490282369113256 · 98 s · realistic cover static/media/ig/2026-12-14-jeddah-tower-cover.jpg (AI dusk photo of an unfinished supertall with cranes, top ringed) · no music.
+- Files: build/reel_jeddah_tower.py, build/youtube/reels/2026-12-14-jeddah-tower/ (nodes.json = node id -> scene, sessions.json = scene -> session id, gens.json, sources.md). Composition aw4UyTLIDasQlh8pZw0l (flow Lvp3ap5rYs0BfCrbXJW2), generation 0vjOUShzbMemtjlBWaBd; speech starts match scene starts (within 0.1 s); -15.5 LUFS. Cover still hxwcNLeg4h2Jk9j8cxH3 (flow vLNDq3tt4ZEP1jkyxIsN).
+- Note for future runs: creative_get_generations saves the still's 1024 px preview under ~/.claude/projects/.../tool-results/mcp-ElevenLabs-blob-*.jpg; at 1:1 / 1K that is full resolution, so photo_cover can be built locally (no sandbox compositing needed).
+- Search-words/hashtag comment: create_comment failed twice again (Windsor "unknown error"); text below for Paulson.
+Caption: hook (ML + EN) / 5 fact lines (828 m vs 1,000+ m, 167 floors; 270 piles 100+ m deep + 5 m raft; wind vortices sway; three-wing tapering shape; stalled 2018, restarted 2025, 500 m now, target 2028) / comment question / share line / YouTube + website + subscribe/follow lines / search phrases / sources / 23 hashtags.
+Comment (not posted):
+```
+🔎 Jeddah Tower update | Kingdom Tower Jeddah | 1 km tower | tallest building in the world | how tall buildings resist wind | skyscraper foundation explained | Burj Khalifa vs Jeddah Tower | Saudi mega projects | ജിദ്ദ ടവർ എത്ര ഉയരം | ബുർജ് ഖലീഫ vs ജിദ്ദ ടവർ | കെട്ടിടം എങ്ങനെ നിൽക്കുന്നു | എഞ്ചിനീയറിംഗ് മലയാളം | ശാസ്ത്രം ലളിതമായി
+
+#KingdomTower #JeddahTowerUpdate #Supertall #Megatall #StructuralEngineering #WindEngineering #Foundation #TallBuildings #Dubai #UAE #RedSea #EngineeringReels #Pravasi #NRIMalayali #MalayalamVideos #Keralam #DidYouKnow #FactsDaily #ScienceReels #Curiosity
+```
