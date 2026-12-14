@@ -71,7 +71,33 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   (~US$40-60); schemes bet you won't use all visits; banks now cap free visits and charge after (One Mile at a Time;
   Mainly Miles, Aug 2026).
 
+- 2026-12-14 #1 Jeddah Tower: how do you build a 1 km tower on sand by the Red Sea? (piles, Y-shaped core, wind)
+  (inspired by The B1M "Will They Actually Finish The World's Tallest Building?", 9 Dec 2026, ~2.3M views, readthebit).
+  Facts: target at least 1,008 m vs Burj Khalifa 828 m; 167 floors (Wikipedia "Jeddah Tower"; B1M site);
+  passed 500 m / 125th floor early Dec 2026, ~5 floors a month, completion target 2028 (journalarta 9 Dec 2026;
+  Construction Week Saudi); 270 piles up to 105 m deep under a ~4.5-5 m concrete raft (Wikipedia; journalarta; B1M);
+  Y-shaped tapering shape confuses the wind (B1M); restarted Jan 2025 after stalling since 2018 (Wikipedia; Dezeen).
+- 2026-12-14 #2 Lightning: 5x hotter than the Sun's surface, and why you're safe inside a car (not because of the tyres)
+  (inspired by Mark Rober's lightning video, listed as "I Cooked Steak with Lightning", late Nov 2026, ~23M views,
+  NexLev; he caught rocket-triggered lightning at Langmuir Lab, New Mexico (NMT news 10 Dec; TechEBlog 4 Dec)).
+  Facts: heats air to ~50,000 °F / ~27,700 °C, ~5x the Sun's surface (NWS weather.gov; AccuWeather); car's metal shell
+  carries current around you to the ground, tyres don't protect you (AccuWeather; NWS); can strike the same place twice
+  (AccuWeather); Kerala: ranked 1st among states for lightning deaths 1979-2011, peak Apr-May and Oct-Nov,
+  Kottayam/Idukki most hit, many deaths indoors (inkl/The Hindu; The Wire Science / CESS).
+- 2026-12-14 #3 Neptune: the planet with 2,000 km/h winds where it may rain diamonds
+  (inspired by Kurzgesagt "Something Is Very Wrong Inside Neptune", ~2 Dec 2026, ~7.8M views, NexLev; GIGAZINE 3 Dec).
+  Facts: winds over 2,000 km/h, fastest in the solar system (NASA; Space.com); one orbit = 165 Earth years, day ~16 h
+  (NASA; Space.com); 80%+ of mass a hot dense fluid of water, methane, ammonia (NASA; Space.com); carbon squeezed into
+  diamonds that sink, backed by 2017 lab tests (Space.com; GIGAZINE); magnetic field tipped ~47 deg (NASA; Space.com);
+  Great Dark Spot (1989) could hold the whole Earth (NASA).
+
 ## Trending this week
+- 2026-12-14 The B1M "Will They Actually Finish The World's Tallest Building?" (Jeddah Tower, 9 Dec, 2.3M);
+  Mark Rober lightning video "I Cooked Steak with Lightning" (late Nov, ~23M); Mark Rober "I Tested The World's Most
+  Dangerous Animals" (~late Nov, ~34M); Kurzgesagt "Something Is Very Wrong Inside Neptune" (~2 Dec, 7.8M);
+  Kurzgesagt "This AI Company Is Ripping Us Off" (~4 Dec, 10M); Veritasium "Stealth is so much weirder" (7 Dec, 5.6M);
+  Cleo Abram "So You Just Cut A Deep Sea Internet Cable" (3.4M); B1M "This $110M Bridge Could Change Construction
+  Forever" (7 Dec, 0.85M); Wendover "The Decay of the National Park Service" (1 Dec, 0.87M).
 - 2026-12-13 Veritasium "Are Rogue Waves Real?" (25 Nov, 13.2M); Veritasium "Randomness is a lie" (18 Nov, 5.9M);
   Cleo Abram "So You Just Cut A Deep Sea Internet Cable" (30 Nov, 2.9M); Kurzgesagt "Could You Have Two Hearts?"
   (7 Dec, 0.96M in 2 days); Real Engineering "A New Way to Achieve Nuclear Fusion" (5 Dec, 1.0M);
