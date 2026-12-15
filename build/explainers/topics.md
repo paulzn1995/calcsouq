@@ -91,24 +91,24 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   diamonds that sink, backed by 2017 lab tests (Space.com; GIGAZINE); magnetic field tipped ~47 deg (NASA; Space.com);
   Great Dark Spot (1989) could hold the whole Earth (NASA).
 
-- 2026-12-15 #1 Nokia 3310: why the old phone survives a fall and today's phone cracks
+- 2026-12-15 #1 പഴയ നോക്കിയ വീണാൽ പൊട്ടാത്തത് എന്തുകൊണ്ട്? / Nokia 3310: why the old phone survives a fall and today's phone cracks
   (inspired by Real Engineering "The Insane Engineering of Nokia 3310", 12 Dec 2026, ~790K views in 3 days, vidIQ).
   Facts: ~126 million sold, announced 1 Sep 2000, 133 g (Wikipedia; TechRadar); thick polycarbonate shell and plastic,
-  not glass, screen (AEANET; Today You Should Know / Glitchback partly); screen sits ~1 mm below the shell, parts on
-  spring connectors pop apart instead of breaking (Today You Should Know ONLY: find a 2nd source before scripting);
+  not exposed glass, screen (AEANET; BGR); small screen recessed below the shell (BGR; Today You Should Know);
+  when dropped it pops into body, cover and battery, which spreads the impact (BGR; Today You Should Know);
   900 mAh battery, 260 h official standby (TechRadar; Glitchback); not truly indestructible (AEANET).
-- 2026-12-15 #2 The world's deadliest animal is in your bedroom: the mosquito and its six needles
+- 2026-12-15 #2 ലോകത്തെ ഏറ്റവും അപകടകാരിയായ ജീവി നിങ്ങളുടെ മുറിയിലുണ്ട്! / The world's deadliest animal is in your bedroom: the mosquito and its six needles
   (inspired by Mark Rober "I Tested The World's Most Dangerous Animals", 21 Nov 2026, ~36.5M views, tubestats; the
   animals in his video could not be checked, the mosquito is our own angle).
   Facts: ~725,000 deaths a year from mosquito-borne disease (WHO estimate via Interesting Engineering; NPR/WUSF
   "hundreds of thousands"); malaria alone ~634,000 deaths in 2025 (WHO report via TimesLIVE 9 Dec 2026); six needles:
   2 saw, 2 hold skin open, 1 straw, 1 saliva (NPR/WUSF; Interesting Engineering); only females bite, blood is for eggs
   (BrainFacts; NPR/WUSF); finds you by breath CO2, then heat and smell (BrainFacts; Interesting Engineering for CO2).
-- 2026-12-15 #3 What happens inside the chip when you ask an AI a question?
+- 2026-12-15 #3 AI-യോട് ചോദിച്ചാൽ ചിപ്പിനുള്ളിൽ എന്താണ് നടക്കുന്നത്? / What happens inside the chip when you ask an AI a question?
   (inspired by Branch Education "How do AI Processors Work?", 11 Dec 2026, ~512K views in 4 days, vidIQ).
   Facts: CPU has tens of strong cores, AI chip has 10,000+ simple ones working together (ByteByteGo: H100 ~17,000;
   LearnOpenCV: 10,752 on GA102; NVIDIA blog "thousands"); the work is mostly multiply-and-add (ByteByteGo; NVIDIA blog);
-  answer comes one token at a time, 70B model ~140 trillion operations per pass (ByteByteGo ONLY: 2nd source needed).
+  answer comes one small piece (token) at a time, each needing a full pass (ByteByteGo; E2E Networks).
 
 ## Trending this week
 - 2026-12-15 Mark Rober "I Tested The World's Most Dangerous Animals" (21 Nov, 36.5M); Mark Rober "I Caught Lightning in a
