@@ -1021,3 +1021,17 @@ Comment (not posted):
 
 #KingdomTower #JeddahTowerUpdate #Supertall #Megatall #StructuralEngineering #WindEngineering #Foundation #TallBuildings #Dubai #UAE #RedSea #EngineeringReels #Pravasi #NRIMalayali #MalayalamVideos #Keralam #DidYouKnow #FactsDaily #ScienceReels #Curiosity
 ```
+
+## 2026-12-15 · Mosquito explainer (posted ~17:56 Dubai)
+- Topic picked by Paulson ("2") from 3 options (inspired by Mark Rober "I Tested The World's Most Dangerous Animals", 21 Nov 2026, ~36.5M views; the mosquito is our own angle; own script + animation).
+- Instagram media 18152671243566069 (https://www.instagram.com/reel/Dg-L9F4hZv1/) · 86.5 s · realistic cover static/media/ig/2026-12-15-mosquito-cover.jpg (AI macro photo of a mosquito in a bedroom, needle ringed) · no music.
+- Files: build/reel_mosquito.py, build/youtube/reels/2026-12-15-mosquito/ (nodes, sessions, gens, sources.md). Composition 77ATkdmIZOoK0cYLF6yN (flow Lvp3ap5rYs0BfCrbXJW2), generation F3rM5xypTCPHN87hT5NK; audio ends on plan (84.6 s); -15.9 LUFS. Cover still AxtFPzOdt3L2JUtpDkil (flow vLNDq3tt4ZEP1jkyxIsN).
+- Kit change: explainer_kit.photo_cover has adir=(dx, dy), the side the gold arrow comes from, so it need not cover the subject.
+- Search-words/hashtag comment: create_comment failed (Windsor "unknown error"); text below for Paulson.
+Caption: hook (ML + EN) / 5 fact lines (7 lakh+ vs ~1 lakh deaths; breath, heat, smell; 6 needles; only females bite; empty water weekly) / comment question / share line / YouTube + website + subscribe/follow lines / search phrases / sources / 23 hashtags.
+Comment (not posted):
+```
+🔎 world's deadliest animal | mosquito explained | how mosquitoes find you in the dark | why only female mosquitoes bite | mosquito life cycle | how to stop mosquitoes at home | dengue prevention | കൊതുക് ശല്യം മാറാൻ | കൊതുക് എങ്ങനെ കടിക്കുന്നു | മലേറിയ എങ്ങനെ പകരുന്നു | ഡെങ്കിപ്പനി തടയാം | പെൺകൊതുക് | ശാസ്ത്രം ലളിതമായി | ആരോഗ്യം മലയാളം
+
+#MosquitoFacts #MosquitoControl #DengueFever #DenguePrevention #MalariaAwareness #PublicHealth #HealthTips #AnimalFacts #NatureFacts #ScienceReels #ScienceFacts #Curiosity #FactsDaily #MalayalamFacts #MalayalamVideos #Keralam #Pravasi #NRIMalayali #MonsoonHealth #LearnOnReels
+```

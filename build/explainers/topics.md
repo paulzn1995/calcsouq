@@ -97,7 +97,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   not exposed glass, screen (AEANET; BGR); small screen recessed below the shell (BGR; Today You Should Know);
   when dropped it pops into body, cover and battery, which spreads the impact (BGR; Today You Should Know);
   900 mAh battery, 260 h official standby (TechRadar; Glitchback); not truly indestructible (AEANET).
-- 2026-12-15 #2 ലോകത്തെ ഏറ്റവും അപകടകാരിയായ ജീവി നിങ്ങളുടെ മുറിയിലുണ്ട്! / The world's deadliest animal is in your bedroom: the mosquito and its six needles
+- 2026-12-15 #2 (PICKED by Paulson, posted, see Done) ലോകത്തെ ഏറ്റവും അപകടകാരിയായ ജീവി നിങ്ങളുടെ മുറിയിലുണ്ട്! / The world's deadliest animal is in your bedroom: the mosquito and its six needles
   (inspired by Mark Rober "I Tested The World's Most Dangerous Animals", 21 Nov 2026, ~36.5M views, tubestats; the
   animals in his video could not be checked, the mosquito is our own angle).
   Facts: ~725,000 deaths a year from mosquito-borne disease (WHO estimate via Interesting Engineering; NPR/WUSF
@@ -132,6 +132,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
 (the daily run adds what it found here, with the channel/video that inspired it and the date)
 
 ## Done
+- 2026-12-15 The world's deadliest animal: the mosquito and its six needles — IG 18152671243566069
 - 2026-12-14 Jeddah Tower: how a 1 km tower stands (piles, three-wing shape vs wind) — IG 18490282369113256
 - 2026-12-13 Free airport lounge with your card: who pays? — IG 18078914678764967
 - 2026-12-13 Why robots can't use hands like us (robot hand / egg, Moravec's paradox) — IG 18138681271702754
