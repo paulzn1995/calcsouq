@@ -352,7 +352,7 @@ def main(argv, art=None, tmp=None):
         for s in argv: render(s, tmp)
 
 # ---------------------------------------------------------------- realistic photo cover (Paulson, 12 Dec 2026) ----------
-def photo_cover(path, img_path, l1, l2, sub, focus=(.5, .5), ring=None, ring_r=90, zoom=1.0, tag="ലളിതമായി മനസ്സിലാക്കാം"):
+def photo_cover(path, img_path, l1, l2, sub, focus=(.5, .5), ring=None, ring_r=90, zoom=1.0, tag="ലളിതമായി മനസ്സിലാക്കാം", adir=(1, -1)):
     """Cover built on a realistic photo-style still (never a cartoon): blurred photo background, big square photo crop
     around `focus` (fractions of the image), optional gold ring + arrow on `ring` (fractions), red hook banner, subline.
     Key content sits in the centre 4:5 crop (y 285-1635)."""
@@ -373,7 +373,7 @@ def photo_cover(path, img_path, l1, l2, sub, focus=(.5, .5), ring=None, ring_r=9
     if ring:
         rx = 40 + (ring[0] * src.width - x0) / side * 1000; ry = 620 + (ring[1] * src.height - y0) / side * 1000
         d.ell(rx, ry, ring_r, ring_r, outline=GOLD2 + (255,), width=12)
-        ax, ay = rx + ring_r * 1.9, ry - ring_r * 1.9; arrow(d, (ax + 120, ay - 120), (rx + ring_r * .8, ry - ring_r * .8), (255, 220, 40), 18)
+        L_ = ring_r * 1.9 + 120; arrow(d, (rx + adir[0] * L_, ry + adir[1] * L_), (rx + adir[0] * ring_r * .95 / max(math.hypot(*adir) / 1.19, 1e-6), ry + adir[1] * ring_r * .95 / max(math.hypot(*adir) / 1.19, 1e-6)), (255, 220, 40), 18)
     d.rect(40, 280, 1040, 560, fill=(226, 46, 46), r=46)
     for txt, y, col in ((l1, 362, WHITE), (l2, 475, GOLD2)):
         size = 104
