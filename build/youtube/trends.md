@@ -1,6 +1,24 @@
 # Trend watch (newest first)
 Used by the long-video, Shorts, reels and answer-page agents. Phrases are what people type into Google/YouTube search.
 
+## 16 Dec 2026 (Wednesday)
+Phrases marked * appear in this week's Google Trends India lists or Google's Year in Search 2026. The others come from current headlines and page titles; Google Trends volumes could not be read directly.
+1. **RBI repo rate jumps to 6%: home loan EMI** — +50 bp on 4 Dec (5.50% → 6.00%); nine banks raised their loan benchmarks by 0.50 points, most from 5 Dec; SBI's MCLR rose on 15 Dec. Next RBI decision 5 Feb 2027.
+   - ML: "ഇ എം ഐ എത്ര കൂടും", "ഭവന വായ്പ പലിശ", "റിപ്പോ നിരക്ക് 6%", "ഹോം ലോൺ EMI കൂടി"
+   - EN: "rbi repo rate 6%", "home loan emi increase december 2026", "sbi mclr hike", "increase emi or tenure"
+2. **Prepay the home loan or open an FD?** — the follow-up question now that both loan and FD rates are up. (Long video script ready 16 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-16-prepay-or-fd-malayalam.)
+   - ML: "ഹോം ലോൺ നേരത്തെ അടയ്ക്കണോ", "ലോൺ അടയ്ക്കണോ എഫ് ഡി ഇടണോ"
+   - EN: "prepay home loan or fd", "prepay home loan or invest 2026", "reduce emi or tenure after prepayment"
+3. **Gold price in Kerala** — ₹93,800 a pavan on 15 Dec, down ₹400 in a day; December high ₹96,800 (5–6 Dec). "Gold rate today" was India's top search of 2026. The Fed raised rates on 9 Dec and projects more hikes in 2027.
+   - ML: "സ്വർണവില ഇന്ന്", "ഇന്നത്തെ സ്വർണ വില", "പവൻ വില"
+   - EN: "gold rate today"*, "silver rate today"*, "gold price silver price"*, "fed rate decision"*
+4. **FD rates after the hike** — top rates for seniors: Federal Bank and CSB Bank 7.75%, South Indian Bank 7.70%, Canara Bank 7.45% (555 days).
+   - ML: "എഫ് ഡി പലിശ നിരക്ക്", "ഏത് ബാങ്കിൽ എഫ് ഡി", "മുതിർന്ന പൗരന്മാർക്ക് എഫ് ഡി പലിശ"
+   - EN: "fd interest rates december 2026", "highest fd rates senior citizens", "fd rates after repo hike"
+5. **Inflation 6.17%** — November CPI, released 14 Dec, up from 6.09%; food 9.04%, onions +118% and garlic +66% in a year.
+   - ML: "വിലക്കയറ്റം", "ഉള്ളി വില", "പച്ചക്കറി വില കൂടി"
+   - EN: "cpi data today"*, "cpi inflation november 2026", "onion price today kerala"
+
 ## 25 Nov 2026 (Wednesday)
 1. **FD rates are up: open an FD now or wait for 4 Dec?** — banks raised FD rates in November after the 7 Oct repo hike (5.25% → 5.50%): HDFC Bank up to 6.60% / 7.20% senior from 4 Nov; Federal Bank 7.40% senior (18 m, 2–<3 y) from 12 Nov; Bank of Baroda 555 days 6.85% / 7.35% senior; small finance banks up to ~8.6% senior. Savers ask whether to lock now or wait for the RBI. (Long video made 25 Nov.)
    - ML: "എഫ് ഡി പലിശ നിരക്ക്", "ഏത് ബാങ്കിൽ എഫ് ഡി", "എഫ് ഡി ഇപ്പോൾ ഇടണോ", "മുതിർന്ന പൗരന്മാർക്ക് എഫ് ഡി പലിശ"
