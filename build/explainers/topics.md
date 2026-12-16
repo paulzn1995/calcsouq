@@ -110,7 +110,33 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   LearnOpenCV: 10,752 on GA102; NVIDIA blog "thousands"); the work is mostly multiply-and-add (ByteByteGo; NVIDIA blog);
   answer comes one small piece (token) at a time, each needing a full pass (ByteByteGo; E2E Networks).
 
+- 2026-12-16 #1 194 വയസ്സ്! ഇന്നും ജീവിച്ചിരിക്കുന്ന ആമ / Jonathan, the 194-year-old tortoise: why does he live so long?
+  (inspired by Cleo Abram short "How Is Jonathan SO OLD?!", 1 Dec 2026, ~1.34M views by 8 Dec, vidIQ; his 194th birthday was in
+  the news this month). Facts: age is an ESTIMATE: fully grown when brought to St Helena from the Seychelles in 1882, so hatched by
+  ~1832 (Wikipedia; Live5 News 14 Dec 2026); official birthday 4 Dec 1832 given in 2022 (PopSci); Guinness oldest known living land
+  animal (Wikipedia; Live5); sight and smell mostly gone, hearing excellent (Wikipedia; Live5); 287 gene variants linked to DNA
+  repair, inflammation, insulin, cancer suppression, and gene switches like a much younger tortoise's (ScienceDaily; Discover
+  Wildlife; Science Advances adw8887) - linked, not proven cause; death post on 1 Apr 2026 was a hoax (Wikipedia; PopSci).
+  Re-check he is alive on the day of posting.
+- 2026-12-16 #2 എല്ലില്ലാത്ത തുമ്പിക്കൈക്ക് ഇത്ര ശക്തി എങ്ങനെ? / How an elephant's trunk works: no bones, ~90,000 muscle bundles
+  (inspired by Zack D. Films short "How An Elephant Trunk Works", 6 Dec 2026, ~4.5M views by 9 Dec, vidIQ).
+  Facts: no bones, works like a tongue (ScienceInsights; loveelephants.org); ~90,000 muscle bundles, not 90,000 muscles, from a
+  2023 scan of one Asian calf (same two); not a straw: sucks water up, then squirts it into the mouth (loveelephants.org; Georgia Tech
+  for the suction); ~3 litres a second, air at ~530 km/h, nostrils widen up to 30%, can hold a tortilla chip without breaking it
+  (Georgia Tech, single study); Asian elephant one "finger", African two (ScienceInsights; loveelephants.org).
+- 2026-12-16 #3 കറന്റ് കമ്പിയിൽ ഇരിക്കുന്ന കാക്കയ്ക്ക് ഷോക്കടിക്കാത്തത് എന്തുകൊണ്ട്? / Why doesn't a crow on a power line get a shock?
+  (inspired by Practical Engineering "Why Are There So Many Different Transmission Towers?", 17 Nov 2026, ~1.92M views by 9 Dec,
+  vidIQ; the crow is our own angle). Facts: both feet at the same voltage, no current through the body; touching a second wire or
+  the ground is deadly (MIT; National Grid); high voltage = less loss on the way (National Grid; Practical Engineering blog);
+  big lines are bare, air is the insulation (same two); glass/porcelain discs keep the tower from going live (same two); top thin
+  wire takes lightning (Practical Engineering blog; needs a 2nd source). Include a safety line: never go near a fallen wire.
+
 ## Trending this week
+- 2026-12-16 (newest stored view counts, mostly 8-9 Dec; B1M 16 Dec) The B1M "The $11BN Plan to Demolish 'The Worst Place on Earth'"
+  (14 Dec, 1.5M); B1M Jeddah Tower (9 Dec, 2.6M, done); Cleo Abram "What's In This Giant Hole?" (25 Nov, 3.95M) and "How Is Jonathan
+  SO OLD?!" (1 Dec, 1.34M); Zack D. Films "How An Elephant Trunk Works" (6 Dec, 4.5M), "Why Your Stomach Growls" (4 Dec, 5.5M);
+  Steve Mould "We Can See Forces Now" (30 Nov, 2.7M); Practical Engineering transmission towers (17 Nov, 1.92M);
+  Johnny Harris "The REAL reason the ocean is rising" (5 Dec, 1.0M).
 - 2026-12-15 Mark Rober "I Tested The World's Most Dangerous Animals" (21 Nov, 36.5M); Mark Rober "I Caught Lightning in a
   Bottle" (27 Nov, 25.2M); Veritasium "Are Rogue Waves Real?" (25 Nov, 14.4M); Kurzgesagt "This AI Company Has No Shame"
   (~4 Dec, 10M); Veritasium "Stealth is so much weirder" (7 Dec, 9.2M); Kurzgesagt Neptune (~2 Dec, 8M);
