@@ -22,3 +22,6 @@
 | 2026-12-08 | 2026-12-08-emi-952-banks-hike-short.mp4 | — | ഹോം ലോൺ EMI എത്ര കൂടി? EMI +₹952 a month #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-08 | 2026-12-08-tesla-spacex-deal-off-short.mp4 | — | ഏറ്റവും വലിയ ഡീൽ പൊളിഞ്ഞു? Tesla −10.4% in a day #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-08 | 2026-12-08-mercury-to-gold-teaser-short.mp4 | — | മെർക്കുറി സ്വർണമാക്കാമോ? Mercury → Gold by fusion #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload |
+| 2026-12-16 | 2026-12-16-petrol-zero-cut-short.mp4 | — | എണ്ണ വില 24% കുറഞ്ഞു, പെട്രോളോ? Petrol cut ₹0 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-16 | 2026-12-16-bitcoin-65-needs-187-short.mp4 | — | 65% വീണാൽ തിരിച്ചെത്താൻ എത്ര %? Bitcoin $44,000 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-16 | 2026-12-16-sensex-923-your-lakh-short.mp4 | — | ഒറ്റ ദിവസം ₹4 ലക്ഷം കോടി പോയി! Sensex −923 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |

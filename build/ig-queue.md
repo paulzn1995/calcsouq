@@ -1035,3 +1035,26 @@ Comment (not posted):
 
 #MosquitoFacts #MosquitoControl #DengueFever #DenguePrevention #MalariaAwareness #PublicHealth #HealthTips #AnimalFacts #NatureFacts #ScienceReels #ScienceFacts #Curiosity #FactsDaily #MalayalamFacts #MalayalamVideos #Keralam #Pravasi #NRIMalayali #MonsoonHealth #LearnOnReels
 ```
+
+## 2026-12-16 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_16.py, pack build/youtube/2026-12-16-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Everyday price shock in Malayalam, which is what people forwarded before (onion teaser). Ends on a share/comment card; 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 | 21:30 | reel | no | 4000 | funk | 2026-12-16-petrol-zero-cut-reel.mp4 | /percentage-calculator/ | approved |
+
+```captions
+[2026-12-16 21:30]
+എണ്ണ വില 24% കുറഞ്ഞു. പെട്രോൾ എത്ര കുറഞ്ഞു? ⛽ Crude oil is down 24%. Petrol? ₹0.
+
+Brent crude: $109.55 a barrel on 19 Oct → $83.17 on 15 Dec, a four-month low.
+Petrol in Thiruvananthapuram: ₹115.49 since 9 Oct.
+The crude oil inside 1 litre costs about ₹15 less than in October (about ₹63 → ₹48 at ₹92.11 per $, before refining, freight and taxes).
+Why no cut? In November the petroleum minister of state said oil companies must first recover earlier losses. No date for a cut has been announced.
+
+നിങ്ങളുടെ നാട്ടിൽ പെട്രോളിന് എത്ര? What is the price near you? Comment below, and send this to someone who drives 👇
+Sources: Nation Thailand, First Squawk, Goodreturns, V3Cars, PTI, Cartoq, Oct–Dec 2026. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#PetrolPrice #CrudeOil #പെട്രോൾവില #MalayalamReels #Kerala #calcsouq
+```
