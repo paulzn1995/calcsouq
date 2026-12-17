@@ -1058,3 +1058,29 @@ Sources: Nation Thailand, First Squawk, Goodreturns, V3Cars, PTI, Cartoq, Oct–
 Follow @calcsouq for more
 #PetrolPrice #CrudeOil #പെട്രോൾവില #MalayalamReels #Kerala #calcsouq
 ```
+
+## 2026-12-17 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_17.py, pack build/youtube/2026-12-17-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Everyday price shock with a twist (cheap phones up, costly phones down). Ends on a share/comment card; 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | 21:30 | reel | no | 4000 | funk | 2026-12-17-budget-phone-22pct-reel.mp4 | /percentage-calculator/ | approved |
+
+```captions
+[2026-12-17 21:30]
+വില കുറഞ്ഞ ഫോണിന് വില കൂടി. വിലയേറിയ ഫോണിനോ? 📱 Budget phones are up 21.9% in a year. Costly ones went down.
+
+India, Oct 2025 → Oct 2026 (Techarc):
+Under ₹12,000: +21.9%
+Above ₹1 lakh: −5.7%
+All smartphones: +16.6%
+Samsung Galaxy A07 5G: ₹20,999 → ₹22,999 in mid-November.
+Why? AI data centres are buying up memory chips, and memory is a bigger part of a cheap phone's cost. Counterpoint Research expects high prices into early 2028.
+
+നിങ്ങളുടെ ഫോണിന് എത്ര വിലയായി? What did your phone cost? Comment below, and send this to someone buying a phone 👇
+Sources: Techarc via PTI/Deccan Herald, Communications Today, NewsBricks, Counterpoint, Nov–Dec 2026. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+🔎 phone price hike india | why phones are expensive 2026 | RAM shortage explained | ഫോൺ വില കൂടി | മൊബൈൽ വില | പുതിയ ഫോൺ
+#PhonePrice #Smartphone #BudgetPhone #MobilePrice #TechNews #RAMShortage #AI #IndiaTech #Samsung #Android #PriceHike #MoneyNews #മൊബൈൽവില #MalayalamTech #MalayalamReels #KeralaReels #Malayali #Kerala #Malayalam #ExplainedSimply #CalcSouq
+```

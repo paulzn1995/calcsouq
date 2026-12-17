@@ -25,3 +25,6 @@
 | 2026-12-16 | 2026-12-16-petrol-zero-cut-short.mp4 | — | എണ്ണ വില 24% കുറഞ്ഞു, പെട്രോളോ? Petrol cut ₹0 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-16 | 2026-12-16-bitcoin-65-needs-187-short.mp4 | — | 65% വീണാൽ തിരിച്ചെത്താൻ എത്ര %? Bitcoin $44,000 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-16 | 2026-12-16-sensex-923-your-lakh-short.mp4 | — | ഒറ്റ ദിവസം ₹4 ലക്ഷം കോടി പോയി! Sensex −923 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-17 | 2026-12-17-rupee-100-dollar-short.mp4 | — | ഒരു ഡോളറിന് 100 രൂപ ആകുമോ? Rupee ₹100 in 2027? #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-17 | 2026-12-17-eu-car-duty-10-short.mp4 | — | യൂറോപ്യൻ കാറിന് വില കുറയുമോ? Duty 110% → 10% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-17 | 2026-12-17-budget-phone-22pct-short.mp4 | — | വില കുറഞ്ഞ ഫോണിന് വില കൂടി! Budget phones +21.9% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
