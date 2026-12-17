@@ -131,7 +131,34 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   big lines are bare, air is the insulation (same two); glass/porcelain discs keep the tower from going live (same two); top thin
   wire takes lightning (Practical Engineering blog; needs a 2nd source). Include a safety line: never go near a fallen wire.
 
+- 2026-12-17 #1 ഫ്രീ Wi-Fi കണക്ട് ചെയ്യുമ്പോൾ നടുവിൽ ഒരാൾ ഒളിച്ചിരിപ്പുണ്ടോ? / Free Wi-Fi: is someone hiding in the middle?
+  (inspired by Zack D. Films short "How A Man In The Middle Attack Works", 10 Dec 2026, ~10.2M views by 17 Dec, vidIQ).
+  Facts: a fake hotspot copies the real network's name and sends you to a fake login page; man charged in Australia, 2024,
+  fake Wi-Fi at Perth, Melbourne, Adelaide airports and on flights (Malwarebytes; Bitdefender headline for arrest/flights only);
+  BE FAIR: public Wi-Fi is usually safe now because most sites are encrypted (FTC; EFF 2020); the lock only protects the
+  road, a scam site can have it too (FTC); don't type email/social passwords on a Wi-Fi login page, turn off auto-join (Malwarebytes).
+- 2026-12-17 #2 അഴുക്ക് പിടിച്ച സോപ്പ് കൈ വൃത്തിയാക്കുമോ? / Can a dirty bar of soap still clean your hands?
+  (inspired by Zack D. Films short "Why Dirty Soap Still Cleans Your Hands", 13 Dec 2026, ~5.5M views by 17 Dec, vidIQ).
+  Facts: each molecule has a water-loving head and a water-hating tail; molecules ring the dirt/germs (micelle), water carries
+  them off (Yale Medicine; Live Science); soap breaks the fatty coat of many viruses, not all (Yale; Live Science for "some");
+  ~20 seconds of scrubbing (Live Science; Northeastern headline); 1965 test: ~5 billion bacteria, next user did not pick them up;
+  1988 test: 16 people, germ-loaded bars, none detectable on hands, done by soap-company scientists (both Business Standard;
+  1988 paper "Washing with contaminated bar soap is unlikely to transfer bacteria", Epidemiology & Infection).
+- 2026-12-17 #3 ശരീരത്തിന്റെ കാവൽക്കാരെ തന്നെ പിടിക്കുന്ന വൈറസ് / HIV: the virus that captures the body's own guards
+  (inspired by Kurzgesagt "The Most Terrifying Virus on Earth", 15 Dec 2026, ~5.0M views in 36 h, tubetrending).
+  Facts: infects helper T cells and hides inside them (GIGAZINE 17 Dec; WHO for white blood cells); can be silent for years
+  (WHO; Trari); came from chimpanzees, spread from Kinshasa ~1920 (Smithsonian; aidsmap, range 1890-1920s); 41.0M living with
+  HIV, ~570,000 deaths in 2025 (WHO only, UNAIDS sheet did not open: get a 2nd source before use); no cure, but lifelong
+  treatment gives a long life (WHO; GIGAZINE); undetectable = not passed to sexual partners, not spread by hugging, shaking
+  hands, sharing food (WHO; needs a 2nd source). Kind tone, no stigma.
+
 ## Trending this week
+- 2026-12-17 Zack D. Films (vidIQ 17 Dec): "How A Man In The Middle Attack Works" (10 Dec, 10.2M), "How This Machine Made Tiny
+  Portraits" (9 Dec, 10.5M), "How Street Gum Became Sneaker Soles" (11 Dec, 8.9M), "Why Dirty Soap Still Cleans Your Hands"
+  (13 Dec, 5.5M), "How The Hollow Mask Illusion Works" (15 Dec, 4.9M), "What If You Wrapped A Rope Around Earth?" (14 Dec, 3.4M,
+  good spare topic: lots of maths surprise); Kurzgesagt "The Most Terrifying Virus on Earth" (15 Dec, 5.0M in 36 h);
+  Veritasium rogue waves (25 Nov, 14.8M), stealth (7 Dec, 9.5M); Mark Rober dangerous animals (36M), lightning (25M);
+  Practical Engineering "The Secret Pipe Saving Europe's Most Fairytale Lake" (15 Dec, views not found).
 - 2026-12-16 (newest stored view counts, mostly 8-9 Dec; B1M 16 Dec) The B1M "The $11BN Plan to Demolish 'The Worst Place on Earth'"
   (14 Dec, 1.5M); B1M Jeddah Tower (9 Dec, 2.6M, done); Cleo Abram "What's In This Giant Hole?" (25 Nov, 3.95M) and "How Is Jonathan
   SO OLD?!" (1 Dec, 1.34M); Zack D. Films "How An Elephant Trunk Works" (6 Dec, 4.5M), "Why Your Stomach Growls" (4 Dec, 5.5M);
