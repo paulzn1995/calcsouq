@@ -152,7 +152,34 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   treatment gives a long life (WHO; GIGAZINE); undetectable = not passed to sexual partners (WHO; ECDC); not spread by hugging,
   shaking hands, sharing food (WHO; needs a 2nd source). Kind tone, no stigma.
 
+- 2026-12-18 #1 കേരളത്തിന്റെ സംസ്ഥാന പക്ഷിയുടെ തലയിലെ 'ഹെൽമെറ്റ്' എന്താണ്? / The helmet on Kerala's state bird: the hornbill's casque, and the hornbill that got a 3D-printed one
+  (inspired by Zack D. Films short "Hornbill Gets A Custom 3D-Printed Casque", 4 Dec 2026, ~11.6M views by 9 Dec, vidIQ).
+  Facts: great hornbill is the state bird of Kerala and Arunachal (Wikipedia "Great hornbill"; roundglasssustain); casque is
+  hollow, helps amplify calls / attract mates (Wikipedia; National Geographic; IFLScience "resonating chamber"); Crescent,
+  25-year-old great hornbill at ZooTampa, casque cancer (squamous cell carcinoma), casque removed and replaced with a CT-designed
+  3D-printed resin casque fixed with dental acrylic, 2022 (IFLScience; Formlabs); female is sealed inside a tree hole, male feeds
+  her through a slit (Wikipedia; National Geographic). Zack D's bird may be a different case (Artis Zoo ground hornbill got a
+  3D-printed beak Oct 2026, NL Times) - tell our own verified Crescent story.
+- 2026-12-18 #2 വയറു 'കരയുന്നത്' വിശന്നിട്ടാണോ? / Why does your stomach growl? (it's your gut's cleaning crew)
+  (inspired by Zack D. Films short "Why Your Stomach Growls", 4 Dec 2026, ~5.5M views by 9 Dec, vidIQ).
+  Facts: sound = muscle waves (peristalsis) pushing gas and liquid, name borborygmi (Live Science; Harvard Health); happens full or
+  empty, louder when empty because nothing muffles it (Live Science; Scientific American); ~2 h after the stomach empties a
+  "housekeeping" wave starts, repeats every 1-2 h, sweeps leftovers and bacteria, stops when you eat (Scientific American; TIME);
+  ghrelin hunger hormone (Live Science; needs a 2nd source); see a doctor if loud with pain, bloating or vomiting (Harvard Health).
+- 2026-12-18 #3 ചക്രമില്ലാതെ 123 ടൺ കല്ല് 70 km എങ്ങനെ കൊണ്ടുപോയി? / How China slid a 123-tonne stone 70 km on a road of ice
+  (inspired by Zack D. Films short "How Ice Helped Place Heavy Stones", 4 Dec 2026, ~5.7M views by 9 Dec, vidIQ; our story is the
+  Forbidden City study). Facts: winter 1557, 123-tonne stone, ~70 km, 28 days (Princeton; Live Science; 1557 record "Liang Gong Ding
+  Jian Ji"); wells dug every ~500 m, water poured on the ice (Princeton; Live Science); wet ice: under 50 men vs 1,500+ on bare
+  ground (Live Science), 46 vs 338 on dry ice (Princeton); wheels existed but carts carried only ~95 t, sledges safer (Princeton;
+  Live Science); PNAS 2013 study by Jiang Li, Howard Stone, Haosheng Chen (Princeton; Live Science).
+
 ## Trending this week
+- 2026-12-18 (newest stored stat pages are 8-16 Dec) Zack D. Films "Hornbill Gets A Custom 3D-Printed Casque" (4 Dec, 11.6M),
+  "How Handshakes Transfer Bacteria" (4 Dec, 9.5M), "Rescued Dog Gets New Front Legs" (5 Dec, 9.2M), "How Ice Helped Place Heavy
+  Stones" (4 Dec, 5.7M), "How Blocks Balance Past A Table's Edge" (6 Dec, 5.5M, good spare: book-stack overhang maths);
+  Kurzgesagt "This AI Company Has No Shame" (10M), "Dying Is Complicated" (7.2M); Veritasium stealth (9.7M), rogue waves (15M);
+  CrunchLabs "Engineers vs Red Bull's Craziest Race" (27 Nov, 11.9M), "What Stops a 400 MPH Golf Ball?" (14 Nov, 5.7M);
+  Cleo Abram "How Old Are You On Each Planet?" (5 Dec, 0.93M).
 - 2026-12-17 Zack D. Films (vidIQ 17 Dec): "How A Man In The Middle Attack Works" (10 Dec, 10.2M), "How This Machine Made Tiny
   Portraits" (9 Dec, 10.5M), "How Street Gum Became Sneaker Soles" (11 Dec, 8.9M), "Why Dirty Soap Still Cleans Your Hands"
   (13 Dec, 5.5M), "How The Hollow Mask Illusion Works" (15 Dec, 4.9M), "What If You Wrapped A Rope Around Earth?" (14 Dec, 3.4M,
