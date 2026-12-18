@@ -1,0 +1,23 @@
+recovery from low %: 4.8
+to 100 %: 8.37
+each ₹1 move %: 1.08
+$500 at 96.97: ₹48,485
+$500 at 92.28: ₹46,140
+$500 at 100.0: ₹50,000
+monthly gain 92.28->100: 3860  yearly: 46320
+monthly loss 96.97->92.28: 2345
+AED now: 25.13  AED at 100: 27.23
+1000 AED now: 25127  at 100: 27229
+pavan at 100 (same $ price): 101430  + 7830
+pavan if rupee were still at low: 98357  + 4757
+crude per litre at 92.28: ₹49.34
+crude per litre at 100.0: ₹53.46
+crude diff/litre: 4.13
+Brent 118 at 96.9 per litre: 71.92
+fee $30,000 at 92.28: ₹2,768,400
+fee $30,000 at 100.0: ₹3,000,000
+fee $30,000 at 96.97: ₹2,909,100
+fee diff 100: 231600
+1000 dollars now vs 100: 92280 100000 7720
+Brent drop 118->83.17 %: 29.5
+reserves 785->698.6 drop $bn: 86.4

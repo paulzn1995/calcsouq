@@ -1,6 +1,24 @@
 # Trend watch (newest first)
 Used by the long-video, Shorts, reels and answer-page agents. Phrases are what people type into Google/YouTube search.
 
+## 18 Dec 2026 (Friday)
+Phrases marked * appear in Google's India Year in Search 2026 (gold rate was India's top search of the year). Others come from current headlines and page titles; Google Trends volumes could not be read directly.
+1. **Rupee vs dollar: will it hit ₹100?** — closed ₹92.28 on 17 Dec (PTI), up from the record low near ₹97 in May; Axis Bank Research sees ₹98–100 by June 2027 and ₹100–102 by Dec 2027 (its September call of ₹97 for Dec 2026 missed). Fed raised to 4.00–4.25% on 9 Dec and signals two more hikes in 2027. (Long video script ready 18 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-18-rupee-100-malayalam.)
+   - ML: "ഡോളർ വില ഇന്ന്", "രൂപ ഡോളർ", "ഡോളറിന് 100 രൂപ", "രൂപയുടെ മൂല്യം", "ദിർഹം നിരക്ക് ഇന്ന്"
+   - EN: "dollar rate today", "usd to inr", "rupee 100 per dollar", "rupee forecast 2027", "dirham to inr today"
+2. **Gold price in Kerala** — ₹93,600 a pavan on 17 Dec (−₹80); December high ₹96,800 (5–6 Dec), low ₹91,920 (2 Dec); international gold fell more than 16% in November.
+   - ML: "സ്വർണവില ഇന്ന്", "ഇന്നത്തെ സ്വർണ വില", "പവൻ വില"
+   - EN: "gold rate today"*, "gold rate today kerala", "gold price falling why"
+3. **Trade deals: India–US interim deal (talks concluded 14 Dec) and India–EU deal (signed 16 Dec)** — EU car duty 110% → 35% in year 1 → 10% from year 5 for €15,000–35,000 cars within a quota.
+   - ML: "ഇന്ത്യ അമേരിക്ക വ്യാപാര കരാർ", "യൂറോപ്യൻ കാർ വില കുറയുമോ"
+   - EN: "india us trade deal", "india eu trade deal car prices", "european car price india"
+4. **Petrol price: no cut despite cheaper crude** — Thiruvananthapuram ₹115.49, unchanged since 9 Oct; Brent about $84–86; minister cites ₹42,000 crore oil-company losses (16 Nov).
+   - ML: "പെട്രോൾ വില ഇന്ന്", "പെട്രോൾ വില കുറയുമോ"
+   - EN: "petrol price today kerala", "why petrol price not reduced", "crude oil price today"
+5. **Phone and gadget prices rising** — budget phones (under ₹12,000) +21.9% in a year (Techarc), driven by memory-chip costs from AI data centres; inflation 6.17% in November.
+   - ML: "ഫോൺ വില കൂടി", "വിലക്കയറ്റം"
+   - EN: "smartphone price hike 2026", "why are phones getting expensive", "cpi inflation november 2026"
+
 ## 16 Dec 2026 (Wednesday)
 Phrases marked * appear in this week's Google Trends India lists or Google's Year in Search 2026. The others come from current headlines and page titles; Google Trends volumes could not be read directly.
 1. **RBI repo rate jumps to 6%: home loan EMI** — +50 bp on 4 Dec (5.50% → 6.00%); nine banks raised their loan benchmarks by 0.50 points, most from 5 Dec; SBI's MCLR rose on 15 Dec. Next RBI decision 5 Feb 2027.
