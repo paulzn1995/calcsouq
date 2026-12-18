@@ -28,3 +28,6 @@
 | 2026-12-17 | 2026-12-17-rupee-100-dollar-short.mp4 | — | ഒരു ഡോളറിന് 100 രൂപ ആകുമോ? Rupee ₹100 in 2027? #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-17 | 2026-12-17-eu-car-duty-10-short.mp4 | — | യൂറോപ്യൻ കാറിന് വില കുറയുമോ? Duty 110% → 10% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-17 | 2026-12-17-budget-phone-22pct-short.mp4 | — | വില കുറഞ്ഞ ഫോണിന് വില കൂടി! Budget phones +21.9% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-18 | 2026-12-18-eight-tankers-oil-short.mp4 | — | 24 മണിക്കൂറിൽ 8 ടാങ്കറുകൾ! Oil +5% this week #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-18 | 2026-12-18-nasdaq-1-5-trillion-short.mp4 | — | ഒറ്റ ദിവസം ₹138 ലക്ഷം കോടി! Nasdaq +4.14% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-18 | 2026-12-18-gold-10-pavan-34000-short.mp4 | — | 10 പവന് ₹34,000 കുറഞ്ഞു! Gold ₹93,400 #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload |

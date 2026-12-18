@@ -1084,3 +1084,27 @@ Follow @calcsouq for more
 🔎 phone price hike india | why phones are expensive 2026 | RAM shortage explained | ഫോൺ വില കൂടി | മൊബൈൽ വില | പുതിയ ഫോൺ
 #PhonePrice #Smartphone #BudgetPhone #MobilePrice #TechNews #RAMShortage #AI #IndiaTech #Samsung #Android #PriceHike #MoneyNews #മൊബൈൽവില #MalayalamTech #MalayalamReels #KeralaReels #Malayali #Kerala #Malayalam #ExplainedSimply #CalcSouq
 ```
+
+## 2026-12-18 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_18.py, pack build/youtube/2026-12-18-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Kerala gold with one personal number (10 pavan, ₹34,000) on frame 1. Ends on a share/comment card; 25 s, audio checked. Prices are dated "18 Dec" in the reel.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | 21:30 | reel | no | 4000 | desi | 2026-12-18-gold-10-pavan-34000-reel.mp4 | /gold-price-calculator/ | approved |
+
+```captions
+[2026-12-18 21:30]
+10 പവന് ₹34,000 കുറഞ്ഞു! 🪙 Kerala gold is ₹34,000 cheaper for 10 pavan than on 5 Dec.
+
+Kerala 22K gold, per pavan:
+5–6 Dec (December high): ₹96,800
+18 Dec: ₹93,400 (−₹200 today)
+10 pavan: ₹9,68,000 → ₹9,34,000 (gold price only; GST and making charges extra)
+Why? A strong dollar and more US rate hikes expected in 2027. World gold fell more than 16% in November, its worst month since 2013. No one can promise the bottom.
+
+ഇപ്പോൾ വാങ്ങണോ, കാത്തിരിക്കണോ? Buy now or wait? Comment below, and send this to someone buying gold 👇
+Sources: Asianet News, Malayalam Oneindia, Kerala Kaumudi, Dec 2026. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#GoldRate #സ്വർണവില #MalayalamReels #Kerala #calcsouq
+```
