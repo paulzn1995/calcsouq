@@ -173,7 +173,27 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   ground (Live Science), 46 vs 338 on dry ice (Princeton); wheels existed but carts carried only ~95 t, sledges safer (Princeton;
   Live Science); PNAS 2013 study by Jiang Li, Howard Stone, Haosheng Chen (Princeton; Live Science).
 
+- 2026-12-19 #1 ഭൂമിക്ക് ചുറ്റും ഒരു കയർ: 1 മീറ്റർ കൂട്ടിയാൽ പൂച്ചയ്ക്ക് നൂഴാം! / A rope around the Earth: add 1 metre and a cat can crawl under
+  (inspired by Zack D. Films short "What If You Wrapped A Rope Around Earth?", 14 Dec 2026, ~3.4M views by 17 Dec, vidIQ).
+  Facts: Earth ~40,000 km around; add 1 m of rope and the gap all round is 1/(2*pi) m = ~16 cm, a cat fits (Wikipedia "String
+  girdling Earth"; IFLScience); same 16 cm for a football or the Earth, size doesn't matter (same two); lifting the rope 1 m
+  needs only ~6.3 m extra (same two).
+- 2026-12-19 #2 പൊള്ളയായ മുഖംമൂടി നിങ്ങളെ നോക്കി തിരിയുന്നത് എന്തുകൊണ്ട്? / Hollow mask illusion: why a hollow face seems to turn and watch you
+  (inspired by Zack D. Films short "How The Hollow Mask Illusion Works", 15 Dec 2026, ~4.9M views by 17 Dec, vidIQ).
+  Facts: brain expects faces to bulge out and light from above, so a hollow face lit from above looks normal (BrainFacts;
+  Discover "Beyond Charlie Chaplin"); as you move, the nose shifts and the face seems to turn toward you (BrainFacts; Discover,
+  rotating Chaplin mask); works with one eye, two eyes up close (~1.2 m) can break it (BrainFacts; needs a 2nd source).
+- 2026-12-19 #3 റോഡിൽ തുപ്പിയ ച്യൂയിംഗ് ഗം ഷൂ ആയി! / From street gum to sneakers: Amsterdam's Gumshoe
+  (inspired by Zack D. Films short "How Street Gum Became Sneaker Soles", 11 Dec 2026, ~8.9M views by 17 Dec, vidIQ).
+  Facts: ~1.5 million kg of gum a year on the streets (designboom: Netherlands; WEF: Amsterdam, 3.3M lb), cleaning costs millions
+  of euros (designboom); Gumshoe launched Apr 2018 by Amsterdam with Explicit Wear and Gumdrop's Gum-Tec rubber, ~20% gum,
+  scraped off streets (WEF; designboom); 1 kg gum makes soles for 4 pairs, EUR 190 (WEF; needs a 2nd source).
+
 ## Trending this week
+- 2026-12-19 (newest stat pages 17-18 Dec) Kurzgesagt "The Most Terrifying Virus on Earth" (15 Dec, 7.1M, nexlev 18 Dec),
+  "This AI Company Has No Shame" (11M); B1M "The $11BN Plan to Demolish 'The Worst Place on Earth'" (14 Dec, 1.7M), "Germany's
+  $750M Skyscraper Failure" (16 Dec, 0.4M); Veritasium stealth (9.7M), rogue waves (15M) (readthebit 18 Dec); Cleo Abram's
+  newest is an AI interview (17 Dec). Zack D. Films 11-15 Dec shorts used for today's proposals.
 - 2026-12-18 (newest stored stat pages are 8-16 Dec) Zack D. Films "Hornbill Gets A Custom 3D-Printed Casque" (4 Dec, 11.6M),
   "How Handshakes Transfer Bacteria" (4 Dec, 9.5M), "Rescued Dog Gets New Front Legs" (5 Dec, 9.2M), "How Ice Helped Place Heavy
   Stones" (4 Dec, 5.7M), "How Blocks Balance Past A Table's Edge" (6 Dec, 5.5M, good spare: book-stack overhang maths);
