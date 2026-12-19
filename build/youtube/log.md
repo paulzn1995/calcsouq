@@ -31,3 +31,6 @@
 | 2026-12-18 | 2026-12-18-eight-tankers-oil-short.mp4 | — | 24 മണിക്കൂറിൽ 8 ടാങ്കറുകൾ! Oil +5% this week #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-18 | 2026-12-18-nasdaq-1-5-trillion-short.mp4 | — | ഒറ്റ ദിവസം ₹138 ലക്ഷം കോടി! Nasdaq +4.14% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-18 | 2026-12-18-gold-10-pavan-34000-short.mp4 | — | 10 പവന് ₹34,000 കുറഞ്ഞു! Gold ₹93,400 #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload |
+| 2026-12-19 | 2026-12-19-solar-subsidy-portal-closed-short.mp4 | — | ₹78,000 സോളാർ സബ്സിഡി: അപേക്ഷ നിർത്തി! Surya Ghar #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-19 | 2026-12-19-canada-250-billion-short.mp4 | — | കാനഡ ഇന്ത്യയിൽ ₹23 ലക്ഷം കോടി! $250B pledge #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-19 | 2026-12-19-tiktok-1-91-billion-fine-short.mp4 | — | സ്ക്രോൾ ചെയ്യിച്ചതിന് ₹18,500 കോടി പിഴ! TikTok fine #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |

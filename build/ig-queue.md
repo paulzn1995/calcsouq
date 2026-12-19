@@ -1108,3 +1108,25 @@ Sources: Asianet News, Malayalam Oneindia, Kerala Kaumudi, Dec 2026. Education o
 Follow @calcsouq for more
 #GoldRate #സ്വർണവില #MalayalamReels #Kerala #calcsouq
 ```
+
+## 2026-12-19 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_19.py, pack build/youtube/2026-12-19-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). India money news with one personal number (₹78,000 solar subsidy) on frame 1 and a clear "already applied?" action. Ends on a share/comment card; 25 s, audio checked. Figures dated "13 Dec" and "10 Dec" in the reel.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | 21:30 | reel | no | 4000 | pop | 2026-12-19-solar-subsidy-portal-closed-reel.mp4 | /loan-emi-calculator/ | approved |
+
+```captions
+[2026-12-19 21:30]
+₹78,000 സോളാർ സബ്സിഡി: പുതിയ അപേക്ഷ നിർത്തി! ☀️ PM Surya Ghar stopped new registrations on the night of 10 Dec.
+
+Rooftop solar subsidy: up to ₹78,000 for a 3 kW system.
+Up to 13 Dec 2026: 90.53 lakh applications, 61.98 lakh rooftops installed, ₹39,435 crore subsidy paid.
+Already applied? Choose a vendor within 15 days and install within 45 days of choosing, or the application can be archived (JanSamarth-loan and ULA applications are treated differently). Next archive rounds: 20 and 30 Dec. No reopening date yet; MNRE will announce it on the portal.
+
+നിങ്ങൾ അപേക്ഷിച്ചിട്ടുണ്ടോ? Comment below, and send this to someone planning rooftop solar 👇
+Sources: MNRE data via Energetica India and Angel One, Business Today, Dec 2026. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#SuryaGhar #RooftopSolar #സോളാർ #MalayalamReels #calcsouq
+```
