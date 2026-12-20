@@ -189,7 +189,31 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   of euros (designboom); Gumshoe launched Apr 2018 by Amsterdam with Explicit Wear and Gumdrop's Gum-Tec rubber, ~20% gum,
   scraped off streets (WEF; designboom); 1 kg gum makes soles for 4 pairs, EUR 190 (WEF; needs a 2nd source).
 
+- 2026-12-20 #1 വില കുറയുന്നത് നല്ലതല്ലേ? അല്ല! / Falling prices sound great, so why do countries fear them? (the deflation trap)
+  (inspired by Zack D. Films short "How Deflation Traps The Economy", 29 Nov 2026, ~8.0M views by 9 Dec, vidIQ).
+  Facts: people wait for lower prices, sales fall, firms cut jobs, wages lag, prices fall again (CBS News explainer; Wikipedia
+  "Deflation"); debts get heavier because money is worth more (CBS; Irving Fisher "debt-deflation" via PBS); Japan: Nikkei
+  peaked ~39,000 on 29 Dec 1989, then a lost decade (PBS; CBS for "lost decade"); only beat the 1989 record on 22 Feb 2024,
+  34 years later (Reuters/Yahoo; Boston Globe). Education only, no investment advice.
+- 2026-12-20 #2 ചെയിൻസോ കാലിൽ തട്ടിയാൽ ഈ പാന്റ് സെക്കൻഡിനുള്ളിൽ നിർത്തും! / The trousers that stop a chainsaw in a blink
+  (inspired by Zack D. Films short "How Chainsaw Protective Pants Work", 30 Nov 2026, ~9.3M views by 9 Dec, vidIQ).
+  Facts: the cloth doesn't block the chain, its long Kevlar/polyester fibres are pulled into the drive sprocket and jam it
+  (USDA Forest Service; SlashGear; UGA Extension); stops within one rotation of the chain (UGA, one source); chain moves at
+  ~90 km/h / 55-60 mph (UGA, one source); 5 Kevlar layers in US Forest Service chaps (USDA); cut-resistant, not cut-proof,
+  replace after one cut (SlashGear; USDA). Kerala link: chainsaws for coconut, rubber and roadside trees.
+- 2026-12-20 #3 നിങ്ങളുടെ DNA മുഴുവൻ നീട്ടിയാൽ സൂര്യനിൽ പോയി തിരിച്ചു വരാം, പലവട്ടം! / Stretch out all your DNA and it reaches the Sun and back, many times
+  (inspired by Zack D. Films short "How Far Could Your DNA Stretch?", 29 Nov 2026, ~7.2M views by 9 Dec, vidIQ).
+  Facts: ~2 m of DNA in each cell (ScienceFocus; ScienceInsights); packed into a nucleus ~6 micrometres wide (same two);
+  wrapped round histone "spools" like thread on a bobbin, then looped and folded (ScienceInsights; ScienceFocus "supercoiled");
+  ~37 trillion cells, red blood cells have none (ScienceInsights); all together billions of km: Sun and back 40+ times on a
+  middle estimate (ScienceInsights), "twice the Solar System" on a high one (ScienceFocus) - say "many times", not one number.
+
 ## Trending this week
+- 2026-12-20 (vidIQ Wendover page 20 Dec; nexlev Kurzgesagt 18 Dec; readthebit Veritasium 19 Dec; Zack D. vidIQ 9 Dec)
+  Kurzgesagt HIV (7.1M, done as proposal 17 Dec), "This AI Company Has No Shame" (11M); Veritasium rogue waves (15.2M), stealth
+  (9.8M); Wendover "China's Growing Influence in the Amazon" (16 Dec, 0.38M); Zack D. Films "How Chainsaw Protective Pants Work"
+  (30 Nov, 9.3M), "How Deflation Traps The Economy" (29 Nov, 8.0M), "How A Cat's Tongue Cleans Its Fur" (2 Dec, 7.7M), "How Far
+  Could Your DNA Stretch?" (29 Nov, 7.2M), "How A Stick Reveals Earth's Shape" (1 Dec, 4.7M, good spare: Eratosthenes).
 - 2026-12-19 (newest stat pages 17-18 Dec) Kurzgesagt "The Most Terrifying Virus on Earth" (15 Dec, 7.1M, nexlev 18 Dec),
   "This AI Company Has No Shame" (11M); B1M "The $11BN Plan to Demolish 'The Worst Place on Earth'" (14 Dec, 1.7M), "Germany's
   $750M Skyscraper Failure" (16 Dec, 0.4M); Veritasium stealth (9.7M), rogue waves (15M) (readthebit 18 Dec); Cleo Abram's
