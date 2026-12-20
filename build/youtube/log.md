@@ -34,3 +34,6 @@
 | 2026-12-19 | 2026-12-19-solar-subsidy-portal-closed-short.mp4 | — | ₹78,000 സോളാർ സബ്സിഡി: അപേക്ഷ നിർത്തി! Surya Ghar #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-19 | 2026-12-19-canada-250-billion-short.mp4 | — | കാനഡ ഇന്ത്യയിൽ ₹23 ലക്ഷം കോടി! $250B pledge #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-19 | 2026-12-19-tiktok-1-91-billion-fine-short.mp4 | — | സ്ക്രോൾ ചെയ്യിച്ചതിന് ₹18,500 കോടി പിഴ! TikTok fine #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-20 | 2026-12-20-jeddah-lpg-oil-90-short.mp4 | — | സൗദി ഗ്യാസ് കമ്പനിയിൽ ഡ്രോൺ! Oil $90, +6.2% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-20 | 2026-12-20-gold-8120-vs-last-year-short.mp4 | — | കഴിഞ്ഞ വർഷം ₹1 ലക്ഷം, ഇന്ന്? Gold ₹93,480 #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload |
+| 2026-12-20 | 2026-12-20-no-sms-under-500-short.mp4 | — | ജനുവരി 1 മുതൽ ഈ SMS വരില്ല! UPI ₹500 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |

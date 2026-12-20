@@ -1130,3 +1130,27 @@ Sources: MNRE data via Energetica India and Angel One, Business Today, Dec 2026.
 Follow @calcsouq for more
 #SuryaGhar #RooftopSolar #സോളാർ #MalayalamReels #calcsouq
 ```
+
+## 2026-12-20 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_20.py, pack build/youtube/2026-12-20-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Kerala gold with one personal number (₹93,480 a pavan, counting down from last year's ₹1,01,600) on frame 1; gold and everyday-price reels are our most shared. Ends on a share/comment card; 25 s, audio checked. Prices dated in the reel (23 Dec 2025, 20 Dec 2026), not "today".
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-20 | 21:30 | reel | no | 4000 | desi | 2026-12-20-gold-8120-vs-last-year-reel.mp4 | /gold-price-calculator/ | approved |
+
+```captions
+[2026-12-20 21:30]
+കഴിഞ്ഞ വർഷം ₹1 ലക്ഷം കടന്ന സ്വർണം, ഇന്ന്? 🪙 Kerala gold is ₹8,120 a pavan cheaper than at Christmas last year.
+
+Kerala 22K gold, per pavan:
+23 Dec 2025: ₹1,01,600 (first time over ₹1 lakh)
+20 Dec 2026: ₹93,480
+10 pavan: ₹81,200 less (gold price only; GST and making charges extra)
+But 1 Jan 2025 it was ₹57,200, so gold is still about 63% higher than two years ago. No one can promise where it goes next.
+
+ഇപ്പോൾ വാങ്ങണോ, കാത്തിരിക്കണോ? Buy now or wait? Comment below, and send this to someone buying gold 👇
+Sources: Onmanorama, Kerala Kaumudi (Dec 2025), ETV Bharat, Times Kerala (Dec 2026). Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#GoldRate #സ്വർണവില #MalayalamReels #Kerala #calcsouq
+```
