@@ -1,6 +1,24 @@
 # Trend watch (newest first)
 Used by the long-video, Shorts, reels and answer-page agents. Phrases are what people type into Google/YouTube search.
 
+## 21 Dec 2026 (Monday)
+Phrases marked * appear in Google's India Year in Search 2026. Others come from current headlines and page titles; Google Trends and YouTube suggestion volumes could not be read directly.
+1. **RBI rules from 1 January: fraud refund up to ₹25,000 and no SMS for ₹500 or less** — 85% of the net loss or ₹25,000 (lower), for losses up to ₹50,000, once in a lifetime, if reported to the bank and 1930 within 5 calendar days; SMS optional at ₹500 or less (HDFC Bank UPI from 1 Jan, ICICI Bank from 7 Jan). Kerala lost over ₹445 crore to cyber fraud in Jan–Oct 2026. (Long video script ready 21 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-21-upi-fraud-refund-malayalam.)
+   - ML: "500 രൂപ എസ്എംഎസ് അലർട്ട്", "യുപിഐ പുതിയ നിയമം ജനുവരി 1", "ഓൺലൈൻ തട്ടിപ്പ് പണം തിരികെ", "ഒടിപി തട്ടിപ്പ്"
+   - EN: "new rules from 1 january 2027", "upi sms alert 500", "rbi fraud compensation 25000", "1930 cyber crime complaint", "fake e challan message"
+2. **Kerala welfare pension before Christmas** — ₹2,000 a month, distribution from today (21 Dec) to 31 Dec; ₹1,092.83 crore released.
+   - ML: "ക്ഷേമ പെൻഷൻ ഡിസംബർ", "ക്ഷേമ പെൻഷൻ വിതരണം", "പെൻഷൻ എപ്പോൾ കിട്ടും"
+   - EN: "kerala welfare pension december 2026", "kerala pension status"
+3. **Gold price in Kerala** — ₹93,480 a pavan (₹11,685 a gram), unchanged since 19 Dec; December high ₹96,800 (5–6 Dec).
+   - ML: "സ്വർണവില ഇന്ന്", "പവൻ വില", "പുതുവർഷത്തിൽ സ്വർണവില കൂടുമോ"
+   - EN: "gold rate today"*, "gold rate today kerala", "gold price forecast 2027"
+4. **Oil back at $90: will petrol and gas go up?** — Brent $90.57 early on 21 Dec, after +6.2% last week, on tanker attacks near Hormuz. Petrol in Thiruvananthapuram ₹115.49 (17 Dec).
+   - ML: "പെട്രോൾ വില കൂടുമോ", "എണ്ണ വില", "ഗ്യാസ് സിലിണ്ടർ വില"
+   - EN: "crude oil price today", "petrol price today kerala", "strait of hormuz news"
+5. **Rupee slipping again** — ₹92.38 a dollar on 18 Dec (−11 paise, third fall in a row). (Long video script ready 18 Dec.)
+   - ML: "ഡോളർ വില ഇന്ന്", "ദിർഹം നിരക്ക് ഇന്ന്", "രൂപയുടെ മൂല്യം"
+   - EN: "dollar rate today", "usd to inr", "dirham to inr today"
+
 ## 18 Dec 2026 (Friday)
 Phrases marked * appear in Google's India Year in Search 2026 (gold rate was India's top search of the year). Others come from current headlines and page titles; Google Trends volumes could not be read directly.
 1. **Rupee vs dollar: will it hit ₹100?** — closed ₹92.28 on 17 Dec (PTI), up from the record low near ₹97 in May; Axis Bank Research sees ₹98–100 by June 2027 and ₹100–102 by Dec 2027 (its September call of ₹97 for Dec 2026 missed). Fed raised to 4.00–4.25% on 9 Dec and signals two more hikes in 2027. (Long video script ready 18 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-18-rupee-100-malayalam.)

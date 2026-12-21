@@ -1,0 +1,295 @@
+1
+00:00:00,000 --> 00:00:03,553
+One phone call. One OTP. And the money is gone from the account.
+
+2
+00:00:03,603 --> 00:00:10,758
+Until now, if you were the one who shared the OTP, the loss up to your report was yours alone.
+
+3
+00:00:10,808 --> 00:00:17,163
+From the first of January that changes. In some cases you can get back up to twenty-five thousand rupees.
+
+4
+00:00:17,213 --> 00:00:21,900
+But there are conditions, and being even one day late can cost you the chance.
+
+5
+00:00:21,950 --> 00:00:29,306
+By the end of this video you will know who can claim, how much, and what to do first if money is taken.
+
+6
+00:00:34,556 --> 00:00:40,977
+From January to October this year, cyber fraud took more than four hundred and forty-five crore rupees from people in Kerala.
+
+7
+00:00:41,027 --> 00:00:43,713
+More than forty thousand complaints were filed.
+
+8
+00:00:43,763 --> 00:00:46,982
+Only about a quarter of the money was recovered.
+
+9
+00:00:47,032 --> 00:00:52,119
+So out of every hundred rupees lost, about seventy-five have not come back.
+
+10
+00:00:52,869 --> 00:01:01,960
+Here is one scam often reported in Kerala now. A message arrives: your vehicle has a traffic fine, pay it at once.
+
+11
+00:01:02,010 --> 00:01:07,297
+It carries a link or an app. Open it, and the thief may take control of your phone.
+
+12
+00:01:07,347 --> 00:01:11,901
+Then they can read your OTPs themselves, and the money may go in small amounts.
+
+13
+00:01:11,951 --> 00:01:19,707
+The advice is simple: do not touch the link in the message. Check for fines directly on the official government website.
+
+14
+00:01:20,457 --> 00:01:29,213
+First, the SMS. From the first of January, banks must send an SMS for every digital transaction above five hundred rupees.
+
+15
+00:01:29,263 --> 00:01:34,284
+For five hundred rupees or less, each bank decides.
+
+16
+00:01:34,334 --> 00:01:42,890
+HDFC Bank stops SMS for small UPI payments from the first of January, and ICICI Bank for small electronic payments from the seventh.
+
+17
+00:01:42,940 --> 00:01:46,960
+If your email is registered with the bank, alerts will still come there.
+
+18
+00:01:47,010 --> 00:01:57,368
+Do the sum: twenty payments of four hundred and ninety-nine rupees come to nine thousand nine hundred and eighty rupees, possibly without a single SMS.
+
+19
+00:02:01,618 --> 00:02:08,040
+Now the main part. When money is taken, the Reserve Bank's rules first ask whose failure it was.
+
+20
+00:02:08,090 --> 00:02:12,777
+Think of three doors. Door one: the bank failed.
+
+21
+00:02:12,827 --> 00:02:18,715
+For example, its system broke down, or it did not send a mandatory alert.
+
+22
+00:02:18,765 --> 00:02:25,853
+Then you lose nothing. The bank must return the full amount, whenever you report it.
+
+23
+00:02:26,603 --> 00:02:32,691
+Door two: it was not your fault and not the bank's, but another company's in between.
+
+24
+00:02:32,741 --> 00:02:38,763
+A payment app, a payment gateway or a phone company, for instance.
+
+25
+00:02:38,813 --> 00:02:44,967
+Here too you should get everything back, but only if you tell the bank within five days.
+
+26
+00:02:45,017 --> 00:02:50,238
+After that, what you get depends on the bank's own policy.
+
+27
+00:02:50,988 --> 00:02:55,542
+Door three is where most people stand: you were tricked.
+
+28
+00:02:55,592 --> 00:03:01,079
+You told someone an OTP or PIN, or installed a fake app that someone sent.
+
+29
+00:03:01,129 --> 00:03:07,284
+The rules call this customer negligence, and the loss up to the moment you report it is yours.
+
+30
+00:03:07,334 --> 00:03:11,621
+But anything taken after you report it is the bank's responsibility.
+
+31
+00:03:11,671 --> 00:03:15,490
+And if the bank says it was your fault, the bank has to prove it.
+
+32
+00:03:15,540 --> 00:03:20,027
+Now for what is new: there is compensation behind this third door too.
+
+33
+00:03:24,277 --> 00:03:27,496
+The scheme covers losses of up to fifty thousand rupees.
+
+34
+00:03:27,546 --> 00:03:34,235
+You get eighty-five percent of the loss or twenty-five thousand rupees, whichever is lower.
+
+35
+00:03:34,285 --> 00:03:39,038
+The Reserve Bank pays the larger share and the banks pay the rest.
+
+36
+00:03:39,088 --> 00:03:43,575
+Once you hand in a complete application, the bank must pay within five days.
+
+37
+00:03:44,325 --> 00:03:51,347
+Say you lost ten thousand rupees. Eighty-five percent is eight thousand five hundred, and that is what you get.
+
+38
+00:03:51,397 --> 00:03:58,753
+If you lost forty thousand, eighty-five percent is thirty-four thousand, but the cap brings it down to twenty-five thousand.
+
+39
+00:03:58,803 --> 00:04:05,358
+And sixty thousand? Nothing from this scheme, because the loss is above fifty thousand.
+
+40
+00:04:05,408 --> 00:04:12,363
+For bigger losses the only route is the old one: police and banks freezing the money and recovering it.
+
+41
+00:04:13,113 --> 00:04:18,134
+Sometimes the police recover part of the money first, and the sum changes.
+
+42
+00:04:18,184 --> 00:04:26,674
+Here is the Reserve Bank's own example: forty thousand lost, fifteen thousand recovered, so twenty-five thousand is still missing.
+
+43
+00:04:26,724 --> 00:04:32,612
+Eighty-five percent of that is twenty-one thousand two hundred and fifty rupees. That is the compensation.
+
+44
+00:04:32,662 --> 00:04:40,484
+In total thirty-six thousand two hundred and fifty comes back, and the final loss is three thousand seven hundred and fifty.
+
+45
+00:04:41,234 --> 00:04:44,520
+When you complain, the bank must give you a complaint number at once.
+
+46
+00:04:44,570 --> 00:04:51,325
+It has up to forty-five days to decide, or sixty if the money went abroad.
+
+47
+00:04:51,375 --> 00:05:01,133
+If it was credit card fraud, the amount must be put back provisionally within five days of your report, so no interest builds up on it during the inquiry.
+
+48
+00:05:01,883 --> 00:05:05,102
+Now listen carefully to who does not get it.
+
+49
+00:05:05,152 --> 00:05:11,173
+Frauds before the first of January are not covered, and for now the scheme runs for one year only.
+
+50
+00:05:11,223 --> 00:05:17,578
+It is once in a lifetime per person, and on a joint account only one holder can apply.
+
+51
+00:05:17,628 --> 00:05:23,516
+Reports after five days do not count, and the bank must be satisfied that the complaint is genuine.
+
+52
+00:05:23,566 --> 00:05:31,923
+Money you were frightened into sending also counts as fraud. But money you sent yourself, hoping for a profit, may be disputed.
+
+53
+00:05:36,173 --> 00:05:42,061
+A thief does not leave the money in one account. It is moved through several banks quickly.
+
+54
+00:05:42,111 --> 00:05:49,199
+So the first two hours matter most. Report it then, and there is a better chance of stopping the money on the way.
+
+55
+00:05:49,249 --> 00:05:56,805
+An example: thirty thousand rupees goes in the morning. You tell the bank at once. At noon another twenty thousand goes.
+
+56
+00:05:56,855 --> 00:06:02,076
+The bank has to bear that twenty thousand. If you had not reported it, that loss would be yours too.
+
+57
+00:06:02,826 --> 00:06:06,846
+Now the most important part. If money is taken, do these four things at once.
+
+58
+00:06:06,896 --> 00:06:13,851
+One: call one nine three zero, or file a complaint on the cybercrime portal.
+
+59
+00:06:13,901 --> 00:06:20,323
+Two: tell your bank as well. You need both. With only one of them you cannot get the compensation.
+
+60
+00:06:20,373 --> 00:06:25,860
+Three: keep the screenshots, messages, phone numbers and transaction numbers. Delete nothing.
+
+61
+00:06:25,910 --> 00:06:29,196
+Four: write down the complaint number from both.
+
+62
+00:06:29,246 --> 00:06:35,935
+Later calls offering to get your money back can be a scam too. Do not pay again.
+
+63
+00:06:36,685 --> 00:06:39,370
+Set aside five minutes today.
+
+64
+00:06:39,420 --> 00:06:44,908
+Check that the mobile number your bank has is still yours, and add your email.
+
+65
+00:06:44,958 --> 00:06:52,447
+Switch on alerts in the bank app and look at your statement once a week, so small amounts do not slip past.
+
+66
+00:06:52,497 --> 00:06:59,319
+And tell your parents one thing: a bank or the police will never ask for an OTP on the phone.
+
+67
+00:06:59,369 --> 00:07:08,659
+If the bank's answer does not satisfy you, or it does not reply in time, you can complain to the Reserve Bank's Ombudsman for free.
+
+68
+00:07:09,409 --> 00:07:16,965
+So the answer: even if you shared the OTP, from the first of January there is a way to get money back on smaller losses.
+
+69
+00:07:17,015 --> 00:07:21,969
+At most twenty-five thousand rupees, within five days, once in a lifetime.
+
+70
+00:07:22,019 --> 00:07:27,106
+Remember one number: one nine three zero. And then your bank.
+
+71
+00:07:27,156 --> 00:07:30,775
+This is for information only, not legal advice.
+
+72
+00:07:31,525 --> 00:07:40,816
+Have you or anyone at home had a call like this? What did they say? Write it in the comments; it will warn others.
+
+73
+00:07:40,866 --> 00:07:47,755
+For more varied information and new updates, subscribe to this channel and press the bell icon.
+
+74
+00:07:47,805 --> 00:07:55,561
+Follow the CalcSouq page on Instagram too, share this video with the older people at home, and see you in the next one.
