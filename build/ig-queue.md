@@ -1154,3 +1154,26 @@ Sources: Onmanorama, Kerala Kaumudi (Dec 2025), ETV Bharat, Times Kerala (Dec 20
 Follow @calcsouq for more
 #GoldRate #സ്വർണവില #MalayalamReels #Kerala #calcsouq
 ```
+
+## 2026-12-21 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_21.py, pack build/youtube/2026-12-21-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). An everyday price shock with one number (₹4,100 bus ticket) on frame 1, easy to forward to a friend travelling home. Ends on a share/comment card; 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-21 | 21:30 | reel | no | 4000 | desi | 2026-12-21-christmas-bus-fare-4100-reel.mp4 | /percentage-calculator/ | approved |
+
+```captions
+[2026-12-21 21:30]
+ക്രിസ്മസിന് നാട്ടിലെത്താൻ ഒരു ബസ് ടിക്കറ്റിന് ₹4,100? 🚌 Bengaluru to Kochi fares have more than doubled.
+
+Private AC sleeper, one way: ₹3,300 to ₹4,100 (usual ₹1,300 to ₹1,500; some fares are higher)
+Family of 4, both ways at the top fare: ₹32,800 instead of ₹12,000
+Flight on 24 Dec: about ₹13,600. On 29 Dec: about ₹7,500, 45% less
+Check special trains and the extra KSRTC buses first. Fares change by the hour.
+
+നിങ്ങളുടെ ടിക്കറ്റിന് എത്രയായി? Comment below, and send this to a friend going home 👇
+Sources: Onmanorama (17 and 20 Dec 2026), The Hindu (20 Dec), Deccan Herald. Education only.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#Christmas #Kerala #MalayalamReels #KSRTC #calcsouq
+```

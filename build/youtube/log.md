@@ -37,3 +37,6 @@
 | 2026-12-20 | 2026-12-20-jeddah-lpg-oil-90-short.mp4 | — | സൗദി ഗ്യാസ് കമ്പനിയിൽ ഡ്രോൺ! Oil $90, +6.2% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-20 | 2026-12-20-gold-8120-vs-last-year-short.mp4 | — | കഴിഞ്ഞ വർഷം ₹1 ലക്ഷം, ഇന്ന്? Gold ₹93,480 #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload |
 | 2026-12-20 | 2026-12-20-no-sms-under-500-short.mp4 | — | ജനുവരി 1 മുതൽ ഈ SMS വരില്ല! UPI ₹500 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-21 | 2026-12-21-bank-hack-92-crore-short.mp4 | — | ബാങ്ക് തന്നെ ഹാക്ക്! ₹92 കോടി പോയി? Bank cyber heist #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-21 | 2026-12-21-christmas-bus-fare-4100-short.mp4 | — | നാട്ടിലെത്താൻ ബസിന് ₹4,100! Christmas fare shock #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-21 | 2026-12-21-car-price-hike-january-short.mp4 | — | ജനുവരിയിൽ കാറിന് എത്ര കൂടും? 14 brands, up to 5% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
