@@ -208,7 +208,34 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   ~37 trillion cells, red blood cells have none (ScienceInsights); all together billions of km: Sun and back 40+ times on a
   middle estimate (ScienceInsights), "twice the Solar System" on a high one (ScienceFocus) - say "many times", not one number.
 
+- 2026-12-21 #1 ഗ്ലാസ് എങ്ങനെ വെടിയുണ്ട തടയും? / How can glass stop a bullet? Inside an armoured car
+  (inspired by Zack D. Films short "Inside An Armored Executive Car", 2 Dec 2026, ~6.1M views by 9 Dec, vidIQ; the glass is our own angle).
+  Facts: a sandwich of hard glass and soft plastic; glass flattens/slows the bullet and cracks, plastic stretches, soaks up the energy and
+  holds the pieces (Wikipedia "Bulletproof glass"; explainthatstuff); ~39 mm or more vs ~3 mm normal windscreen, up to ~225 kg vs ~11 kg
+  (Jalopnik, one source for weights; Wikipedia 19-89 mm); inner plastic layer stops flying shards (Wikipedia; explainthatstuff); run-flat tyres go
+  ~100 km at ~100 km/h with no air (Armormax; Yahoo Autos); never 100% bulletproof, only "bullet-resistant" (Jalopnik; explainthatstuff).
+  No weapon detail, no real VIP or brand.
+- 2026-12-21 #2 തീയില്ലാതെ മൈക്രോവേവ് എങ്ങനെ ചൂടാക്കുന്നു? / No fire, so how does a microwave heat your food?
+  (inspired by Zack D. Films short "How Microwaves Work", 29 Nov 2026, ~3.6M views by 9 Dec, vidIQ; also in our backlog).
+  Facts: waves twist water molecules ~2.45 billion times a second, the jostling is heat (McGill; ScienceABC); NOT cooked from the inside
+  out: outer ~2.5 cm first, then heat spreads inward (America's Test Kitchen; Today I Found Out); door mesh holes let light out but not the
+  much longer (~12 cm) waves (America's Test Kitchen; Interesting Engineering); plate turns because of hot and cold spots (ScienceABC;
+  Interesting Engineering); first oven ~340 kg, ~1.8 m tall, ~$5,000 (IEEE Spectrum; Wikipedia "Percy Spencer"); melted candy bar story is a
+  legend, say "the story goes" (Wikipedia).
+- 2026-12-21 #3 നിങ്ങളുടെ ഓക്സിജൻ വരുന്നത് കാട്ടിൽ നിന്ന് മാത്രമല്ല! / Half of Earth's oxygen is made in the sea, by life you can't see
+  (inspired by Veritasium short "What produces most of the oxygen on Earth?", 9 Dec 2026, ~503K views by 16 Dec, prepublish.ai).
+  Facts: about half of oxygen production is in the ocean, mostly plankton (NOAA; EarthSky says 50-80%); Prochlorococcus, the smallest
+  photosynthesiser, makes up to 20% (NOAA; EarthSky); Amazon uses up nearly all it makes, net ~zero (National Geographic; FactCheck.org);
+  BE FAIR: sea life also uses about as much as the sea makes (NOAA; EarthSky); the air's store built up over hundreds of millions of years
+  (NOAA) and would take millions of years to run down (FactCheck.org). Forests still matter for rain, climate and wildlife.
+
 ## Trending this week
+- 2026-12-21 (nexlev Mark Rober 21 Dec; readthebit Veritasium 21 Dec, B1M 20 Dec; nexlev Kurzgesagt; vidIQ Zack D. 9 Dec)
+  Mark Rober dangerous animals (39M), lightning (27M); Veritasium rogue waves (15.6M), stealth (10.1M); Kurzgesagt HIV (8.7M),
+  Neptune (8.5M); B1M Jeddah Tower (2.9M, done), "Worst Place on Earth" (1.8M), "Germany Is Finally Fixing The Autobahn" (7 Dec, 1.2M);
+  Zack D. Films armoured car (2 Dec, 6.1M), microwaves (29 Nov, 3.6M), stick/Eratosthenes (1 Dec, 4.7M, still a good spare: 7.1 deg shadow,
+  ~800 km, x50 = 40,000 km, NSTA); Practical Engineering "The Secret Pipe Saving Europe's Most Fairytale Lake" (Lake Bled siphon, no
+  pump needed once started; spare, views not found).
 - 2026-12-20 (vidIQ Wendover page 20 Dec; nexlev Kurzgesagt 18 Dec; readthebit Veritasium 19 Dec; Zack D. vidIQ 9 Dec)
   Kurzgesagt HIV (7.1M, done as proposal 17 Dec), "This AI Company Has No Shame" (11M); Veritasium rogue waves (15.2M), stealth
   (9.8M); Wendover "China's Growing Influence in the Amazon" (16 Dec, 0.38M); Zack D. Films "How Chainsaw Protective Pants Work"
