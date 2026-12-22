@@ -6,7 +6,6 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
 
 ## Backlog (verify every fact with 2 sources before use)
 - Panama Canal: how water "lifts" ships over a mountain with locks (Paulson's example)
-- Dubai Metro: how the trains run without a driver (Paulson's example)
 - Burj Khalifa: why it doesn't fall or sway dangerously in strong wind (Paulson's example)
 - Why a 300-tonne aeroplane stays in the air
 - Why a steel ship floats but a steel nail sinks
@@ -308,6 +307,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
 (the daily run adds what it found here, with the channel/video that inspired it and the date)
 
 ## Done
+- 2026-12-23 Dubai Metro: what if it stopped for one day? (includes the driverless angle), IG media 17910295632354598; YouTube upload by Paulson
 - 2026-12-15 The world's deadliest animal: the mosquito and its six needles — IG 18152671243566069
 - 2026-12-14 Jeddah Tower: how a 1 km tower stands (piles, three-wing shape vs wind) — IG 18490282369113256
 - 2026-12-13 Free airport lounge with your card: who pays? — IG 18078914678764967

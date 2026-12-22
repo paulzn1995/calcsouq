@@ -1200,3 +1200,8 @@ Sources: Business Today, Yahoo Finance (22 Dec 2026), Deccan Herald (Jan 2026), 
 Follow @calcsouq for more
 #SilverPrice #വെള്ളിവില #MalayalamReels #MoneyNews #calcsouq
 ```
+
+## 2026-12-23 Dubai Metro explainer (posted live at Paulson's request)
+| Date | Slot | Type | Trial | Media | Cover | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-23 | 03:35 | reel | no | ElevenLabs composition yHP2sTBAB9Cf8A1WTajC (flow p9jpYVXqInMJyQJvm7wk) | 2026-12-23-dubai-metro-stop-cover.jpg | posted, media id 17910295632354598, search-words comment added |
