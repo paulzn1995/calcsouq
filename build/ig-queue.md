@@ -1204,4 +1204,4 @@ Follow @calcsouq for more
 ## 2026-12-23 Dubai Metro explainer (posted live at Paulson's request)
 | Date | Slot | Type | Trial | Media | Cover | Status |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | 03:35 | reel | no | ElevenLabs composition yHP2sTBAB9Cf8A1WTajC (flow p9jpYVXqInMJyQJvm7wk) | 2026-12-23-dubai-metro-stop-cover.jpg | posted, media id 17910295632354598, search-words comment added |
+| 2026-12-23 | 03:35 | reel | no | ElevenLabs composition yHP2sTBAB9Cf8A1WTajC (flow p9jpYVXqInMJyQJvm7wk) | 2026-12-23-dubai-metro-stop-cover.jpg | posted, media id 17910295632354598; search-words comment FAILED (Windsor "unknown error"; every comment with 10+ hashtags has failed since 11 Dec, 3-4 hashtags worked) |
