@@ -40,3 +40,6 @@
 | 2026-12-21 | 2026-12-21-bank-hack-92-crore-short.mp4 | — | ബാങ്ക് തന്നെ ഹാക്ക്! ₹92 കോടി പോയി? Bank cyber heist #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-21 | 2026-12-21-christmas-bus-fare-4100-short.mp4 | — | നാട്ടിലെത്താൻ ബസിന് ₹4,100! Christmas fare shock #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-21 | 2026-12-21-car-price-hike-january-short.mp4 | — | ജനുവരിയിൽ കാറിന് എത്ര കൂടും? 14 brands, up to 5% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-22 | 2026-12-22-silver-1-lakh-37000-short.mp4 | — | ₹1 ലക്ഷത്തിന്റെ വെള്ളി ഇന്ന് ₹37,000! Silver crash #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-22 | 2026-12-22-rupee-92-79-fifth-fall-short.mp4 | — | രൂപ 5 ദിവസമായി താഴോട്ട്! $1 = ₹92.79 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-22 | 2026-12-22-us-rate-hike-84-percent-short.mp4 | — | അമേരിക്ക വീണ്ടും പലിശ കൂട്ടുമോ? 84% odds #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |

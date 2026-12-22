@@ -1177,3 +1177,26 @@ Sources: Onmanorama (17 and 20 Dec 2026), The Hindu (20 Dec), Deccan Herald. Edu
 Follow @calcsouq for more
 #Christmas #Kerala #MalayalamReels #KSRTC #calcsouq
 ```
+
+## 2026-12-22 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_22.py, pack build/youtube/2026-12-22-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). One personal money number counting down on frame 1 (₹1,00,000 → ₹37,040 of silver), the loss-maths format that wins on Instagram. Ends on a share/comment card; 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | 21:30 | reel | no | 4000 | cinematic | 2026-12-22-silver-1-lakh-37000-reel.mp4 | /percentage-calculator/ | approved |
+
+```captions
+[2026-12-22 21:30]
+ജനുവരിയിൽ ₹1 ലക്ഷത്തിന് വാങ്ങിയ വെള്ളി ഇന്ന് ഏകദേശം ₹37,000 🥈 Silver has lost about 63% in India since its January peak.
+
+Silver in India (MCX): above ₹4 lakh a kg in January 2026, about ₹1.48 lakh on 22 Dec
+₹1 lakh at ₹4 lakh/kg = 250 g → worth about ₹37,040 today
+World price: record close $115.08 (26 Jan) → $42.26 (22 Dec), −36.9% vs a year ago
+Bought everything on the record day: −62%. Bought a little every month: −32% (US$ prices)
+
+വെള്ളി വാങ്ങിയ ഒരാൾക്ക് ഇത് അയച്ചു കൊടുക്കൂ. ഇപ്പോൾ വാങ്ങുമോ, കാത്തിരിക്കുമോ? Comment below 👇
+Sources: Business Today, Yahoo Finance (22 Dec 2026), Deccan Herald (Jan 2026), TalkMarkets. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#SilverPrice #വെള്ളിവില #MalayalamReels #MoneyNews #calcsouq
+```
