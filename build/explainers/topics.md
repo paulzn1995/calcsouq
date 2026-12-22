@@ -229,7 +229,32 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   BE FAIR: sea life also uses about as much as the sea makes (NOAA; EarthSky); the air's store built up over hundreds of millions of years
   (NOAA) and would take millions of years to run down (FactCheck.org). Forests still matter for rain, climate and wildlife.
 
+- 2026-12-22 #1 കല്ല്-കടലാസ്-കത്രികയിൽ എപ്പോഴും ജയിക്കാൻ ഒരു ട്രിക്ക്! / The science trick to win rock-paper-scissors (and Connect Four)
+  (inspired by Mark Rober "I Solved Every Board Game", ~mid-Nov 2026, 29M views by 21 Dec, nexlev; youtubesummary.com).
+  Facts: Zhejiang Univ. study, 360 students x 300 rounds: winners repeat their move, losers switch to the next one
+  rock->paper->scissors (NPR; MIT Technology Review); Connect Four solved in Oct 1988 (James D. Allen, Victor Allis): first player
+  can always win with perfect play, opening in the middle column (Wikipedia; Tromp's C4 page confirms first-player win);
+  ~4.5 trillion possible positions (Wikipedia; Tromp). Tic-tac-toe: perfect play always ends in a draw.
+- 2026-12-22 #2 ഷേക്ക്ഹാൻഡ് vs ഫിസ്റ്റ് ബമ്പ്: കൈയിൽ നിന്ന് കൈയിലേക്ക് എത്ര കീടാണുക്കൾ? / Handshake vs fist bump: how many germs jump hand to hand?
+  (inspired by Zack D. Films "How Handshakes Transfer Bacteria", 4 Dec 2026, 9.5M views by 9 Dec, vidIQ).
+  Facts: Aberystwyth Univ. 2014 (Whitworth, Am. J. Infection Control), E. coli-coated gloves: a strong handshake passes nearly
+  10x the bacteria of a fist bump, a high five about 2x; fist bump ~90% less than a handshake; longer/stronger grip = more germs
+  (Aberystwyth press release; NPR). Bacteria in the test were harmless. Respectful angle: no culture is "dirty", just wash hands.
+- 2026-12-22 #3 സ്പീഡ് ലിമിറ്റ് ഇല്ലാത്ത റോഡ്! ജർമനിയിൽ അപകടം കൂടാത്തത് എന്തുകൊണ്ട്? / The road with no speed limit: how Germany's Autobahn stays safe, and why it's being rebuilt
+  (inspired by The B1M "Germany Is Finally Fixing The Autobahn", 7 Dec 2026, ~1.2M views by 20 Dec, readthebit).
+  Facts: ~70-73% of Autobahn lanes have no general limit (ADAC/BASt 2025: 73.1%, 19,301 of 26,420 km carriageway; Statista ~70%);
+  recommended speed 130 km/h (Wikipedia "Speed limits in Germany"; ADAC); Autobahns carry ~1/3 of driving but ~10% of road deaths
+  (ADAC); 8,083 motorway bridge structures (~29%) need modernising (trans.info, Aug 2026), EUR 1.1bn released for urgent bridge
+  repairs (Yahoo/Reuters, Jul 2025). Rules that keep it safe: keep right, no overtaking on the right, strict car checks (verify TUV/HU
+  2-year rule with 2 sources before scripting).
+
 ## Trending this week
+- 2026-12-22 (nexlev Mark Rober/Kurzgesagt 21 Dec; readthebit Veritasium 22 Dec; vidIQ Zack D. 10 Dec) No new Veritasium/Kurzgesagt/Mark Rober
+  uploads since last run. Mark Rober "I Solved Every Board Game" (29M), lightning (27M), animals (39M); Veritasium stealth (10.3M), rogue
+  waves (15.7M), "I finally saw quantum physics..." (4 Nov, 25.8M); Kurzgesagt AI (11M), HIV (8.7M); Zack D. Films "The Dog That Learned
+  To Walk Upright" (3 Dec, 12.3M), handshakes (9.5M), cat tongue (7.7M), "Could An Obese Goalie Block Every Shot?" (5.1M), "How To Free A
+  Tractor Stuck In Mud" (5 Dec, 2.0M, spare), "Why Denmark Grew A Forest For Warships" (1 Dec, 3.6M, spare); Cleo Abram newest = AI
+  interview (18 Dec); CrunchLabs Red Bull race (11.9M); Wendover lounge/park service; Practical Engineering Lake Bled siphon (15 Dec).
 - 2026-12-21 (nexlev Mark Rober 21 Dec; readthebit Veritasium 21 Dec, B1M 20 Dec; nexlev Kurzgesagt; vidIQ Zack D. 9 Dec)
   Mark Rober dangerous animals (39M), lightning (27M); Veritasium rogue waves (15.6M), stealth (10.1M); Kurzgesagt HIV (8.7M),
   Neptune (8.5M); B1M Jeddah Tower (2.9M, done), "Worst Place on Earth" (1.8M), "Germany Is Finally Fixing The Autobahn" (7 Dec, 1.2M);
