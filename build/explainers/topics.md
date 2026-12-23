@@ -246,7 +246,7 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   (ADAC); 8,083 motorway bridge structures (~29%) need modernising (trans.info, Aug 2026), EUR 1.1bn released for urgent bridge
   repairs (Yahoo/Reuters, Jul 2025). Rules that keep it safe: keep right, no overtaking on the right, strict car checks (verify TUV/HU
   2-year rule with 2 sources before scripting).
-- 2026-12-23 #1 നീളമുള്ള കമ്പിയുടെ ഒരറ്റം തള്ളിയാൽ മറ്റേ അറ്റം ഉടനെ അനങ്ങുമോ? / Push one end of a very long rod: does the other end move instantly?
+- 2026-12-23 #1 (PICKED by Paulson 23 Dec; script ready in build/youtube/reels/2026-12-24-long-rod, waiting for ElevenLabs credit reset) നീളമുള്ള കമ്പിയുടെ ഒരറ്റം തള്ളിയാൽ മറ്റേ അറ്റം ഉടനെ അനങ്ങുമോ? / Push one end of a very long rod: does the other end move instantly?
   (inspired by Zack D. Films "What Happens When You Push A Long Pencil?", 20 Dec 2026, 4.7M views by 23 Dec, trari.com).
   Facts: the push travels as a compression wave at the speed of sound in the material, not instantly (UIUC Physics Van; IFLScience);
   steel ~5,000-6,000 m/s (UIUC ~6,000 m/s; HyperPhysics); air ~340 m/s, water ~1,500 m/s (IFLScience); a steel rod to the Moon
