@@ -246,8 +246,32 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   (ADAC); 8,083 motorway bridge structures (~29%) need modernising (trans.info, Aug 2026), EUR 1.1bn released for urgent bridge
   repairs (Yahoo/Reuters, Jul 2025). Rules that keep it safe: keep right, no overtaking on the right, strict car checks (verify TUV/HU
   2-year rule with 2 sources before scripting).
+- 2026-12-23 #1 നീളമുള്ള കമ്പിയുടെ ഒരറ്റം തള്ളിയാൽ മറ്റേ അറ്റം ഉടനെ അനങ്ങുമോ? / Push one end of a very long rod: does the other end move instantly?
+  (inspired by Zack D. Films "What Happens When You Push A Long Pencil?", 20 Dec 2026, 4.7M views by 23 Dec, trari.com).
+  Facts: the push travels as a compression wave at the speed of sound in the material, not instantly (UIUC Physics Van; IFLScience);
+  steel ~5,000-6,000 m/s (UIUC ~6,000 m/s; HyperPhysics); air ~340 m/s, water ~1,500 m/s (IFLScience); a steel rod to the Moon
+  (384,400 km) -> the far end moves ~18-21 hours later, light takes ~1.3 s (our arithmetic from those speeds). Kerala hook: ear on the
+  railway track hears the train before the air does.
+- 2026-12-23 #2 എംപയർ സ്റ്റേറ്റ് ബിൽഡിംഗിന്റെ തലയിലെ കമ്പി ആകാശക്കപ്പലുകൾക്ക് 'ബസ് സ്റ്റോപ്പ്' ആയിരുന്നു! / Why the Empire State Building has a mast: it was built as a parking spot for airships
+  (inspired by Zack D. Films "Why The Empire State Building Has A Mast", 21 Dec 2026, 1.27M views in ~1 day, trari.com).
+  Facts: ~200 ft (61 m) mast built as an airship mooring mast, passengers to exit on the 102nd floor (MCNY blog; History.com);
+  Sept 1931 a small airship tethered for only a few minutes; two weeks later a Goodyear blimp dropped newspapers (History.com;
+  MCNY: Columbia made two failed tries); strong, swirling winds at the top made docking near impossible (History.com; MCNY);
+  plan dropped, the tower became a broadcast antenna (MCNY: NBC began broadcasting from it).
+- 2026-12-23 #3 2,000 അടി താഴ്ചയിൽ സബ്മറൈനെ കുത്തിയ വാൾമീൻ! പിന്നെ അത് അത്താഴമായി / The swordfish that stabbed a deep-sea submarine (and became dinner)
+  (inspired by Zack D. Films "The Swordfish That Attacked A Submarine", 20 Dec 2026, 2.9M views by 23 Dec, trari.com).
+  Facts: 6 July 1967, sub Alvin, dive 202, Blake Plateau off Florida, ~2,000 ft / 609 m (WHOI Oceanus; Smithsonian);
+  ~8 ft, ~200 lb swordfish, sword wedged in a joint/gap in the hull (WHOI; Smithsonian); crew aborted and surfaced, the fish came up
+  stuck to the sub (WHOI; Smithsonian); the crew ate it the next day (Smithsonian; Gizmodo/Ubergizmo headlines). Swordfish can heat
+  their eyes and brain to see in cold, dark water (verify 2 sources before scripting).
 
 ## Trending this week
+- 2026-12-23 (trari Zack D. Films 22 Dec; readthebit Veritasium + B1M 22-23 Dec; trari Mark Rober 18 Dec) No new Veritasium since
+  stealth (10.4M). Zack D. Films: "The White Death Of The Winter War" (20 Dec, 5.8M, war/sniper, skipped), "What Happens When You Push A
+  Long Pencil?" (20 Dec, 4.7M), "The Swordfish That Attacked A Submarine" (20 Dec, 2.9M), "Why Santa Stopped Eating Cookies" (21 Dec,
+  2.3M), "Why The Empire State Building Has A Mast" (21 Dec, 1.27M); Zack D. IG "What If You Had A Star-Nosed Mole's Nose?" (20 Dec,
+  9.6M IG, good spare), "Tortoise Gets A 3D-Printed Shell" (19 Dec, 6.4M IG); Mark Rober short "My Genius Invention" (11 Dec, 23.9M,
+  apple chain reaction, not an explainer); B1M "The World's Eeriest Abandoned Buildings" (22 Dec, 72K), "Worst Place on Earth" (1.9M).
 - 2026-12-22 (nexlev Mark Rober/Kurzgesagt 21 Dec; readthebit Veritasium 22 Dec; vidIQ Zack D. 10 Dec) No new Veritasium/Kurzgesagt/Mark Rober
   uploads since last run. Mark Rober "I Solved Every Board Game" (29M), lightning (27M), animals (39M); Veritasium stealth (10.3M), rogue
   waves (15.7M), "I finally saw quantum physics..." (4 Nov, 25.8M); Kurzgesagt AI (11M), HIV (8.7M); Zack D. Films "The Dog That Learned
