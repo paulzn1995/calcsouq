@@ -1205,3 +1205,27 @@ Follow @calcsouq for more
 | Date | Slot | Type | Trial | Media | Cover | Status |
 |---|---|---|---|---|---|---|
 | 2026-12-23 | 03:35 | reel | no | ElevenLabs composition yHP2sTBAB9Cf8A1WTajC (flow p9jpYVXqInMJyQJvm7wk) | 2026-12-23-dubai-metro-stop-cover.jpg | posted, media id 17910295632354598; search-words comment FAILED (Windsor "unknown error"; every comment with 10+ hashtags has failed since 11 Dec, 3-4 hashtags worked) |
+
+## 2026-12-23 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_23.py, pack build/youtube/2026-12-23-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). One personal money number counting down on frame 1 (₹1,00,000 → ₹52,000 in Bitcoin), then a year-end ranking of where ₹1 lakh went in 2026; ends on a comment/share card. 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | 21:30 | reel | no | 4000 | pop | 2026-12-23-one-lakh-2026-scorecard-reel.mp4 | /compound-interest-calculator/ | approved |
+
+```captions
+[2026-12-23 21:30]
+2026-ന്റെ തുടക്കത്തിൽ ₹1 ലക്ഷം ഇട്ടിരുന്നെങ്കിൽ ഇന്ന് എത്ര? ജയിച്ചത് സാധാരണ FD! 🏆 Where ₹1 lakh went in 2026.
+
+Bank FD at an example 6.5% (before tax): ~₹1,06,500
+Sensex 85,221 → 82,965: ₹97,350
+Kerala gold, pavan ₹99,640 → ₹93,160 (21 Dec): ₹93,500
+Silver ₹2.40 lakh → ₹1.48 lakh a kg (22 Dec): ₹61,760
+Bitcoin about −48% this year (US$ terms): ~₹52,000
+
+2026-ൽ നിങ്ങളുടെ പണം എവിടെ? FD, സ്വർണം, ഓഹരി, ക്രിപ്റ്റോ? Comment below 👇 Share with a friend who invests.
+Sources: Upstox, HDFC Sky, Kerala Kaumudi, Asianet, 5paisa, Business Today, FinanceFeeds, Fortune. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#MoneyNews #സ്വർണവില #MalayalamReels #Investing #calcsouq
+```

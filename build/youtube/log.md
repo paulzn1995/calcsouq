@@ -43,3 +43,6 @@
 | 2026-12-22 | 2026-12-22-silver-1-lakh-37000-short.mp4 | — | ₹1 ലക്ഷത്തിന്റെ വെള്ളി ഇന്ന് ₹37,000! Silver crash #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-22 | 2026-12-22-rupee-92-79-fifth-fall-short.mp4 | — | രൂപ 5 ദിവസമായി താഴോട്ട്! $1 = ₹92.79 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-22 | 2026-12-22-us-rate-hike-84-percent-short.mp4 | — | അമേരിക്ക വീണ്ടും പലിശ കൂട്ടുമോ? 84% odds #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-23 | 2026-12-23-one-lakh-2026-scorecard-short.mp4 | — | 2026-ൽ ₹1 ലക്ഷം എവിടെ ജയിച്ചു? Gold vs Sensex vs Bitcoin #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-23 | 2026-12-23-oil-one-sentence-3-dollars-short.mp4 | — | ഒറ്റ വാചകം, എണ്ണ വില താഴേക്ക്! Brent −$3.3 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-23 | 2026-12-23-maruti-35000-cars-short.mp4 | — | കാർ ബുക്ക് ചെയ്തവർ ശ്രദ്ധിക്കൂ! Maruti −35,000 cars #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
