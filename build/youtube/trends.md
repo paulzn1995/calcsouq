@@ -1,6 +1,24 @@
 # Trend watch (newest first)
 Used by the long-video, Shorts, reels and answer-page agents. Phrases are what people type into Google/YouTube search.
 
+## 23 Dec 2026 (Wednesday)
+Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current Malayalam and English headlines and page titles. "Gold rate today" was India's top Google search of 2026.
+1. **Kerala gold falling in wedding season: buy now or wait?** — ₹92,320 a pavan (₹11,540 a gram) on 22 Dec, −₹840 in a day, −₹2,960 in 10 days; ₹38,840 (−29.6%) below the 29 Jan record of ₹1,31,160, but only ₹7,320 (−7.3%) below 31 Dec 2025. World gold $3,607 (−35.5% from $5,594.82). WGC 2027 scenarios: ±5% base, −10% down, +10–20% up. (Long video script ready 23 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-23-wedding-gold-buy-now-malayalam.)
+   - ML: "സ്വർണവില ഇന്ന്", "പവൻ വില", "സ്വർണവില കുറയുമോ", "സ്വർണം ഇപ്പോൾ വാങ്ങണോ", "കല്യാണ സ്വർണം"
+   - EN: "gold rate today kerala", "should i buy gold now", "gold price forecast 2027", "gold price falling why", "gold rate today"
+2. **Silver crash** — about ₹1.48 lakh a kg on 22 Dec vs above ₹4 lakh on MCX in January (₹1 lakh of silver then ≈ ₹37,000 now). (Short 22 Dec.)
+   - ML: "വെള്ളി വില ഇന്ന്", "വെള്ളി വില കുറഞ്ഞു"
+   - EN: "silver rate today", "silver price crash 2026", "mcx silver"
+3. **Rupee falls a fifth day** — about ₹92.79 a dollar on 22 Dec (−39 paise); Brent above $90; foreign funds selling. (Long video script ready 18 Dec.)
+   - ML: "ഡോളർ വില ഇന്ന്", "രൂപയുടെ മൂല്യം", "ദിർഹം നിരക്ക് ഇന്ന്"
+   - EN: "dollar rate today", "usd to inr today", "dirham to inr today"
+4. **RBI rules from 1 January: fraud refund up to ₹25,000 and optional SMS for ₹500 or less** — still the top "new rules" search before the new year. (Long video script ready 21 Dec.)
+   - ML: "യുപിഐ പുതിയ നിയമം ജനുവരി 1", "500 രൂപ എസ്എംഎസ് അലർട്ട്", "ഒടിപി തട്ടിപ്പ്"
+   - EN: "new rules from 1 january 2027", "rbi fraud compensation 25000", "upi sms alert 500"
+5. **US rate hike in January?** — Fed at 4.00–4.25% since 9 Dec; markets price about 84–85% for another rise on 27–28 Jan; US 10-year yield above 5%. Drives gold, the rupee and EMIs.
+   - ML: "അമേരിക്ക പലിശ കൂട്ടി", "ഫെഡ് നിരക്ക്"
+   - EN: "fed rate hike january 2027", "fed meeting january 2027", "us 10 year yield 5%"
+
 ## 21 Dec 2026 (Monday)
 Phrases marked * appear in Google's India Year in Search 2026. Others come from current headlines and page titles; Google Trends and YouTube suggestion volumes could not be read directly.
 1. **RBI rules from 1 January: fraud refund up to ₹25,000 and no SMS for ₹500 or less** — 85% of the net loss or ₹25,000 (lower), for losses up to ₹50,000, once in a lifetime, if reported to the bank and 1930 within 5 calendar days; SMS optional at ₹500 or less (HDFC Bank UPI from 1 Jan, ICICI Bank from 7 Jan). Kerala lost over ₹445 crore to cyber fraud in Jan–Oct 2026. (Long video script ready 21 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-21-upi-fraud-refund-malayalam.)

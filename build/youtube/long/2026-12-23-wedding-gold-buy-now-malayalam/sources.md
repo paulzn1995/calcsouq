@@ -1,0 +1,18 @@
+# Sources (checked 23 Dec 2026)
+
+Every figure has at least two current sources, except where marked. All arithmetic is in calc.py (output in calc_output.txt).
+
+| Fact | Sources |
+|---|---|
+| Kerala 22K gold ₹92,320 a pavan, ₹11,540 a gram on 22 Dec 2026, −₹840 that day, −₹2,960 over 10 days | Honesty News, 22 Dec (Kerala Gold and Silver Merchants Association rate) https://www.honesty.news/2026/12/%20kerala-gold-rate-major-drop-today.html · Malayalam TV9, 23 Dec (same rate listed for 22–23 Dec) https://www.malayalamtv9.com/business/kerala-gold-rate-today-23-december-2026-22k-24k-and-1-pavan-price-city-wise-details-2259134.html · Asianet News headline "10 ദിവസത്തിനിടെ ഇടിഞ്ഞത് 2960 രൂപ" https://www.asianetnews.com/gold-jewellery/will-gold-price-drop-further-silver-price-unchanged-check-todays-rate-articleshow-uyloz83 · MeltValue (₹92,323 indicative, 22 Dec) https://meltvalue.com/in/gold-rate/kerala |
+| Kerala record ₹1,31,160 a pavan (₹16,395 a gram) on 29 Jan 2026 | Kerala Kaumudi, 18 Nov 2026 https://www.keralakaumudi.com/en/business/general/why-gold-prices-in-kerala-are-crashing-below-one-lakh-1827629 · Onmanorama, 2 Feb 2026 ("crossed ₹1.31 lakh per sovereign" on 29 Jan) https://www.onmanorama.com/news/business/2026/02/02/kerala-gold-rates-volatility.amp.html |
+| ₹99,640 a pavan on 31 Dec 2025 | Dhanam Online, 31 Dec 2025 https://dhanamonline.com/news-views/kerala-gold-price-updated-december-31-2025-lmg · Onmanorama, 23 Dec 2025 (crossed ₹1 lakh that week) https://www.onmanorama.com/news/business/2025/12/23/kerala-gold-silver-price-record-high.amp.html |
+| World gold record $5,594.82/oz on 29 Jan 2026; $3,607.56 on 22 Dec 2026 | Onmanorama, 2 Feb 2026 (Reuters figure) · FXStreet, 14 Dec ("record near $5,600 on January 29") https://www.fxstreet.com/analysis/gold-sits-about-34-below-its-record-as-fed-hike-bets-keep-building-202612141751 · USAGOLD, 22 Dec https://www.usagold.com/daily-precious-metals-market-report-december-22-2026/ · Malayalam TV9 ($3,605–3,619) |
+| US Fed raised to 4.00–4.25% on 9 Dec 2026; ~85% odds of a hike at the 27–28 Jan meeting | FXStreet, 14 Dec (CME FedWatch ~85%) · build/youtube/2026-12-22-pack.md (OPB, StockAnalysis, Phemex 83.8%, Admiral Markets 85%) · Malayalam TV9, 23 Dec (January hike fears) |
+| US 10-year yield above 5%; dollar at a 21-month high | USAGOLD, 22 Dec · Nation Thailand, 16 Dec https://www.nationthailand.com/business/trading-investment/40074724 |
+| WGC Gold Outlook 2027 (10 Dec 2026): baseline ±5%; downside −10%, more than −15% unlikely; upside +10–20%; scenarios, not forecasts | World Gold Council press release https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks · Euronews, 13 Dec https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction |
+| GST on jewellery bought from a jeweller: 3% on the total including making charges | ClearTax https://cleartax.in/s/gst-impact-on-gold · Angel One (gold 3% under GST 2.0) https://www.angelone.in/news/market-updates/why-gold-is-taxed-at-3-gst-under-gst-2-0-when-slabs-are-5-and-18 |
+| 6-character HUID mandatory for hallmarked jewellery sold after 31 Mar 2023; verify in the BIS CARE app | PIB (Ministry of Consumer Affairs) https://pib.gov.in/PressReleasePage.aspx?PRID=1904262 · BIS hallmarking FAQ https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq |
+
+Not used: making-charge "typical" ranges (vary by shop and design; the video uses 5%, 10% and 15% only as labelled examples). Advance-booking terms (vary by shop; the video gives only questions to ask, no numbers). J.P. Morgan's 2027 forecast (single source).
+Education only; not financial advice.

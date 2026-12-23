@@ -1,0 +1,21 @@
+pavan below record: 38840 -29.6%
+vs 31 Dec 2025: -7320 -7.3%
+world fall: -35.5%
+check pavan = 8 g: 92320 131160
+10 pavan metal now/record/diff: 923200 1311600 388400
+bill: metal 923200 making10% 92320 subtotal 1015520 GST3% 30466 total 1045986
+ making 5%: 46160, total 998441
+ making 15%: 138480, total 1093530
+WGC scenarios on 10-pavan metal:
+ -15%: 784720  diff -138480  pavan 78472
+ -10%: 830880  diff -92320  pavan 83088
+ -5%: 877040  diff -46160  pavan 87704
+ +5%: 969360  diff +46160  pavan 96936
+ +10%: 1015520  diff +92320  pavan 101552
+ +20%: 1107840  diff +184640  pavan 110784
+Split 3 parts (today, +1 month, +2 months), price moving in a straight line to end level:
+ end -10%: all now 923200, split 877040, all at end 830880
+ end +20%: all now 923200, split 1015520, all at end 1107840
+ end +5%: all now 923200, split 946280, all at end 969360
+old 5 pavan at today's rate: 461600 at record: 655800
+net needed if exchange 5 old + buy 10 new (metal only): now 461600 record 655800
