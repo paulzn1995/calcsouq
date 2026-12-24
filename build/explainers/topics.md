@@ -265,7 +265,29 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   stuck to the sub (WHOI; Smithsonian); the crew ate it the next day (Smithsonian; Gizmodo/Ubergizmo headlines). Swordfish can heat
   their eyes and brain to see in cold, dark water (verify 2 sources before scripting).
 
+- 2026-12-24 #1 ടവർ 'ചോപ്സ്റ്റിക്ക്' കൊണ്ട് റോക്കറ്റിനെ പിടിച്ചു, രണ്ട് കഷണവും! / How a tower caught a giant rocket with "chopsticks", both halves
+  (inspired by Scott Manley "Historic! SpaceX Bring Everything Home", ~727K views in one day, trari US chart 24 Dec; also Starship
+  double-catch replays by CNN 1.2M/day, AP 772K/day). Facts: Flight 16 booster caught 21 Dec 2026, ship caught 22 Dec ~2:46 pm ET after
+  ~22 h and 14 orbits, first full recovery of an orbital rocket (StockAnalysis; AeroTime; FourWeekMBA); arms close in the last seconds on
+  catch fittings near the top, booster drops from >1,000 km/h at ~1 km to a hover (IMechE; Inverse: 13 engines slow, 3 hold steady);
+  no landing legs = tonnes saved (IMechE); "like catching a 22-storey building" (IMechE); ship lost only ~2 of ~19,000 heat tiles (StockAnalysis).
+- 2026-12-24 #2 നീറ് ഇലകൾ തുന്നുന്നത് സ്വന്തം കുഞ്ഞുങ്ങളുടെ നൂല് കൊണ്ട്! / Kerala's neeru (weaver ant) stitches leaf nests with its babies' silk
+  (inspired by Zack D. Films "How Ants Build Nests With Baby Silk", 20 Dec 2026, 3.69M views, trari 24 Dec). Facts: Oecophylla smaragdina,
+  India to Australia (Wikipedia; NatGeo); workers form living chains to pull leaves together, hold edges like staples (NatGeo; Wikipedia);
+  adults squeeze larvae (antenna tap) so they release silk, used like a glue gun (NatGeo; Wikipedia); colonies up to ~500,000, many nests across
+  trees (NatGeo: 6-100+ nests; Wikipedia: 151 nests on 12 trees); used as natural pest control in mango, cashew, coconut since 304 AD China (Wikipedia).
+- 2026-12-24 #3 22 വിരലുള്ള മൂക്ക്! കണ്ണടച്ചാലും 0.12 സെക്കൻഡിൽ ഇര അകത്ത് / The 22-fingered nose: the mole that finds and eats food in 0.12 s
+  (inspired by Zack D. Films "What If You Had A Star-Nosed Mole's Nose?", 20 Dec 2026, 9.56M views on IG, trari 21 Dec). Facts: 22 rays,
+  ~25,000 Eimer's organs, >100,000 nerve fibres vs ~17,000 in a human hand, star smaller than a fingertip (NHM; Smithsonian); touches up to 12
+  spots per second, ID-to-eat avg 230 ms, fastest 120 ms (NHM; Catania 2012 PNAS); smells underwater by blowing and re-sniffing bubbles (NHM; AMNH).
+
 ## Trending this week
+- 2026-12-24 (trari US chart + Zack D. Films page 24 Dec; vidIQ pages stale at 8-10 Dec) Starship Flight 16 double catch is the big
+  science story: CNN replay 1.2M/day, AP 772K/day, Scott Manley "Historic! SpaceX Bring Everything Home" 727K/day, VideoFromSpace 402K/day;
+  The Action Lab bubble that grows instead of popping (429K/day, spare). Zack D. Films: "Why Santa Stopped Eating Cookies" (21 Dec, 6.5M),
+  "The White Death..." (6.7M, war, skipped), long pencil (5.2M, picked 23 Dec), "How FNAF Was Invented" (22 Dec, 5.0M, game, skipped),
+  "How Ants Build Nests With Baby Silk" (20 Dec, 3.7M), swordfish (3.3M), "They Claimed They Cut Off Everest's Peak" (21 Dec, 2.2M, spare);
+  IG: star-nosed mole (9.6M), tortoise 3D shell (6.4M), "How Tarantula Hairs Can Blind You" (3.4M, spare). No fresh Veritasium/Kurzgesagt/Mark Rober data found.
 - 2026-12-23 (trari Zack D. Films 22 Dec; readthebit Veritasium + B1M 22-23 Dec; trari Mark Rober 18 Dec) No new Veritasium since
   stealth (10.4M). Zack D. Films: "The White Death Of The Winter War" (20 Dec, 5.8M, war/sniper, skipped), "What Happens When You Push A
   Long Pencil?" (20 Dec, 4.7M), "The Swordfish That Attacked A Submarine" (20 Dec, 2.9M), "Why Santa Stopped Eating Cookies" (21 Dec,
