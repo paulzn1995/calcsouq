@@ -1229,3 +1229,25 @@ Sources: Upstox, HDFC Sky, Kerala Kaumudi, Asianet, 5paisa, Business Today, Fina
 Follow @calcsouq for more
 #MoneyNews #സ്വർണവില #MalayalamReels #Investing #calcsouq
 ```
+
+## 2026-12-24 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_24.py, pack build/youtube/2026-12-24-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Everyday Kerala price number counting up on frame 1 (+₹800 a pavan in two days), then the December price line, the 10-pavan wedding bill (+₹8,000) and how far below the highs it still is; ends on a comment/share card. 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 21:30 | reel | no | 4000 | funk | 2026-12-24-gold-800-two-days-reel.mp4 | /gold-price-calculator/ | approved |
+
+```captions
+[2026-12-24 21:30]
+സ്വർണ വില വീണ്ടും കയറി! 2 ദിവസം കൊണ്ട് പവന് ₹800 📈 Kerala gold is rising again.
+
+Kerala 22K, one pavan: ₹92,320 (22 Dec) → ₹93,120 (24 Dec, +₹640 today)
+10 pavan, gold value only: +₹8,000 in two days
+Still ₹3,680 below the 5 Dec high (₹96,800) and ₹38,040 below the 29 Jan record (₹1,31,160)
+
+സ്വർണം ഇപ്പോൾ വാങ്ങണോ, കാത്തിരിക്കണോ? Comment below 👇 Share with someone buying wedding gold.
+Sources: keralagold.com, The Open Press, Yenztimes. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#GoldRate #സ്വർണവില #MalayalamReels #calcsouq
+```

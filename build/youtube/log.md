@@ -46,3 +46,6 @@
 | 2026-12-23 | 2026-12-23-one-lakh-2026-scorecard-short.mp4 | — | 2026-ൽ ₹1 ലക്ഷം എവിടെ ജയിച്ചു? Gold vs Sensex vs Bitcoin #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-23 | 2026-12-23-oil-one-sentence-3-dollars-short.mp4 | — | ഒറ്റ വാചകം, എണ്ണ വില താഴേക്ക്! Brent −$3.3 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-23 | 2026-12-23-maruti-35000-cars-short.mp4 | — | കാർ ബുക്ക് ചെയ്തവർ ശ്രദ്ധിക്കൂ! Maruti −35,000 cars #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-24 | 2026-12-24-sensex-786-christmas-eve-short.mp4 | — | ക്രിസ്മസ് തലേന്ന് വിപണി വീണു! Sensex −786 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-24 | 2026-12-24-ipo-2975-one-lot-short.mp4 | — | IPO കിട്ടിയവർക്ക് ബംപർ! +₹2,975 a lot #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-24 | 2026-12-24-gold-800-two-days-short.mp4 | — | സ്വർണ വില വീണ്ടും കയറി! Gold +₹800 in 2 days #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload; IG reel 24 Dec 21:30 |
