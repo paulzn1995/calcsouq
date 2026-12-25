@@ -1,0 +1,10 @@
+check: tax at 12L = 0  at 12.75L = 74100  at 13.25L = 81900
+E1 Amma: FD interest 300000, TDS 30000, total income 300000, tax 0, refund 30000, max late fee 1000, refund after max fee 29000
+E2: employer view taxable 925000 -> tax 0
+E2 Rajesh: total income 1325000, tax 81900, FD TDS 40000, still due 41900, 234A for 5 months 2095, late fee 5000, total by 31 Dec ~ 48995 (+ any advance-tax interest)
+   ITR-U extra 25% of tax due 41900: 10475
+   ITR-U extra 50% of tax due 41900: 20950
+   ITR-U extra 60% of tax due 41900: 25140
+   ITR-U extra 70% of tax due 41900: 29330
+E3 revised: by 31 Dec fee 0; 1 Jan - 31 Mar 2027 fee 5000 (income > 5 lakh) or 1000 (income <= 5 lakh), plus any extra tax
+days from 25 Dec to 31 Dec inclusive: 7

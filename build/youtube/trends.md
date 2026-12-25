@@ -1,6 +1,24 @@
 # Trend watch (newest first)
 Used by the long-video, Shorts, reels and answer-page agents. Phrases are what people type into Google/YouTube search.
 
+## 25 Dec 2026 (Friday, Christmas)
+Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current Malayalam and English headlines and page titles. Christmas week: money searches turn to year-end deadlines and "new rules from 1 January".
+1. **Belated income tax return: last date 31 December 2026** — FY 2025-26 (AY 2026-27); late fee ₹1,000 (income up to ₹5 lakh) or ₹5,000; after 31 Dec only ITR-U, which cannot claim a refund and adds 25–70% extra tax. Revised returns free until 31 Dec, then ₹1,000 / ₹5,000 fee until 31 Mar 2027 (Budget 2026). Belated filers cannot pick the old regime. (Long video script ready 25 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-25-itr-dec31-refund-malayalam. Only useful if published before 31 Dec.)
+   - ML: "ഇൻകം ടാക്സ് റിട്ടേൺ അവസാന തീയതി", "ബിലേറ്റഡ് റിട്ടേൺ", "ടിഡിഎസ് റീഫണ്ട്", "ഐടിആർ എങ്ങനെ ഫയൽ ചെയ്യാം"
+   - EN: "itr last date 31 december 2026", "belated return last date", "itr late fee 5000", "tds refund fd interest", "revised return fee after 31 december"
+2. **New rules from 1 January 2027** — bank SMS optional for ₹500 or less (required above ₹500); RBI fraud refund up to ₹25,000; SIM binding for new messaging-app accounts; Canara Bank credit-card cash limit 20% or ₹20,000; SBI debit-card annual fees on some salary-linked cards from 2 Jan. (Long video on the RBI part ready 21 Dec.)
+   - ML: "ജനുവരി 1 മുതൽ പുതിയ നിയമങ്ങൾ", "യുപിഐ പുതിയ നിയമം ജനുവരി 1", "500 രൂപ എസ്എംഎസ് അലർട്ട്", "വാട്സാപ്പ് സിം ബൈൻഡിങ്"
+   - EN: "new rules from 1 january 2027", "upi sms alert 500", "whatsapp sim binding january 2027", "rbi fraud compensation 25000"
+3. **Kerala gold price** — ₹93,120 a pavan on 24 Dec (+₹640 in a day, +₹800 in two days) after ₹92,320 on 22 Dec; ₹38,000-plus below the 29 Jan record. (Wedding-gold long script ready 23 Dec.)
+   - ML: "സ്വർണവില ഇന്ന്", "പവൻ വില", "സ്വർണവില കൂടുമോ", "പുതുവർഷത്തിൽ സ്വർണവില"
+   - EN: "gold rate today kerala", "gold rate today", "gold price forecast 2027"
+4. **Rupee near ₹93 a dollar** — fifth straight fall on 22 Dec (₹92.79); a weak rupee lifts gold and fuel costs. (Long script ready 18 Dec.)
+   - ML: "ഡോളർ വില ഇന്ന്", "രൂപയുടെ മൂല്യം", "ദിർഹം നിരക്ക് ഇന്ന്"
+   - EN: "dollar rate today", "usd to inr today", "dirham to inr today"
+5. **Kerala electricity bills: fuel surcharge up to 11 paise a unit on December bills** (8 paise for bi-monthly bills; 5 paise in November) — Kerala Kaumudi, 29 Nov; check a second source before using in a video.
+   - ML: "വൈദ്യുതി ബിൽ സർചാർജ്", "കറന്റ് ബിൽ കൂടി"
+   - EN: "kseb fuel surcharge december 2026", "kerala electricity bill increase"
+
 ## 23 Dec 2026 (Wednesday)
 Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current Malayalam and English headlines and page titles. "Gold rate today" was India's top Google search of 2026.
 1. **Kerala gold falling in wedding season: buy now or wait?** — ₹92,320 a pavan (₹11,540 a gram) on 22 Dec, −₹840 in a day, −₹2,960 in 10 days; ₹38,840 (−29.6%) below the 29 Jan record of ₹1,31,160, but only ₹7,320 (−7.3%) below 31 Dec 2025. World gold $3,607 (−35.5% from $5,594.82). WGC 2027 scenarios: ±5% base, −10% down, +10–20% up. (Long video script ready 23 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-23-wedding-gold-buy-now-malayalam.)

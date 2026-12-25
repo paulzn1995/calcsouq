@@ -15,10 +15,10 @@ W, H = 2560, 1440  # draw at 2x, downscale
 
 ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("--big", default="−47%"); ap.add_argument("--top", default="NVIDIA")
 ap.add_argument("--sub", default="IS THE AI BUBBLE BURSTING?"); ap.add_argument("--trend", default="down"); ap.add_argument("--start", type=float, default=239)
-ap.add_argument("--end", type=float, default=125); ap.add_argument("--tag", default=""); ap.add_argument("--chip", default="AI"); ap.add_argument("--seed", type=int, default=7); ap.add_argument("--prop", default="chip"); ap.add_argument("--acc", default="")
+ap.add_argument("--end", type=float, default=125); ap.add_argument("--tag", default=""); ap.add_argument("--chip", default="AI"); ap.add_argument("--seed", type=int, default=7); ap.add_argument("--prop", default="chip"); ap.add_argument("--acc", default=""); ap.add_argument("--subgap", type=int, default=150)
 a = ap.parse_args()
 down = a.trend == "down"; ACC = (235, 60, 60) if down else (40, 200, 120)
-if a.acc == "red": ACC = (235, 60, 60)
+ACC = {"red": (235, 60, 60), "orange": (255, 140, 30), "teal": (20, 190, 180), "sky": (60, 170, 255), "lime": (150, 220, 40), "yellow": (250, 200, 30)}.get(a.acc, ACC)
 
 # background: deep navy with vignette and screen glow
 img = Image.new("RGB", (W, H), (6, 8, 14)); d = ImageDraw.Draw(img)
@@ -132,7 +132,7 @@ img.paste(ACC, (0, 0), gtxt.filter(ImageFilter.GaussianBlur(40)).point(lambda v:
 stroked((90, 430 + OFF_Y + size * 0.92), a.big, F("k", size), ACC, 12)
 sub = a.sub; fs = 96
 while d.textlength(sub, font=F("k", fs, sub)) > 1500 and fs > 50: fs -= 4
-yb = 430 + OFF_Y + size * 0.92 + 150
+yb = 430 + OFF_Y + size * 0.92 + a.subgap
 tw = d.textlength(sub, font=F("k", fs, sub)); d.rounded_rectangle([90, yb - fs - 26, 90 + tw + 60, yb + 34], 18, fill=(255, 205, 40))
 d.text((120, yb + (8 if sub != sub.encode("ascii","ignore").decode() else 0)), sub, font=F("k", fs, sub), fill=(12, 12, 16), anchor="ls", stroke_width=2, stroke_fill=(12, 12, 16))
 d.text((W - 70, H - 50), "calcsouq.com", font=F("b", 44), fill=(200, 205, 215), anchor="rs")

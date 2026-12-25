@@ -80,3 +80,6 @@
 - Malayalam gold price calculator opens on UAE (AED 320/g); AGENTS.md says ml→India. Default it to India with a verified current Kerala 22K gram rate (needs a fresh rate check, so not done in QA).
 - Search aliases: add a short `a` (aliases) field to search-index entries ("20kb" → resize-photo-to-20kb, "housing loan" → mortgage/EMI) so exact-intent pages rank above the generic tool.
 - Home hero on phones: the 6-line lede still pushes the search box to ~620 px; a one-sentence phone lede would put search inside the first 500 px.
+
+## From the 25 Dec long-video run
+- India income tax calculator (new regime FY 2025-26 and later, with old-regime comparison, 87A rebate and marginal relief, cess; plus a "belated return: late fee and 234A interest" box). The ITR video had no CalcSouq tool to link. Rules and a checked example are in build/youtube/long/2026-12-25-itr-dec31-refund-malayalam/calc.py.
