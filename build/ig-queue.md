@@ -1251,3 +1251,25 @@ Sources: keralagold.com, The Open Press, Yenztimes. Education only, not financia
 Follow @calcsouq for more
 #GoldRate #സ്വർണവില #MalayalamReels #calcsouq
 ```
+
+## 2026-12-25 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_25.py, pack build/youtube/2026-12-25-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Everyday Kerala price number counting up on frame 1 (+₹1,000 a pavan in three days, up again on Christmas), then the 4-day price line, a 1-pavan jewellery bill with making charge and GST (₹1,05,732) and how far below the January record it still is; ends on a comment/share card. 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-25 | 21:30 | reel | no | 4000 | desi | 2026-12-25-gold-christmas-1000-reel.mp4 | /gold-price-calculator/ | approved |
+
+```captions
+[2026-12-25 21:30]
+ക്രിസ്മസിനും സ്വർണം കയറി! 3 ദിവസം കൊണ്ട് പവന് ₹1,000 📈 Kerala gold rose again on Christmas Day.
+
+Kerala 22K, one pavan: ₹92,320 (22 Dec) → ₹93,320 (25 Dec, +₹200 today) · 1 gram ₹11,665
+1 pavan jewellery example: ₹93,320 + 10% making (₹9,332) + 3% GST (₹3,080) ≈ ₹1,05,732 (making charges vary)
+Still ₹37,840 below the 29 Jan record (₹1,31,160)
+
+ഈ ക്രിസ്മസിന് സ്വർണം വാങ്ങിയോ? Comment below 👇 Share with someone buying gold.
+Sources: Reporter Live, Sathyam Online, Malayalampress. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#GoldRate #സ്വർണവില #MalayalamReels #calcsouq
+```
