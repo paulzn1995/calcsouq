@@ -281,7 +281,30 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   ~25,000 Eimer's organs, >100,000 nerve fibres vs ~17,000 in a human hand, star smaller than a fingertip (NHM; Smithsonian); touches up to 12
   spots per second, ID-to-eat avg 230 ms, fastest 120 ms (NHM; Catania 2012 PNAS); smells underwater by blowing and re-sniffing bubbles (NHM; AMNH).
 
+- 2026-12-25 #1 പെറുവിലെ കടൽ ചൂടായാൽ കേരളത്തിൽ മഴ കുറയുമോ? 'എൽ നിനോ' എന്ന കുട്ടി / Why Kerala lost a quarter of its rain: El Niño, the "Little Boy" warming the far Pacific
+  (inspired by Cleo Abram "What is "El Niño" Anyway?", 16 Dec 2026, 1.20M views by 25 Dec, trari). Facts: trade winds weaken, warm Pacific water
+  moves east, rain clouds follow it; every 2-7 years, lasts 9-12 months; named by Peruvian fishermen because it came around Christmas (NOAA;
+  NASA Earth Observatory); 2026 El Niño = strongest since 1950 per WMO (Onmanorama 21 Dec; ETV Bharat 16 Dec); Kerala SW monsoon -28%, NE monsoon
+  -26% (Onmanorama; ETV Bharat); India monsoon -12.6%, among the 4 driest in 125 years (ETV Bharat 6 Nov; Down To Earth); WMO: 80% chance it lasts
+  through Mar-May 2027 -> summer water worry (Onmanorama; ETV Bharat).
+- 2026-12-25 #2 നായയുടെ മൂക്കിന്റെ രഹസ്യം: രണ്ട് സ്വിമ്മിങ് പൂളിൽ ഒരു സ്പൂൺ പഞ്ചസാര പോലും അറിയും! / The secret of a dog's super nose
+  (inspired by Mark Rober "The SECRET to Super Smell", 16 Dec 2026, 1.22M views by 25 Dec, trari). Facts: up to 300M smell receptors vs ~6M in humans,
+  10,000-100,000x more sensitive, smell brain area ~40x bigger proportionally (PBS NOVA; PetMD); a fold splits the air, ~12% to the smell zone (NOVA;
+  PetMD: separate path); breathes out through side slits so it keeps sniffing, up to 40 s non-stop (NOVA); each nostril smells separately -> direction
+  (NOVA; PetMD); teaspoon of sugar in ~2 Olympic pools (NOVA, Horowitz).
+- 2026-12-25 #3 30 വയസ്സോ? ബുധനിൽ നിങ്ങൾക്ക് 124, നെപ്റ്റ്യൂണിൽ ഒന്നാം പിറന്നാൾ പോലും ആയില്ല! / How old are you on each planet?
+  (inspired by Cleo Abram "How Old Are You On Each Planet?", 5 Dec 2026, 1.53M views by 25 Dec, trari). Facts: a year = one trip round the Sun; Mercury
+  88 d, Venus 225 d, Mars 687 d, Jupiter 4,333 d (~11.9 y), Saturn ~29.5 y, Uranus ~84 y, Neptune ~165 y (NASA Space Place; Sky at Night; Universe Today);
+  farther = longer path + weaker pull of the Sun = slower (NASA Space Place). Our arithmetic for a 30-year-old: Mercury ~124, Venus ~49, Mars ~16,
+  Jupiter ~2.5, Neptune 0.18 (no birthday yet).
+
 ## Trending this week
+- 2026-12-25 (trari Cleo Abram + Mark Rober 25 Dec, Kurzgesagt 24 Dec; readthebit B1M 25 Dec; trari weekly chart 13-19 Dec) Mark Rober short "My
+  Genius Invention" (11 Dec, 32.6M, not an explainer), "Extreme Gift Delivery" (3 Dec, 17.3M), "How To Win Tic-Tac-Toe Every Time" (11 Dec, 6.0M,
+  board games already proposed), "The SECRET to Super Smell" (16 Dec, 1.2M); Cleo Abram "The Earth Is Crashing Into Something" (14 Dec, 2.3M, subject
+  unclear), "How Old Are You On Each Planet?" (5 Dec, 1.5M), "What is El Nino Anyway?" (16 Dec, 1.2M), "Lightning Strikes This Spot 300 Days A Year"
+  (10 Dec, 0.38M); Kurzgesagt HIV (9.3M), AI (11.9M), Neptune (8.7M); B1M Jeddah (3.2M, done), "Worst Place on Earth" (1.9M), Autobahn (1.4M);
+  Veritasium: no new data since stealth. Kerala news hook: El Nino-driven monsoon deficits (Onmanorama 21 Dec).
 - 2026-12-24 (trari US chart + Zack D. Films page 24 Dec; vidIQ pages stale at 8-10 Dec) Starship Flight 16 double catch is the big
   science story: CNN replay 1.2M/day, AP 772K/day, Scott Manley "Historic! SpaceX Bring Everything Home" 727K/day, VideoFromSpace 402K/day;
   The Action Lab bubble that grows instead of popping (429K/day, spare). Zack D. Films: "Why Santa Stopped Eating Cookies" (21 Dec, 6.5M),
