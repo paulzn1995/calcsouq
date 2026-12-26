@@ -1273,3 +1273,26 @@ Sources: Reporter Live, Sathyam Online, Malayalampress. Education only, not fina
 Follow @calcsouq for more
 #GoldRate #സ്വർണവില #MalayalamReels #calcsouq
 ```
+
+## 2026-12-26 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_26.py, pack build/youtube/2026-12-26-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Personal money number counting up on frame 1 (₹25,000 back after an online fraud, new RBI rule from 1 Jan), then who can claim (loss up to ₹50,000, report within 5 days to the bank and 1930), a worked example (lose ₹20,000 → ₹17,000 back), and two more 1 Jan changes; ends on a send-to-family/comment card. 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | 21:30 | reel | no | 4000 | pop | 2026-12-26-fraud-refund-25000-reel.mp4 | /percentage-calculator/ | approved |
+
+```captions
+[2026-12-26 21:30]
+ഓൺലൈൻ തട്ടിപ്പിൽ പണം പോയാൽ ബാങ്ക് തിരികെ തരും? ജനുവരി 1 മുതൽ ₹25,000 വരെ 🛡️ New RBI rule for digital frauds from 1 Jan 2027.
+
+85% of the net loss or ₹25,000, whichever is lower · total loss up to ₹50,000 · once in a lifetime
+Report to your bank and 1930 (cybercrime.gov.in) within 5 days · the bank pays within 5 days of accepting the claim
+Example: lose ₹20,000 → ₹17,000 back · lose ₹40,000 → ₹25,000 (cap)
+Also from 1 Jan: loan recovery calls only 8 am–7 pm · instant bank SMS required above ₹500
+
+വീട്ടുകാർക്ക് ഇത് അയച്ചു കൊടുക്കൂ 👇 Ever got a fraud call? Comment below.
+Sources: RBI directions (24 Jun 2026) via Bharat Samachar, Business Today; Adda247. Education only, not legal or financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#RBI #CyberFraud #MalayalamReels #calcsouq
+```

@@ -1,6 +1,15 @@
 # Trend watch (newest first)
 Used by the long-video, Shorts, reels and answer-page agents. Phrases are what people type into Google/YouTube search.
 
+## 26 Dec 2026 (Saturday)
+Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current headlines. Indian markets shut for the weekend; Kerala gold unchanged at ₹93,320 a pavan.
+1. **Belated ITR: 5 days left (31 Dec)** — late fee ₹1,000/₹5,000; after 31 Dec only ITR-U (no refund, +25% or more tax); revised returns cost ₹1,000/₹5,000 from 1 Jan. (Short 26 Dec; long script ready 25 Dec, waiting for credits.)
+   - ML: "ഐടിആർ അവസാന തീയതി", "ബിലേറ്റഡ് റിട്ടേൺ", "ടിഡിഎസ് റീഫണ്ട്" · EN: "itr last date 31 december 2026", "belated return late fee", "itr-u refund"
+2. **RBI fraud refund up to ₹25,000 from 1 Jan** — 85% of loss, loss up to ₹50,000, report in 5 days. (Short + IG reel 26 Dec; long script ready 21 Dec.)
+   - ML: "തട്ടിപ്പ് പണം തിരികെ", "ജനുവരി 1 മുതൽ പുതിയ നിയമങ്ങൾ" · EN: "rbi fraud compensation 25000", "new rules from 1 january 2027"
+3. **US AI-chip export bill vs China's rare earths** — House 331-0, Trump says he'll sign; China (91% of refined rare earths) threatens countermeasures; IEA: $6.5 trillion a year at risk. (Short 26 Dec.)
+   - EN: "chip export bill china", "rare earth export ban", "us china chip war"
+
 ## 25 Dec 2026 (Friday, Christmas)
 Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current Malayalam and English headlines and page titles. Christmas week: money searches turn to year-end deadlines and "new rules from 1 January".
 1. **Belated income tax return: last date 31 December 2026** — FY 2025-26 (AY 2026-27); late fee ₹1,000 (income up to ₹5 lakh) or ₹5,000; after 31 Dec only ITR-U, which cannot claim a refund and adds 25–70% extra tax. Revised returns free until 31 Dec, then ₹1,000 / ₹5,000 fee until 31 Mar 2027 (Budget 2026). Belated filers cannot pick the old regime. (Long video script ready 25 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-25-itr-dec31-refund-malayalam. Only useful if published before 31 Dec.)

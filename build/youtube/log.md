@@ -52,3 +52,6 @@
 | 2026-12-25 | 2026-12-25-oil-49-percent-2026-short.mp4 | — | ഈ വർഷം എണ്ണ വില എത്ര കൂടി? Oil +49% in 2026 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-25 | 2026-12-25-gold-christmas-1000-short.mp4 | — | ക്രിസ്മസിനും സ്വർണം കയറി! Gold +₹1,000 in 3 days #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload; IG reel 25 Dec 21:30 |
 | 2026-12-25 | 2026-12-25-bitcoin-50000-christmas-short.mp4 | — | ക്രിസ്മസിന് ബിറ്റ്കോയിൻ എവിടെ? Bitcoin $50,000 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-26 | 2026-12-26-itr-5-days-left-short.mp4 | — | ITR ഫയൽ ചെയ്തില്ലേ? 5 ദിവസം മാത്രം! Belated ITR 31 Dec #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-26 | 2026-12-26-fraud-refund-25000-short.mp4 | — | തട്ടിപ്പിൽ പോയ പണം തിരികെ? Up to ₹25,000 from 1 Jan #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload; IG reel 26 Dec 21:30 |
+| 2026-12-26 | 2026-12-26-rare-earth-91-percent-short.mp4 | — | ഫോണിലെ കാന്തം 91% ചൈനയിൽ! Rare earths vs chip bill #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
