@@ -297,8 +297,32 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   88 d, Venus 225 d, Mars 687 d, Jupiter 4,333 d (~11.9 y), Saturn ~29.5 y, Uranus ~84 y, Neptune ~165 y (NASA Space Place; Sky at Night; Universe Today);
   farther = longer path + weaker pull of the Sun = slower (NASA Space Place). Our arithmetic for a 30-year-old: Mercury ~124, Venus ~49, Mars ~16,
   Jupiter ~2.5, Neptune 0.18 (no birthday yet).
+- 2026-12-26 #1 വിമാനത്തിലെ ടോയ്‌ലറ്റ് 'വൂഷ്' എന്ന് വലിച്ചെടുക്കുന്നത് എങ്ങനെ? ആകാശത്ത് കളയുന്നുണ്ടോ? / How the aeroplane toilet's "whoosh" works (and no, it isn't dumped in the sky)
+  (inspired by Zack D. Films "Why Airplane Bathrooms..." (title cut off on stats page), 23 Dec 2026, 13.4M views by 26 Dec, speakrj). Facts: flush opens a
+  valve, cabin air pressure is higher than the outside/tank, so the difference sucks the bowl empty; on the ground a vacuum pump does it until cruise
+  altitude (PopSci; HowStuffWorks; TIME); ~2 L or less per flush vs 6 L in a water-saving home toilet (HowStuffWorks); James Kemper invented the modern
+  vacuum system in the 1970s (patent 1975), first on a Boeing in 1982 (TIME; PopSci); waste stays in a tank and is pumped into a truck after landing,
+  "blue ice" is only a leak that froze (TIME; PopSci); ashtrays still fitted because rules require them in case someone smokes anyway (Mental Floss).
+- 2026-12-26 #2 ലക്ഷദ്വീപ് ഉണ്ടാക്കിയത് ഒരു ജീവിയാണ്! ഇപ്പോൾ അത് മരിക്കുന്നു / Lakshadweep was built by a tiny animal, and it is dying
+  (inspired by Johnny Harris "The Animal Who Built These Islands is Dying", 5 Dec 2026, 1.8M views by 24 Dec, trendreport). Facts: corals are animals,
+  colonies of tiny polyps that build limestone (calcium carbonate) skeletons from sea water, forming the reef (NOAA Coral Reef Conservation; Wikipedia
+  Atoll); Lakshadweep = coral islands 280-480 km off Kerala, 32 sq km, Malayalam spoken (KnowIndia gov; lakshadweep.gov.in); parrotfish crunch coral
+  into sand: >85% of the new sand on Vakkaru island, Maldives, ~685 tonnes a year (Science News; Univ. of Exeter, Geology 2015); hot seas -> coral
+  bleaching. Check a 2nd source for Lakshadweep bleaching before scripting.
+- 2026-12-26 #3 ആദ്യം ചെറിയൊരു 'ഉപകാരം', പിന്നെ വലിയ 'യെസ്'! സെയിൽസ്മാന്റെ രഹസ്യ ട്രിക്ക് / The salesman's secret: why saying yes to a tiny favour makes you say yes to a big one
+  (inspired by Zack D. Films "Why People Agree To Sm..." (title cut off on stats page; looks like the foot-in-the-door trick), 24 Dec 2026, 5.4M views by
+  26 Dec, speakrj). Facts: Freedman & Fraser 1966, Palo Alto: small "Be a Safe Driver" window sign first -> 76% later agreed to a big ugly "Drive
+  Carefully" yard sign vs 17% asked cold (Wikipedia; Simply Psychology; PubMed 5969145); reason: you start seeing yourself as "a helpful person"
+  (self-perception, Wikipedia); reverse trick door-in-the-face: big ask refused -> small ask 50% vs 17% (Cialdini 1975, Simply Psychology).
+  Practical value: spot it in scam calls / loan apps.
 
 ## Trending this week
+- 2026-12-26 (speakrj Zack D. Films 26 Dec; trendreport Johnny Harris + NatGeo 24-26 Dec; vidIQ Veritasium/Kurzgesagt stale at 8-9 Dec; trendreport
+  US chart has no explainers) Zack D. Films: "Why Airplane Bathrooms..." (23 Dec, 13.4M), "The Student With The A..." (23 Dec, 10.9M), "Why Santa Stopped
+  Eating Cookies" (10.4M), "The White Death..." (10.7M), "How FNAF Was Invented" (8.2M), "How The Fake Bounce Tr..." (23 Dec, 7.8M), "The Gamer Who Logged
+  O..." (6.7M), "Why People Agree To Sm..." (24 Dec, 5.4M), "How Spider-Man's Tra..." (25 Dec, 5.1M, character, skipped), "How Cancer Works" (24 Dec, 3.6M,
+  sensitive, spare), "How Air Pressure Traps..." (24 Dec, 2.5M); Johnny Harris "This Town is Being Buried Alive" (19 Dec, 1.2M, subject unclear), "The
+  Animal Who Built These Islands is Dying" (5 Dec, 1.8M); Cleo Abram newest = AI interview (18 Dec). No new Veritasium/Mark Rober data.
 - 2026-12-25 (trari Cleo Abram + Mark Rober 25 Dec, Kurzgesagt 24 Dec; readthebit B1M 25 Dec; trari weekly chart 13-19 Dec) Mark Rober short "My
   Genius Invention" (11 Dec, 32.6M, not an explainer), "Extreme Gift Delivery" (3 Dec, 17.3M), "How To Win Tic-Tac-Toe Every Time" (11 Dec, 6.0M,
   board games already proposed), "The SECRET to Super Smell" (16 Dec, 1.2M); Cleo Abram "The Earth Is Crashing Into Something" (14 Dec, 2.3M, subject
