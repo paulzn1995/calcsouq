@@ -277,6 +277,12 @@ details{transition:background .2s}details[open] summary~*{animation:rise .35s cu
 @media(max-width:899px){.bgfx{display:block}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
+
+/* ---- Winter theme: December to February only (class added by site.js) ---- */
+.snow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.winter header.top::after{content:"";position:absolute;left:0;right:0;top:100%;height:16px;pointer-events:none;filter:drop-shadow(0 1px 1px light-dark(rgba(70,100,150,.35),rgba(0,0,0,.5)));background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='16'%3E%3Cpath fill='%23fff' d='M0 0H240V6C226 6 224 11 212 11S198 5 186 6 170 15 156 14 142 6 130 6 114 10 102 10 88 5 76 6 60 14 46 13 32 5 20 5 8 6 0 6Z'/%3E%3C/svg%3E") repeat-x}
+.snow-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 13px/1.3 var(--body);cursor:pointer;margin-top:12px}
+@media print{.snow,.snow-btn,.winter header.top::after{display:none!important}}
 """
 
 JS = r"""// Shared helpers: formatting, remembered inputs, year.
@@ -425,6 +431,58 @@ window.V = id => parseFloat(String($(id).value).replace(/,/g, '')) || 0;
   });
   document.querySelectorAll('.print').forEach(b => b.addEventListener('click', () => { try { window.print(); } catch (e) {} }));
   document.querySelectorAll('.fb button').forEach(b => b.addEventListener('click', () => { b.parentElement.innerHTML = 'Thanks for the feedback. Spotted a mistake? Email contact@calcsouq.com.'; }));
+})();
+// Winter theme: falling snow behind the content, December to February, with an off switch in the footer.
+(() => {
+  if (![11, 0, 1].includes(new Date().getMonth())) return;
+  const root = document.documentElement, KEY = 'calcsouq:snow';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let on = true, cv = null, raf = 0;
+  try { on = localStorage.getItem(KEY) !== 'off'; } catch (e) {}
+  const start = () => {
+    root.classList.add('winter');
+    if (reduce || cv) return;
+    cv = document.createElement('canvas'); cv.className = 'snow'; cv.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(cv);
+    const g = cv.getContext('2d'); let W = 0, H = 0, fl = [], col = '', last = 0;
+    const make = () => { const z = Math.random(); return { x: Math.random() * W, y: Math.random() * H, z, r: 1.3 + z * 3.2, v: 16 + z * 38, p: Math.random() * 6.3, a: Math.random() * 6.3 }; };
+    const size = () => {
+      if (innerWidth === W && Math.abs(innerHeight - H) < 120 && H) return; // ignore the phone address bar
+      const d = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight;
+      cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0);
+      fl = Array.from({ length: Math.round(Math.min(110, Math.max(45, W * H / 9000))) }, make);
+      col = getComputedStyle(document.body).backgroundColor.match(/\d+/)[0] < 100 ? '225,236,255' : '128,164,214';
+    };
+    const draw = t => {
+      raf = requestAnimationFrame(draw);
+      const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; g.clearRect(0, 0, W, H);
+      const wind = Math.sin(t / 9000) * 10;
+      for (const f of fl) {
+        f.y += f.v * dt; f.x += (Math.sin(t / 1400 + f.p) * 12 + wind) * f.z * dt; f.a += dt * .4;
+        if (f.y > H + 8) { f.y = -8; f.x = Math.random() * W; }
+        if (f.x > W + 8) f.x = -8; else if (f.x < -8) f.x = W + 8;
+        const c = `rgba(${col},${.3 + f.z * .45})`;
+        if (f.z > .78) { // the nearest flakes are six-pointed crystals
+          const r = f.r * 1.9; g.strokeStyle = c; g.lineWidth = 1.2; g.beginPath();
+          for (let i = 0; i < 6; i++) { const a = f.a + i * Math.PI / 3, x = Math.cos(a), y = Math.sin(a);
+            g.moveTo(f.x, f.y); g.lineTo(f.x + x * r, f.y + y * r);
+            for (const s of [-.6, .6]) { g.moveTo(f.x + x * r * .55, f.y + y * r * .55); g.lineTo(f.x + x * r * .55 + Math.cos(a + s) * r * .38, f.y + y * r * .55 + Math.sin(a + s) * r * .38); } }
+          g.stroke();
+        } else { g.fillStyle = c; g.beginPath(); g.arc(f.x, f.y, f.r * .75, 0, 6.3); g.fill(); }
+      }
+    };
+    size(); addEventListener('resize', size); cv.stop = () => { cancelAnimationFrame(raf); removeEventListener('resize', size); };
+    raf = requestAnimationFrame(draw);
+  };
+  const stop = () => { root.classList.remove('winter'); if (cv) { cv.stop(); cv.remove(); cv = null; } };
+  const foot = document.querySelector('footer.site .wrap') || document.querySelector('footer.site');
+  if (foot) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'snow-btn';
+    const label = () => { b.textContent = on ? '❄ Turn snow off' : '❄ Turn snow on'; };
+    b.addEventListener('click', () => { on = !on; try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (e) {} on ? start() : stop(); label(); });
+    label(); foot.appendChild(b);
+  }
+  if (on) start();
 })();
 """
 
