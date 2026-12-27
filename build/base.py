@@ -465,15 +465,16 @@ window.V = id => parseFloat(String($(id).value).replace(/,/g, '')) || 0;
       grains = Array.from({ length: Math.round(W / 6) }, () => ({ x: Math.random() * W, q: Math.random(), s: .6 + Math.random() * 1.1 }));
     };
     const add = (x, m) => { const i = clamp(Math.floor(x / DX), 0, N - 1); h[i] += m * .5; h[Math.max(0, i - 1)] += m * .25; h[Math.min(N - 1, i + 1)] += m * .25; };
-    // The pile is a slow, sticky fluid: it stays put below its angle of rest and slumps to the low side above it.
+    // The pile stays put while the phone is level. Tilted, it breaks loose, slides downhill and pours off the edge of the screen.
     const slide = dt => {
-      const G = 2600, F = tilt + push;
+      const G = 2600, F = tilt + push, hold = Math.abs(F) > .1 ? .03 : .3;
       for (let i = 1; i < N; i++) {
-        const drive = F - (h[i] - h[i - 1]) / DX, hold = .3;
+        const drive = F - (h[i] - h[i - 1]) / DX;
         if (Math.abs(u[i]) < 6 && Math.abs(drive) < hold) { u[i] = 0; continue; }
         u[i] = clamp((u[i] + G * (drive - (u[i] ? Math.sign(u[i]) : Math.sign(drive)) * hold * .45) * dt) * (1 - 4.2 * dt), -520, 520);
       }
-      u[0] = u[N] = 0;
+      u[N] = F > .1 ? Math.min(560, Math.max(u[N - 1] * 1.3, F * 700)) : 0; u[0] = F < -.1 ? Math.max(-560, Math.min(u[1] * 1.3, F * 700)) : 0; // open edges
+      h[N - 1] -= Math.min(h[N - 1] * .45, u[N] * h[N - 1] * dt / DX); h[0] -= Math.min(h[0] * .45, -u[0] * h[0] * dt / DX);
       for (let i = 1; i < N; i++) { const from = u[i] > 0 ? i - 1 : i, to = u[i] > 0 ? i : i - 1, q = Math.min(h[from] * .45, Math.abs(u[i]) * h[from] * dt / DX); h[from] -= q; h[to] += q; }
     };
     const toss = (amount, vx) => { // a jolt throws loose snow off the top
@@ -484,7 +485,7 @@ window.V = id => parseFloat(String($(id).value).replace(/,/g, '')) || 0;
     const dot = (c, x, y, r) => { c.beginPath(); c.arc(x, y, r, 0, 6.3); c.fill(); };
     const step = t => {
       if (dead) return; raf = requestAnimationFrame(step);
-      const dt = Math.min(.034, (t - last) / 1000 || 0); last = t; frame++;
+      const dt = Math.min(.12, (t - last) / 1000 || 0); last = t; frame++; // real time, even on a slow phone
       if (frame % 60 === 1) {
         dark = +getComputedStyle(document.body).backgroundColor.match(/\d+/)[0] < 100;
         const ad = [...document.querySelectorAll('ins.adsbygoogle')].some(e => { const r = e.getBoundingClientRect(); return r.height > 20 && r.bottom > H - 90 && r.top < H; });
@@ -492,10 +493,10 @@ window.V = id => parseFloat(String($(id).value).replace(/,/g, '')) || 0;
         set('sessionStorage', 'calcsouq:pile', mean().toFixed(1));
       }
       tilt += (target - tilt) * Math.min(1, dt * 9); push *= Math.exp(-dt * 5);
-      for (let k = 0; k < 4; k++) slide(dt / 4);
+      const sub = Math.max(1, Math.ceil(dt / .008)); for (let k = 0; k < sub; k++) slide(dt / sub);
       const m = mean(); if (m > CAP) { const k = CAP / m; for (let i = 0; i < N; i++) h[i] *= k; }
       g.clearRect(0, 0, W, H); f.clearRect(0, 0, W, BH);
-      const col = dark ? '232,240,255' : '136,168,214', wind = Math.sin(t / 7000) * 16 + (tilt + push) * 130, top = H - BH;
+      const col = dark ? '232,240,255' : '136,168,214', wind = Math.sin(t / 7000) * 16 + (tilt + push) * 240, top = H - BH;
       for (const q of flakes) {
         q.y += q.v * dt; q.x += (Math.sin(t / 1300 + q.p) * 14 + wind) * (.4 + q.z * .6) * dt;
         if (q.x < -6) q.x = W + 5; else if (q.x > W + 6) q.x = -5;
@@ -508,8 +509,8 @@ window.V = id => parseFloat(String($(id).value).replace(/,/g, '')) || 0;
       f.save(); f.shadowColor = dark ? 'rgba(170,200,255,.35)' : 'rgba(60,95,150,.42)'; f.shadowBlur = 7; f.shadowOffsetY = -1;
       f.beginPath(); line(); f.lineTo(W, BH + 9); f.lineTo(0, BH + 9); f.closePath(); f.fillStyle = gr; f.fill(); f.restore();
       f.fillStyle = 'rgba(120,152,200,.4)'; // grains ride with the snow, so you can see it move
-      for (const a of grains) { const i = clamp(Math.floor(a.x / DX), 0, N - 1); a.x = clamp(a.x + u[i] * dt, 0, W); if ((a.x <= 0 || a.x >= W) && Math.random() < .02) a.x = Math.random() * W; if (h[i] > 6) dot(f, a.x, BH - h[i] * (.12 + a.q * .68), a.s); }
-      bits = bits.filter(b => { b.vy += 620 * dt; b.x += b.vx * dt; b.y += b.vy * dt; const i = clamp(Math.floor(b.x / DX), 0, N - 1);
+      for (const a of grains) { const i = clamp(Math.floor(a.x / DX), 0, N - 1); a.x += u[i] * dt; if (a.x < 0 || a.x > W) a.x = Math.random() * W; if (h[i] > 6) dot(f, a.x, BH - h[i] * (.12 + a.q * .68), a.s); }
+      bits = bits.filter(b => { b.vy += 620 * dt; b.x += b.vx * dt; b.y += b.vy * dt; if (b.x < 0 || b.x > W) return false; const i = clamp(Math.floor(b.x / DX), 0, N - 1);
         if (b.vy > 0 && b.y >= H - h[i]) { add(b.x, b.m); return false; }
         f.fillStyle = dark ? 'rgba(255,255,255,.95)' : 'rgba(150,180,222,.95)'; dot(f, b.x, b.y - top, b.r); return true; });
     };
@@ -517,7 +518,8 @@ window.V = id => parseFloat(String($(id).value).replace(/,/g, '')) || 0;
     let prev = 0;
     const motion = e => { const a = e.accelerationIncludingGravity; if (!a || a.x === null) return;
       const s = ios ? 1 : -1, o = ((screen.orientation && screen.orientation.angle) || 0) * Math.PI / 180, x = s * (a.x * Math.cos(o) - a.y * Math.sin(o)) / 9.81;
-      target = Math.abs(x) < .06 ? 0 : clamp(x * 1.15, -.95, .95);
+      target = Math.abs(x) < .13 ? 0 : // a hand is never perfectly level
+        clamp(x * 2, -1, 1);
       if (Math.abs(x - prev) > .55) toss(Math.min(1, Math.abs(x - prev)), x * 160); prev = x; };
     // Swiping: sideways finger movement pushes the snow, a fast scroll shakes it
     let tx = null, sy = scrollY, st = 0;
