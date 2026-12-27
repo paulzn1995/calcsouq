@@ -223,8 +223,14 @@ sources=[("Kerala PSC", "https://www.keralapsc.gov.in"), ("US Department of Stat
 
 # ---------- Focused landing pages: same tool, preset chosen, own text ----------
 _BASE = TOOLS[-1]
+_PSRC = {"kerala-psc-photo-resizer": [("Kerala PSC: instructions to candidates (PDF)", "https://www.keralapsc.gov.in/sites/default/files/inline-files/new-nstruction-exam.pdf"), ("Kerala PSC", "https://www.keralapsc.gov.in")],
+ "us-visa-photo-resizer": [("US Department of State: digital image requirements", "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/digital-image-requirements.html")],
+ "uae-visa-photo-resizer": [("UAE ICP", "https://icp.gov.ae"), ("Gulf News: UAE visa photo requirements", "https://gulfnews.com/living-in-uae/visa-immigration/uae-visa-photo-requirements-make-sure-your-picture-meets-these-standards-1.500112754")],
+ "signature-resizer": [("Reserve Bank of India: photo and signature scanning guidelines", "https://website.rbi.org.in/documents/87730/39016390/RPJECE07012019_AN1.pdf")]}
 def _variant(slug, preset, w, h, mn, mx, band, **k):
     t = dict(_BASE); t.update(k); t["slug"] = slug
+    t["body"] = t["body"].replace(_COMMON_TIPS, "") + _MORE[slug] + _COMMON_TIPS
+    t["sources"] = _PSRC.get(slug, [])
     html_ = _BASE["tool"].replace('<option value="psc">', '<option value="psc">').replace(f'<option value="{preset}">', f'<option value="{preset}" selected>')
     html_ = html_.replace('id="pw" inputmode="numeric" value="150"', f'id="pw" inputmode="numeric" value="{w}"').replace('id="ph" inputmode="numeric" value="200"', f'id="ph" inputmode="numeric" value="{h}"')
     html_ = html_.replace('id="minkb" inputmode="decimal" value="0"', f'id="minkb" inputmode="decimal" value="{mn}"').replace('id="maxkb" inputmode="decimal" value="30"', f'id="maxkb" inputmode="decimal" value="{mx}"')
@@ -232,12 +238,57 @@ def _variant(slug, preset, w, h, mn, mx, band, **k):
     t["tool"] = html_
     TOOLS.append(t)
 
-_COMMON_TIPS = """<h3>Before you upload</h3>
-<ul><li>Use a recent photo against a plain light wall, in daylight, with no shadow behind you.</li>
-<li>If the portal says the file is too small, raise the width and height a little; if it is too large, lower the maximum KB.</li>
-<li>Your photo is processed in your own browser and is not uploaded anywhere.</li>
-<li>Rules can change between notifications: check the one you are applying under.</li></ul>
-<p>Need a different size? Use the <a href="/photo-resizer/">full photo resizer</a> with all presets.</p>"""
+_COMMON_TIPS = """<p class="hint">Your photo is processed in your own browser and is not uploaded. Other sizes: <a href="/photo-resizer/">full photo resizer</a>.</p>"""
+
+# Longer, page-specific advice (kept separate for each page; do not share paragraphs between them)
+_MORE = {
+"kerala-psc-photo-resizer": """<h3>Making the name readable at 150 pixels</h3>
+<p>The white band is only about 34 pixels high, so long names shrink. Use the name exactly as it appears in your profile, with initials if that is how you registered. After downloading, open the file and zoom in: if you cannot read the name or date yourself, an invigilator cannot either.</p>
+<h3>Why the name and date matter on exam day</h3>
+<p>Kerala PSC's exam instructions say that candidates who applied through One Time Registration and whose admission ticket photo has no name and date will not be allowed to write the test. Check the photo on the ticket as soon as you download it, not on the morning of the exam.</p>
+<h3>Which date to enter</h3>
+<p>Enter the day the picture was taken, not the day you upload it. If you are using an older photo, look at its details in your gallery. For a new profile the photo must be less than six months old on the day you upload it.</p>""",
+"resize-photo-to-20kb": """<h3>What to change first when it still will not fit</h3>
+<ol><li><strong>Crop out the background.</strong> Leaves, curtains and patterned walls use far more data than a face.</li><li><strong>Reduce the pixels.</strong> Halving the width and height leaves a quarter of the pixels. That does more than any quality setting.</li><li><strong>Use JPG, not PNG.</strong> PNG keeps every detail and is a poor choice for photographs.</li><li><strong>Start from the original.</strong> A picture that has been sent through a chat app has already been compressed once, and compressing it again adds blocky marks around the eyes and hair.</li></ol>
+<h3>1 KB can mean two things</h3>
+<p>Some websites count 1 KB as 1,024 bytes and others as 1,000. A file of 20,300 bytes is under 20 KB by the first count and over it by the second. If a form rejects a file that looks right, set the maximum here to 19 KB and try again.</p>
+<h3>Documents need a different approach</h3>
+<p>At 20 KB, a full page of text will not be readable. If a form wants a certificate at this size, check whether it accepts a PDF, or whether the limit is really for the photo and signature only.</p>""",
+"resize-photo-to-50kb": """<h3>One photo, three pixel sizes</h3>
+<p>Centimetres only become pixels when you choose a resolution, which is why two websites can disagree about the same 3.5 × 4.5 cm photo.</p>
+<div class="scroll"><table><thead><tr><th>Resolution</th><th>3.5 × 4.5 cm in pixels</th><th>Fits 20–50 KB?</th></tr></thead><tbody><tr><td>100 DPI</td><td>138 × 177</td><td>Often below 20 KB, so a minimum size may be a problem</td></tr><tr><td>200 DPI</td><td>276 × 354</td><td>Usually comfortable</td></tr><tr><td>300 DPI</td><td>413 × 531</td><td>Usually, with some compression</td></tr></tbody></table></div>
+<h3>If the form says the photo is too small</h3>
+<p>A minimum of 20 KB is there to keep out tiny, blurred pictures. A plain white background compresses so well that a good photo can fall below it. Raise the width and height in the same proportion, for example from 276 × 354 to 413 × 531, before anything else.</p>
+<h3>If the upload fails without a reason</h3>
+<ul><li>Check that the file name ends in .jpg and has no spaces or symbols.</li><li>Some portals reject long file names. Rename the file to photo.jpg.</li><li>Try a computer browser: a few exam sites do not handle uploads from phone browsers well.</li></ul>""",
+"signature-resizer": """<h3>Converting a signature box from centimetres to pixels</h3>
+<div class="scroll"><table><thead><tr><th>Size in the notice</th><th>At 200 DPI</th><th>At 300 DPI</th></tr></thead><tbody><tr><td>3.5 × 1.5 cm</td><td>276 × 118</td><td>413 × 177</td></tr><tr><td>4 × 2 cm</td><td>315 × 157</td><td>472 × 236</td></tr><tr><td>5 × 2 cm</td><td>394 × 157</td><td>591 × 236</td></tr></tbody></table></div>
+<p>To work out any other size, divide the centimetres by 2.54 and multiply by the DPI.</p>
+<h3>Problems that make a signature unusable</h3>
+<ul><li><strong>Grey paper:</strong> the phone darkens a white page. Brighten until the paper disappears but the thin strokes remain.</li><li><strong>A shadow across the page:</strong> stand so that the light comes from the side, not from behind the phone.</li><li><strong>Strokes too thin:</strong> at 60 pixels high, a fine ballpoint line can vanish. Use a gel or felt-tip pen.</li><li><strong>Wrong shape:</strong> a tall signature in a wide box leaves you with a tiny mark in the middle. Sign wider, not taller.</li></ul>
+<h3>Sign the way you will sign later</h3>
+<p>The uploaded signature may be compared with the one you make in the exam hall or on joining documents. Use your normal signature, not capital letters, unless the notice says otherwise. Many bank exam notices refuse signatures in capitals.</p>""",
+"passport-size-photo-maker": """<h3>Printing at home or in a shop</h3>
+<p>At 300 DPI, a 4 × 6 inch print is 1,200 × 1,800 pixels. Eight photos of 413 × 531 fit on one sheet when it is turned sideways: four across and two down. Ask the shop to print at <strong>actual size</strong>, because "fit to page" changes the dimensions. Measure one photo with a ruler before cutting.</p>
+<h3>Passport size is not the same everywhere</h3>
+<div class="scroll"><table><thead><tr><th>Where</th><th>Common print size</th><th>Pixels at 300 DPI</th></tr></thead><tbody><tr><td>UK and Schengen visas</td><td>35 × 45 mm</td><td>413 × 531</td></tr><tr><td>United States</td><td>51 × 51 mm (2 × 2 inch)</td><td>600 × 600</td></tr><tr><td>UAE identity and visa photos (ICP)</td><td>35 × 40 mm</td><td>413 × 472</td></tr></tbody></table></div>
+<h3>Taking the picture yourself</h3>
+<ol><li>Stand about half a metre in front of a plain wall, so that your shadow falls behind you and out of the frame.</li><li>Face a window. Ceiling lights leave dark eye sockets.</li><li>Have someone else hold the phone at eye level, about 1.5 metres away. A selfie at arm's length makes the nose look larger.</li><li>Leave space around your head. You can crop it later, but you cannot add what is missing.</li></ol>""",
+"us-visa-photo-resizer": """<h3>Technical limits that are easy to miss</h3>
+<ul><li><strong>Colour:</strong> 24 bits per pixel in the sRGB colour space, which is what most phones save as JPG. Black-and-white photos are not accepted.</li><li><strong>Compression:</strong> the State Department asks for a ratio of 20:1 or less. A 600 × 600 photo is about 1 MB uncompressed, so a file under roughly 53 KB has been squeezed too hard. If the result here is smaller than that, set <em>Minimum size</em> to 60 KB and the tool raises the JPG quality.</li><li><strong>Scanning a print:</strong> use a 2 × 2 inch photo at 300 pixels per inch, which gives exactly 600 × 600.</li></ul>
+<h3>Crop, but do not retouch</h3>
+<p>Cropping and resizing are fine. Changing how you look is not: the State Department says photos must not be digitally altered to change your appearance. That rules out beauty filters, skin smoothing and many background-replacement apps. Leave the brightness slider alone if the photo is already well lit, and retake a dark photo instead of correcting it heavily.</p>
+<h3>If the DS-160 page rejects the photo</h3>
+<p>Check in this order: is it exactly square, is it a JPG (not HEIC renamed to JPG), and is it 240 KB or less? The form can usually be submitted without a successful upload, in which case you take a printed photo to the appointment. Follow the instructions of the embassy or consulate you applied to.</p>""",
+"uae-visa-photo-resizer": """<h3>35 × 40 mm or 43 × 55 mm?</h3>
+<p>Both sizes are quoted. ICP, the federal authority for identity and residence, asks for a photo 35 to 40 mm wide. Typing centres and airlines have long used 43 × 55 mm. For an ICP application, choose <em>Custom size</em> and enter <strong>413 × 472</strong> for 35 × 40 mm at 300 DPI, or <strong>827 × 945</strong> at 600 DPI if the portal wants more detail. For anyone else, use the size they give you.</p>
+<h3>Points the automatic check looks at</h3>
+<ul><li>Face straight to the camera, both edges of the face visible, mouth closed and eyes open.</li><li>No shadow on the face or wall, and no flash reflection.</li><li>If you wear glasses: no tint, no glare, and frames clear of the eyes. Taking them off is safer.</li><li>Head coverings for religious reasons are accepted if the face shows from chin to forehead.</li></ul>
+<h3>No filters</h3>
+<p>ICP does not accept filtered or modified photos. Use this page to crop and resize only, and start from a photo taken against a real white wall instead of having the background replaced.</p>
+<h3>Family applications</h3>
+<p>Every person needs a separate photo, including babies. Lay a baby on a plain white sheet and photograph from directly above, with no hands or toys in the picture. Name each file after the person so that photos are not swapped between applications.</p>""",
+}
 
 _variant("kerala-psc-photo-resizer", "psc", 150, 200, 0, 30, True,
  name="Kerala PSC Photo Resizer (150×200, 30 KB, Name & Date)",
@@ -347,10 +398,10 @@ _variant("uae-visa-photo-resizer", "uae", 508, 650, 0, 0, False,
  desc="Prepare a UAE visa or residency photo at the 43 × 55 mm proportion (508 × 650 px at 300 DPI) with a white background. Free, private, works on your phone.",
  keywords="uae visa photo size, uae visa photo resizer, dubai visa photo 43x55, uae residence visa photo, emirates id photo size, icp photo specifications",
  h1="UAE visa photo resizer",
- lede="Crop your photo to the 43 × 55 mm UAE visa proportion with a white background, ready to upload to ICP, GDRFA or a typing centre.",
+ lede="Crop your photo for a UAE visa application. The page opens at 43 × 55 mm; for ICP applications, enter the 35 × 40 mm size given below.",
  card="43 × 55 mm, white background",
  body="""<h2>UAE visa photo basics</h2>
-<p>UAE visa photos are commonly 43 × 55 mm with a plain white background, the face filling about 70–80% of the photo, and taken within the last six months. ICP's own specifications for Emirates ID photos give a width of 35 to 40 mm, so check which one your application asks for.</p>
+<p>The photo should be in colour, taken within the last six months, on a plain white background, with your face filling 70–80% of the picture. The size depends on where you apply, as explained below.</p>
 <p>The preset here is 508 × 650 pixels (43 × 55 mm at 300 DPI). If a portal asks for a specific pixel size or KB limit, type it in.</p>""" + _COMMON_TIPS,
- faqs=[("What is the UAE visa photo size?", "Commonly 43 × 55 mm with a white background. Portals differ in pixel and file-size limits, so follow the one you upload to."),
+ faqs=[("What is the UAE visa photo size?", "ICP asks for a photo 35 to 40 mm wide (usually 35 × 40 mm). Some typing centres and airlines use 43 × 55 mm. Follow the portal or centre you apply through."),
        ("What background is needed?", "Plain white, with no patterns or shadows.")])

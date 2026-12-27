@@ -504,11 +504,11 @@ SEARCH = ('<div class="search" role="search"><svg viewBox="0 0 24 24" aria-hidde
           '<input type="search" class="q" placeholder="Search calculators and guides" aria-label="Search calculators and guides" autocomplete="off"><div class="results" role="listbox"></div></div>')
 
 
-def head(cfg, title, desc, path, keywords, jsonld, lang="en", alts=None):
+def head(cfg, title, desc, path, keywords, jsonld, lang="en", alts=None, noindex=False):
     url = cfg["url"].rstrip("/") + path
     hl = "".join(f'<link rel="alternate" hreflang="{l}" href="{cfg["url"].rstrip("/") + p}">\n' for l, p in (alts or []))
     ads = ""
-    if cfg["adsense"]:
+    if cfg["adsense"] and not noindex:
         ads = ('<meta name="google-adsense-account" content="%s">\n'
                '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>\n'
                % (cfg["adsense"], cfg["adsense"]))
@@ -529,7 +529,7 @@ def head(cfg, title, desc, path, keywords, jsonld, lang="en", alts=None):
 <meta name="description" content="{e(desc)}">
 <meta name="keywords" content="{e(keywords)}">
 <link rel="canonical" href="{e(url)}">
-{hl}<meta name="robots" content="index,follow,max-image-preview:large">
+{hl}<meta name="robots" content="{"noindex,follow" if noindex else "index,follow,max-image-preview:large"}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:locale" content="{LOCALE.get(lang, "en_GB")}">{"".join(f'<meta property="og:locale:alternate" content="{LOCALE[l]}">' for l, _ in (alts or []) if l in LOCALE and l != lang)}
@@ -565,8 +565,6 @@ def head(cfg, title, desc, path, keywords, jsonld, lang="en", alts=None):
 
 AD = {"client": "", "slot": ""}
 
-HOUSE = ['<b>Advertise on CalcSouq</b><span>Reach people planning their money, work and applications. Get in touch via the Contact page.</span>',
-         '<b>Advertise on CalcSouq</b><span>Reach people planning their money, work and applications. Get in touch via the Contact page.</span>']
 _n = [0]
 
 def ad(label="Advertisement"):
@@ -575,7 +573,7 @@ def ad(label="Advertisement"):
         body = (f'<ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="{AD["client"]}" data-ad-slot="{AD["slot"]}" '
                 'data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>')
     else:
-        body = f'<a class="house" href="/contact/" style="text-decoration:none;color:inherit">{HOUSE[_n[0] % 2]}</a>'
+        return ""  # no approved ad unit yet: show nothing rather than an empty "Advertisement" box
     return f'<aside class="stall" aria-label="Advertisement"><div class="stall-in"><div class="stall-label">{label}</div><div class="stall-body">{body}</div></div></aside>'
 
 
@@ -619,10 +617,12 @@ def app_ld(cfg, name, desc, path):
             "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
 
 
-def article_ld(cfg, title, desc, path, date):
+AUTHOR = "Paulson Jose"  # name only, at his request: do not add job title, employer or experience
+
+def article_ld(cfg, title, desc, path):
     return {"@context": "https://schema.org", "@type": "Article", "headline": title[:110], "description": desc,
-            "mainEntityOfPage": cfg["url"].rstrip("/") + path, "datePublished": date, "dateModified": date,
-            "author": {"@type": "Organization", "name": SITE_NAME}, "publisher": {"@type": "Organization", "name": SITE_NAME}}
+            "mainEntityOfPage": cfg["url"].rstrip("/") + path, "datePublished": "@@PUB@@", "dateModified": "@@MOD:%Y-%m-%d@@",
+            "author": {"@type": "Person", "name": AUTHOR, "url": cfg["url"].rstrip("/") + "/about/"}, "publisher": {"@type": "Organization", "name": SITE_NAME}}
 
 
 WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>'

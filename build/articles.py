@@ -306,7 +306,7 @@ A(group="trading", slug="best-time-to-trade-forex-uae", tool="market-hours",
   h1="Best time to trade forex from the UAE",
   desc="Forex session times converted to UAE time: Sydney, Tokyo, London and New York, the London–New York overlap and the quietest hours.",
   keywords="best time to trade forex in uae, forex session times dubai, london session time uae, new york session time dubai, forex market hours gst, gold trading time uae",
-  lede="The best hours in Dubai are roughly 4 pm to 9 pm, when London and New York are both open.",
+  lede="The busiest hours in Dubai fall between 4 pm and 9 pm, when London and New York are both open.",
   body="""
 <h2>Session times in UAE time</h2>
 <div class="scroll"><table><thead><tr><th>Session</th><th>Winter (Nov–Mar)</th><th>Summer</th></tr></thead><tbody>

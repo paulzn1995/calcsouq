@@ -4,6 +4,13 @@ sys.path.insert(0, os.path.dirname(__file__))
 from base import CSS, JS, head, foot, ad, faq_ld, crumbs_ld, app_ld, article_ld, share_bar, feedback, ICONS, SITE_NAME, TAGLINE
 from articles import ARTICLES
 import base
+from guides_more import MORE, src as src_html
+import pagedates
+for _a in ARTICLES:
+    _m = MORE.get(_a["slug"])
+    if _m:
+        _a["body"] += _m["body"] + (src_html(_m["sources"]) if _m["sources"] else "")
+        _a["faqs"] = _a["faqs"] + _m["faqs"]
 from tools_margin import TOOLS
 from ml import ML, COMMON
 
@@ -25,7 +32,12 @@ SRC = {"uae-gratuity-calculator": [("UAE Ministry of Human Resources & Emiratisa
 if os.path.exists(out):
     shutil.rmtree(out)
 os.makedirs(out + "/assets")
-w = lambda p, s: (os.makedirs(os.path.dirname(os.path.join(out, p)), exist_ok=True), open(os.path.join(out, p), "w").write(s))
+def w(p, s):
+    if p.endswith(".html"): s = pagedates.stamp(p, s)  # real "updated" dates: change only when the page's content changes
+    os.makedirs(os.path.dirname(os.path.join(out, p)), exist_ok=True); open(os.path.join(out, p), "w").write(s)
+# Kept for visitors but hidden from search (and without ads) until the text is fuller. Remove from the list after expanding.
+NOINDEX = {"/templates/"} | {f"/{c}/{s}/" for c, s in [("hi", "image-to-pdf"), ("hi", "percentage-calculator"), ("ru", "image-to-pdf"), ("ru", "age-calculator"), ("ru", "percentage-calculator"), ("ml", "gold-tola-pavan-converter"),
+  ("zh", "image-to-pdf"), ("zh", "age-calculator"), ("zh", "percentage-calculator"), ("zh", "photo-resizer"), ("zh", "property-buying-cost-calculator")]}
 w("assets/site.css", CSS)
 _static = os.path.join(os.path.dirname(__file__), "static")
 if os.path.isdir(_static):
@@ -54,7 +66,7 @@ def tr(s, reps):
         s = s.replace(a, b)
     return s
 def lang_alts(slug):
-    a = [("en", f"/{slug}/")] + [(c, f"/{c}/{slug}/") for c in LORDER if slug in LANGS[c]["tools"]]
+    a = [("en", f"/{slug}/")] + [(c, f"/{c}/{slug}/") for c in LORDER if slug in LANGS[c]["tools"] and f"/{c}/{slug}/" not in NOINDEX]
     return a + [("x-default", f"/{slug}/")] if len(a) > 1 else None
 HOME_ALTS = [("en", "/")] + [(c, f"/{c}/") for c in LORDER] + [("x-default", "/")]
 def lcard(code, slug):
@@ -77,7 +89,7 @@ for t in TOOLS:
     srcs = t.get("sources") or SRC.get(t["slug"], [])
     grp = dict(GROUPS)[t["group"]]
     page += f'<main class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="/#{t["group"]}">{grp}</a></div>\n<h1>{t["h1"]}</h1><p class="lede">{t["lede"]}</p>\n'
-    page += f'<div class="meta"><span>Updated {today:%d %b %Y}</span><span>Free, no sign-up</span>' + ("".join(lang_switch("en", t["slug"])) if alts else "") + ('<a href="#sources">Sources</a>' if srcs else '<a href="#how">How it works</a>') + '</div>\n'
+    page += f'<div class="meta"><span>Updated @@MOD:%d %b %Y@@</span><span>Free, no sign-up</span>' + ("".join(lang_switch("en", t["slug"])) if alts else "") + ('<a href="#sources">Sources</a>' if srcs else '<a href="#how">How it works</a>') + '</div>\n'
     page += f'<section class="tool" aria-label="{html.escape(t["name"])}">{t["tool"]}</section>\n' + (share_bar() if t["slug"] != "market-hours" else "") + f'\n{ad()}\n'
     sb = ('<div class="sources" id="sources"><b>Sources</b><ul>' + "".join(f'<li><a href="{u}" rel="noopener">{n}</a></li>' for n, u in srcs) + '</ul></div>') if srcs else ""
     page += f'<article id="how">{t["body"]}{sb}{feedback()}</article>\n{ad()}\n'
@@ -98,9 +110,9 @@ for code in LORDER:
         for a, _ in m["rep"]:
             if a not in t["tool"] + t["js"]: print(f"  {code} miss:", slug, repr(a[:60]))
         p = f"/{code}/{slug}/"; paths.append((p, "weekly", "0.8"))
-        page = head(cfg, m["title"], m["desc"], p, m["keywords"], [app_ld(cfg, m["name"], m["desc"], p), crumbs_ld(cfg, m["name"], p), faq_ld(m["faqs"])], lang=code, alts=lang_alts(slug))
+        page = head(cfg, m["title"], m["desc"], p, m["keywords"], [app_ld(cfg, m["name"], m["desc"], p), crumbs_ld(cfg, m["name"], p), faq_ld(m["faqs"])], lang=code, alts=None if p in NOINDEX else lang_alts(slug), noindex=p in NOINDEX)
         page += f'<main class="wrap"><div class="crumbs"><a href="/{code}/">{L["native"]}</a> › {m["name"]}</div>\n<h1>{m["h1"]}</h1><p class="lede">{m["lede"]}</p>\n'
-        page += f'<div class="meta"><span>{L["updated"]} {today:%d.%m.%Y}</span><span>Free, no sign-up</span>' + "".join(lang_switch(code, slug)) + '</div>\n'
+        page += f'<div class="meta"><span>{L["updated"]} @@MOD:%d.%m.%Y@@</span><span>Free, no sign-up</span>' + "".join(lang_switch(code, slug)) + '</div>\n'
         page += f'<section class="tool" aria-label="{html.escape(m["name"])}">{tr(t["tool"], m["rep"])}</section>\n' + share_bar() + f'\n{ad()}\n'
         srcs = t.get("sources") or SRC.get(slug, [])
         sb = ('<div class="sources" id="sources"><b>Sources</b><ul>' + "".join(f'<li><a href="{u}" rel="noopener">{n}</a></li>' for n, u in srcs) + '</ul></div>') if srcs else ""
@@ -147,11 +159,11 @@ TOOLS_BY = {t["slug"]: t for t in TOOLS}
 for a in ARTICLES:
     p = f"/guides/{a['slug']}/"; paths.append((p, "monthly", "0.7"))
     t = TOOLS_BY[a["tool"]]
-    pg = head(cfg, a["title"], a["desc"], p, a["keywords"], [article_ld(cfg, a["title"], a["desc"], p, str(today)), crumbs_ld(cfg, a["h1"], p), faq_ld(a["faqs"])])
+    pg = head(cfg, a["title"], a["desc"], p, a["keywords"], [article_ld(cfg, a["title"], a["desc"], p), crumbs_ld(cfg, a["h1"], p), faq_ld(a["faqs"])])
     pg += f'<main class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a></div><article style="padding-top:8px"><h1>{a["h1"]}</h1><p class="lede">{a["lede"]}</p>'
-    pg += f'<p class="meta"><span>Updated {today:%d %b %Y}</span></p><a class="card" href="/{t["slug"]}/" style="margin:4px 0 22px"><div class="ic">{ic(t)}</div><div><b>Use the {t["name"]} →</b><span>{t["card"]}</span></div></a>'
+    pg += f'<p class="meta"><span>By <a href="/about/">{base.AUTHOR}</a></span><span>Updated @@MOD:%d %b %Y@@</span></p><a class="card" href="/{t["slug"]}/" style="margin:4px 0 22px"><div class="ic">{ic(t)}</div><div><b>Use the {t["name"]} →</b><span>{t["card"]}</span></div></a>'
     pg += a["body"] + ad() + '<section class="faq"><h2>Frequently asked questions</h2>' + "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(x)}</p></details>" for q, x in a["faqs"]) + "</section>"
-    pg += f'<p class="hint">Updated {today:%d %B %Y}. General information only, not legal, tax or investment advice.</p></article>'
+    pg += f'<p class="hint">General information only, not legal, tax or investment advice.</p></article>'
     more = [b for b in ARTICLES if b["group"] == a["group"] and b is not a][:4]
     pg += '<section class="related"><h2>More guides</h2><div class="grid">' + "".join(f'<a class="card" href="/guides/{b["slug"]}/"><b>{b["h1"]}</b></a>' for b in more) + "</div></section></main>" + foot()
     w(p.strip("/") + "/index.html", pg)
@@ -172,7 +184,7 @@ TPL = [("settlement", "UAE Final Settlement Workbook (Excel)", "uae-final-settle
        ("journal", "Trading Journal & R-Multiple Tracker (Excel)", "trading-strategy-simulator",
         "Log every closed trade and see what your method is really doing: R-multiple per trade, win rate, expectancy, profit factor, drawdown and results by setup.",
         ["500-row journal with automatic balance and drawdown", "Risk vs plan check on every trade", "Stats by setup", "Works in Excel, Google Sheets and Numbers"])]
-tp = head(cfg, f"Spreadsheet templates: UAE final settlement, trading journal · {SITE_NAME}", "Excel templates from CalcSouq: a UAE final settlement and gratuity workbook, and a trading journal with R-multiples, expectancy and drawdown.", "/templates/", "uae final settlement excel, gratuity excel template, trading journal excel, r multiple tracker", [])
+tp = head(cfg, f"Spreadsheet templates: UAE final settlement, trading journal · {SITE_NAME}", "Excel templates from CalcSouq: a UAE final settlement and gratuity workbook, and a trading journal with R-multiples, expectancy and drawdown.", "/templates/", "uae final settlement excel, gratuity excel template, trading journal excel, r multiple tracker", [], noindex=True)
 tp += '<main class="wrap"><section style="padding:36px 0 8px"><h1>Spreadsheet templates</h1><p class="lede">Our most-used calculators as spreadsheets you can keep, edit and share. The free calculators stay free.</p></section><div class="grid">'
 for k, name, tool, d, feats in TPL:
     link = GR.get(k, "")
@@ -185,8 +197,12 @@ w("templates/index.html", tp); paths.append(("/templates/", "monthly", "0.5"))
 INFO = {
 "about": ("About " + SITE_NAME, f"""<p>{SITE_NAME} is a free collection of online calculators and tools for everyday money, work and paperwork: resizing photos for applications, loan EMIs, gold prices, currency transfers, salary and end-of-service pay, trading risk and property costs. New tools are added regularly.</p>
 <h2>How we build the tools</h2><p>Each calculator follows the published rule it is based on, such as the UAE Labour Law for gratuity, the FTA for VAT, or exchange contract specifications for futures, and shows the formula and a worked example so you can check the result yourself. Pages are reviewed when rules change.</p>
-<h2>Who runs the site</h2><p>{SITE_NAME} is built and maintained by a finance professional with several years' experience in multi-asset dealing and operations across forex, CFDs, futures and equities.</p>
-<h2>Independence</h2><p>The site is funded by advertising and is not affiliated with any bank, exchange house, broker or government body.</p>"""),
+<h2>Who runs the site</h2><p>{SITE_NAME} is built and maintained by <strong>{base.AUTHOR}</strong>, who is responsible for the calculators and guides. To report a mistake or ask about a result, use the <a href="/contact/">contact page</a>.</p>
+<h2>How a page is checked</h2><ol><li>The rule or formula is taken from the authority that sets it where one exists, and the page links to it.</li><li>The formula is shown with a worked example, so you can repeat the sum yourself.</li><li>Figures that change, such as tax rates, exchange rates or margins, can be edited on the page or carry a link to the current source.</li></ol>
+<p>Translated pages may be shorter than the English ones.</p>
+<h2>Dates and corrections</h2><p>The "Updated" date on a page changes only when its content changes. If you report an error, we check it against the source and correct the page. We do not guarantee that every rule change is caught on the day it happens, so confirm important figures with the authority, your bank or your employer.</p>
+<h2>What we do not do</h2><ul><li>We do not ask for an account, and what you type into a calculator stays in your browser.</li><li>We do not recommend particular banks, brokers, jewellers or exchange houses.</li><li>We do not give personal legal, tax or investment advice.</li></ul>
+<h2>Independence</h2><p>The site is intended to be funded by advertising and is not affiliated with any bank, exchange house, broker or government body.</p>"""),
 "privacy": ("Privacy policy", f"""<p>This policy explains what information {SITE_NAME} collects when you visit the site and how it is used.</p>
 <h2>Information we collect</h2><p>You do not need an account. The numbers you type into calculators are processed in your browser and are not sent to us; some are remembered in your own browser's storage so the page reopens where you left it. Our hosting provider keeps standard server logs (IP address, browser type, pages visited, time of visit) for security and performance.</p>
 <h2>Cookies and advertising</h2><p>We use Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and other sites on the internet.</p>
@@ -199,12 +215,16 @@ INFO = {
 <h2>No warranty</h2><p>We aim for accuracy but make no warranty that results are correct, complete or current, and we are not liable for any loss arising from their use.</p>
 <h2>Market data</h2><p>Any market prices shown are delayed and licensed for display only. You may not copy, scrape, store or redistribute them.</p>
 <h2>Changes</h2><p>We may update these terms at any time. Continued use of the site means you accept the current version.</p>"""),
-"contact": ("Contact", f"""<p>For corrections, suggestions for new calculators or advertising enquiries, email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p><p class="hint">Email address: {EMAIL}</p><p>We usually reply within two working days.</p>"""),
+"contact": ("Contact", f"""<p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>. {SITE_NAME} is run by {base.AUTHOR}, and messages are usually answered within two working days.</p><p class="hint">Email address: {EMAIL}</p>
+<h2>Reporting a mistake</h2><p>Please include:</p><ul><li>the page address,</li><li>the numbers you entered and the result you got,</li><li>the result you expected, with a link to the rule or source if you have one.</li></ul><p>Please do not send identity documents, bank details, passwords or photos. We never need them.</p>
+<h2>Suggesting a calculator</h2><p>Tell us what you are trying to work out and how you do it now, for example on paper or in a spreadsheet. A real example with made-up figures helps more than a title.</p>
+<h2>What we cannot help with</h2><p>We cannot check individual contracts, settle disputes with an employer or bank, submit applications for you, or advise you on a trade or investment. For those, contact the relevant authority or a qualified adviser.</p>
+<h2>Advertising and other enquiries</h2><p>Use the same address and put the subject in the first line. You can also find us on <a href="{base.IG_URL}" rel="noopener">Instagram</a> and <a href="{base.YT_URL}" rel="noopener">YouTube</a>.</p>"""),
 }
 for k, (t, b) in INFO.items():
     p = f"/{k}/"; paths.append((p, "yearly", "0.3"))
     w(k + "/index.html", head(cfg, f"{t} · {SITE_NAME}", f"{t} for {SITE_NAME}, free online calculators and tools.", p, "", [])
-      + f'<main class="wrap"><article style="padding-top:36px"><h1>{t}</h1><p class="hint">Last updated {today:%d %B %Y}</p>{b}</article></main>' + foot())
+      + f'<main class="wrap"><article style="padding-top:36px"><h1>{t}</h1><p class="hint">Last updated @@MOD:%d %B %Y@@</p>{b}</article></main>' + foot())
 
 # PWA
 w("manifest.webmanifest", json.dumps({"name": "CalcSouq: free calculators & tools", "short_name": "CalcSouq", "start_url": "/", "scope": "/", "display": "standalone",
@@ -259,8 +279,8 @@ def _alts_for(p):
 def _sm(p, c, pr):
     a = _alts_for(p)
     x = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{u}{q}"/>' for l, q in (a or []))
-    return f"<url><loc>{u}{p}</loc><lastmod>{today}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority>{x}</url>\n"
-w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(_sm(p, c, pr) for p, c, pr in paths) + "</urlset>\n")
+    return f"<url><loc>{u}{p}</loc><lastmod>{pagedates.modified(p)}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority>{x}</url>\n"
+w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(_sm(p, c, pr) for p, c, pr in paths if p not in NOINDEX) + "</urlset>\n")
 # llms.txt: plain list of every tool in every language, for AI assistants and answer engines
 _ll = [f"# {SITE_NAME}", "", "> Free online calculators and tools. Every tool runs in the browser, shows its formula and needs no sign-up. Available in English, Hindi (hi), Chinese (zh), Russian (ru) and Malayalam (ml).", "", "## English"]
 _ll += [f"- [{t['name']}]({u}/{t['slug']}/): {t['card']}" for t in TOOLS]
@@ -289,5 +309,6 @@ pub = cfg["adsense"].removeprefix("ca-") if cfg["adsense"] else "pub-XXXXXXXXXXX
 w("ads.txt", f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
 w("vercel.json", '{\n  "trailingSlash": true,\n  "redirects": [{ "source": "/gift-nifty", "destination": "/", "permanent": true }, { "source": "/gift-nifty/:path*", "destination": "/", "permanent": true }],\n  "headers": [{ "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }]\n}\n')
 w("package.json", '{ "name": "calcsouq", "private": true, "engines": { "node": ">=18" } }\n')
-w("404.html", head(cfg, "Page not found · " + SITE_NAME, "Page not found", "/404.html", "", []) + '<main class="wrap"><article style="padding-top:36px"><h1>Page not found</h1><p><a href="/">See all calculators</a></p></article></main>' + foot())
+w("404.html", head(cfg, "Page not found · " + SITE_NAME, "Page not found", "/404.html", "", [], noindex=True) + '<main class="wrap"><article style="padding-top:36px"><h1>Page not found</h1><p><a href="/">See all calculators</a></p></article></main>' + foot())
+pagedates.save()
 print(len(paths), "pages")

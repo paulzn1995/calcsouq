@@ -12,6 +12,9 @@ Owner: Paulson Jose (paulznjoz@gmail.com). Contact address on the site: contact@
 - Guides: `build/articles.py` (one `A(...)` call per article; `tool` must be an existing calculator slug)
 - Layout, theme, ads, search, share bar: `build/base.py`. Site search index is generated automatically from tools and guides.
 - Design: clean product style (Inter, gold #f5c300 used sparingly). Keep copy plain and specific; avoid hype, slogans and generic marketing phrases.
+- Longer second half, extra FAQs and sources for guides: `build/guides_more.py`. Page-specific text for photo pages: `_MORE` in `build/tools_photo.py`.
+- Dates: `build/pagedates.py` + `build/page_dates.json` set "Updated" and sitemap dates from real content changes. Always commit `page_dates.json`; never bump dates by hand.
+- `NOINDEX` in `build/build.py`: thin pages hidden from search and shown without ads. Expand the text, then remove the page from the list.
 - Topic ideas waiting to be written: `build/backlog.md`
 
 ## Content rules
@@ -19,8 +22,10 @@ Owner: Paulson Jose (paulznjoz@gmail.com). Contact address on the site: contact@
 - Reels and videos (Paulson's standing rule): viewers must be able to read everything in one viewing. Not too fast, not too slow: 18–25 s per reel, every line and number visible at least 3 s after it appears, at most 2 new text items at once, reveal holds 3–4 s, end card 4 s. Reference: build/reel_fed_hike.py (SLOW = 1.75).
 - Positioning: CalcSouq is a general, worldwide site of free calculators and tools. In site-wide text (home, about, footer, descriptions, social posts) do not describe it as a site for expats, NRIs or Gulf/UAE residents, and do not say where it is made. Country-specific tools (UAE gratuity, Kerala land, NRI accounts) may name their country on their own pages.
 - Facts that can change (laws, tax rates, fees, contract specs, session times) must be checked against a current source with web search before writing. If unsure, leave it out.
+- Author (Paulson, 27 Dec 2026): show his name, Paulson Jose, on guides and the About page. Name only: never add his experience, job title or employer.
+- AdSense rejected the site for "low value content" (Dec 2026). No empty ad boxes, no thin pages, no text copied between similar pages. Do not resubmit for him.
 - Original writing only. No copied text, no fake reviews or testimonials, no invented statistics.
-- Each guide: clear H1 that matches a real search question, 300–600 words, at least one worked example or table, 2–4 FAQs, links to its calculator.
+- Each guide: clear H1 that matches a real search question, 450–900 words, at least one worked example or table, 2–4 FAQs, links to its calculator.
 - British spelling, plain English, short paragraphs.
 - Never add content about gambling, adult topics, or anything against Google AdSense policies. Never write "click the ads" or place ads to look like content.
 - No personalised investment advice; keep the existing disclaimers.

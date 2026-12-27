@@ -1,0 +1,607 @@
+{
+"/": [
+"c2f7293bacc9",
+"2026-11-20",
+"2026-11-25"
+],
+"/404.html": [
+"34890e0149ad",
+"2026-11-20",
+"2026-11-20"
+],
+"/about/": [
+"e937fe0e5648",
+"2026-11-20",
+"2026-12-27"
+],
+"/aed-to-inr-calculator/": [
+"9973f9c1f6ab",
+"2026-11-20",
+"2026-11-24"
+],
+"/age-calculator/": [
+"09002dc5aaa3",
+"2026-11-20",
+"2026-11-24"
+],
+"/bmi-calculator/": [
+"d11e4216e721",
+"2026-11-20",
+"2026-11-24"
+],
+"/china-income-tax-calculator/": [
+"e60b51f07981",
+"2026-11-21",
+"2026-11-24"
+],
+"/compound-interest-calculator/": [
+"918cdd294910",
+"2026-11-20",
+"2026-11-25"
+],
+"/contact/": [
+"8aa02a96ed3e",
+"2026-11-20",
+"2026-12-27"
+],
+"/date-calculator/": [
+"ca47061ec719",
+"2026-11-20",
+"2026-11-24"
+],
+"/forex-margin-calculator/": [
+"e3e2053d448e",
+"2026-11-20",
+"2026-11-24"
+],
+"/forex-pip-value-calculator/": [
+"a7fb10622991",
+"2026-11-20",
+"2026-11-24"
+],
+"/futures-options-margin-calculator/": [
+"8148270d68d0",
+"2026-11-21",
+"2026-11-24"
+],
+"/futures-tick-value-calculator/": [
+"8853543a0f48",
+"2026-11-20",
+"2026-11-24"
+],
+"/gift-nifty/": [
+"b3174f40cecf",
+"2026-11-20",
+"2026-11-20"
+],
+"/gold-price-calculator/": [
+"3df361be3128",
+"2026-11-20",
+"2026-11-24"
+],
+"/gold-tola-pavan-converter/": [
+"7c1d21911a1d",
+"2026-11-20",
+"2026-11-24"
+],
+"/gst-calculator/": [
+"43260a254fa7",
+"2026-11-20",
+"2026-11-25"
+],
+"/guides/": [
+"4e392b281b62",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/1-percent-risk-rule/": [
+"2148a302833a",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/22k-vs-24k-gold/": [
+"a0ff4743f516",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/are-to-cent-conversion/": [
+"e16225d53af4",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/best-time-to-trade-forex-uae/": [
+"d3de4fe08bb0",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/can-nri-buy-land-in-kerala/": [
+"90cb0813984d",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/cent-to-square-feet-kerala/": [
+"1a77dc3dd170",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/compare-remittance-aed-to-inr/": [
+"71d4ef95c217",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/emi-increase-after-50-bps-repo-hike/": [
+"48be09da1517",
+"2026-12-08",
+"2026-12-08"
+],
+"/guides/es-vs-mes-futures/": [
+"5692f05af900",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/gold-making-charges-explained/": [
+"c648e5d63dc3",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/gold-pip-value-xauusd/": [
+"7e85382fe8a7",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/gratuity-after-5-years-uae/": [
+"3e1fbf2d546d",
+"2026-11-20",
+"2026-11-20"
+],
+"/guides/gratuity-after-resignation-uae/": [
+"ae10fbe221d9",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/gratuity-basic-or-gross-salary/": [
+"ee468060785a",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/higher-emi-or-longer-tenure-after-rate-hike/": [
+"3d6b9d4061e2",
+"2026-11-24",
+"2026-11-24"
+],
+"/guides/how-much-does-a-quarter-point-rate-rise-cost/": [
+"e3361776303e",
+"2026-11-24",
+"2026-12-08"
+],
+"/guides/how-to-calculate-percentage-of-marks/": [
+"6b5180a6c90a",
+"2026-11-25",
+"2026-11-25"
+],
+"/guides/how-to-calculate-vat-uae/": [
+"b4d668bff352",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/how-to-make-a-wifi-qr-code/": [
+"87263ef43262",
+"2026-11-25",
+"2026-11-25"
+],
+"/guides/kerala-land-registration-cost/": [
+"52520f59787c",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/lot-size-explained/": [
+"c4023571cda2",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/margin-level-margin-call/": [
+"2810f152073d",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/nre-vs-nro-account/": [
+"227998d57ee1",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/should-i-prepay-home-loan-after-rate-hike/": [
+"dcacdb9e450c",
+"2026-12-08",
+"2026-12-08"
+],
+"/guides/triple-swap-wednesday/": [
+"a1375fd20b80",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/what-is-a-pip-forex/": [
+"9bbd2368f77e",
+"2026-11-20",
+"2026-12-27"
+],
+"/guides/what-is-gift-nifty/": [
+"4357f6f5489d",
+"2026-11-20",
+"2026-12-27"
+],
+"/gulf-savings-return-planner/": [
+"0019b257f7b6",
+"2026-11-20",
+"2026-11-24"
+],
+"/hi/": [
+"177fc4c440e7",
+"2026-11-21",
+"2026-11-25"
+],
+"/hi/age-calculator/": [
+"9bef4dad786f",
+"2026-11-21",
+"2026-11-21"
+],
+"/hi/compound-interest-calculator/": [
+"216e1cd0f37c",
+"2026-11-25",
+"2026-11-25"
+],
+"/hi/gst-calculator/": [
+"8b0c7d2ad99c",
+"2026-11-21",
+"2026-11-25"
+],
+"/hi/image-to-pdf/": [
+"0716e8682e93",
+"2026-11-21",
+"2026-11-21"
+],
+"/hi/loan-emi-calculator/": [
+"32989f3d26df",
+"2026-11-25",
+"2026-11-25"
+],
+"/hi/percentage-calculator/": [
+"9b1b68091c56",
+"2026-11-21",
+"2026-11-21"
+],
+"/hi/photo-resizer/": [
+"09ce3b24b77c",
+"2026-11-21",
+"2026-11-25"
+],
+"/hi/property-buying-cost-calculator/": [
+"ec32a7f48fcc",
+"2026-11-21",
+"2026-11-25"
+],
+"/hi/sip-calculator/": [
+"aa5bca7cabe2",
+"2026-11-21",
+"2026-11-21"
+],
+"/image-to-pdf/": [
+"b9dd107ab295",
+"2026-11-20",
+"2026-11-24"
+],
+"/kerala-land-converter/": [
+"67eeb201ff99",
+"2026-11-20",
+"2026-11-25"
+],
+"/kerala-plot-house-budget-calculator/": [
+"a720d6735430",
+"2026-11-20",
+"2026-11-24"
+],
+"/kerala-psc-photo-resizer/": [
+"c0d2148d4e6e",
+"2026-11-20",
+"2026-12-27"
+],
+"/kerala-stamp-duty-calculator/": [
+"9746c20d3c13",
+"2026-11-20",
+"2026-11-24"
+],
+"/loan-emi-calculator/": [
+"6c3554f61131",
+"2026-11-20",
+"2026-11-24"
+],
+"/market-hours/": [
+"c115a633c7f8",
+"2026-11-20",
+"2026-11-24"
+],
+"/ml/": [
+"129ed9b27ee5",
+"2026-11-20",
+"2026-11-25"
+],
+"/ml/aed-to-inr-calculator/": [
+"377837ebf95a",
+"2026-11-20",
+"2026-11-20"
+],
+"/ml/gold-price-calculator/": [
+"30069ee47274",
+"2026-11-20",
+"2026-11-24"
+],
+"/ml/gold-tola-pavan-converter/": [
+"6f4d8cb83fc2",
+"2026-11-20",
+"2026-11-20"
+],
+"/ml/kerala-land-converter/": [
+"d3cb6b789aef",
+"2026-11-20",
+"2026-11-25"
+],
+"/ml/kerala-plot-house-budget-calculator/": [
+"7cd49fc0e118",
+"2026-11-20",
+"2026-11-20"
+],
+"/ml/kerala-psc-photo-resizer/": [
+"ed25257429ea",
+"2026-11-20",
+"2026-12-27"
+],
+"/ml/loan-emi-calculator/": [
+"ae8c78ab11bd",
+"2026-11-25",
+"2026-11-25"
+],
+"/ml/uae-final-settlement-calculator/": [
+"0611080fcb8e",
+"2026-11-20",
+"2026-11-24"
+],
+"/ml/uae-gratuity-calculator/": [
+"056fe01e58c4",
+"2026-11-20",
+"2026-11-24"
+],
+"/mortgage-calculator/": [
+"2a8ea60d6c58",
+"2026-11-21",
+"2026-11-24"
+],
+"/passport-size-photo-maker/": [
+"62c0dcda9c38",
+"2026-11-20",
+"2026-12-27"
+],
+"/percentage-calculator/": [
+"cb646f4355f2",
+"2026-11-20",
+"2026-11-24"
+],
+"/photo-resizer/": [
+"3cbaae843301",
+"2026-11-20",
+"2026-11-25"
+],
+"/position-size-calculator/": [
+"3ec5143c5a4c",
+"2026-11-20",
+"2026-11-24"
+],
+"/privacy/": [
+"4966138c6b87",
+"2026-11-20",
+"2026-11-20"
+],
+"/property-buying-cost-calculator/": [
+"770d0c25275d",
+"2026-11-21",
+"2026-11-25"
+],
+"/qr-code-generator/": [
+"123b9875c70f",
+"2026-11-24",
+"2026-11-24"
+],
+"/resize-photo-to-20kb/": [
+"6ee683a81098",
+"2026-11-20",
+"2026-12-27"
+],
+"/resize-photo-to-50kb/": [
+"fd05483ef6e0",
+"2026-11-20",
+"2026-12-27"
+],
+"/risk-reward-calculator/": [
+"3fe7c5af8a7f",
+"2026-11-20",
+"2026-11-24"
+],
+"/ru/": [
+"e066792b7a61",
+"2026-11-21",
+"2026-11-25"
+],
+"/ru/age-calculator/": [
+"e7215547c5ea",
+"2026-11-21",
+"2026-11-21"
+],
+"/ru/compound-interest-calculator/": [
+"63006550ec3b",
+"2026-11-25",
+"2026-11-25"
+],
+"/ru/gst-calculator/": [
+"ed9e3bb11186",
+"2026-11-25",
+"2026-11-25"
+],
+"/ru/image-to-pdf/": [
+"783aae6ed5ba",
+"2026-11-21",
+"2026-11-21"
+],
+"/ru/mortgage-calculator/": [
+"1ee6ad21630b",
+"2026-11-21",
+"2026-11-22"
+],
+"/ru/percentage-calculator/": [
+"da0c2f06dbc9",
+"2026-11-21",
+"2026-11-21"
+],
+"/ru/photo-resizer/": [
+"a973d115c992",
+"2026-11-21",
+"2026-11-25"
+],
+"/ru/property-buying-cost-calculator/": [
+"a6ee32ea55d9",
+"2026-11-21",
+"2026-11-25"
+],
+"/ru/russia-property-tax-deduction-calculator/": [
+"640a37342a9e",
+"2026-11-21",
+"2026-11-21"
+],
+"/ru/russia-salary-tax-calculator/": [
+"44cb4f449a31",
+"2026-11-21",
+"2026-11-21"
+],
+"/russia-property-tax-deduction-calculator/": [
+"f5015a7bbb21",
+"2026-11-21",
+"2026-11-24"
+],
+"/russia-salary-tax-calculator/": [
+"84682aa7028c",
+"2026-11-21",
+"2026-11-24"
+],
+"/signature-resizer/": [
+"839e879c1d1d",
+"2026-11-20",
+"2026-12-27"
+],
+"/sip-calculator/": [
+"fec180ab4563",
+"2026-11-20",
+"2026-11-24"
+],
+"/swap-calculator/": [
+"ac7c139b7f74",
+"2026-11-20",
+"2026-11-24"
+],
+"/templates/": [
+"c4915cf293bc",
+"2026-11-20",
+"2026-11-20"
+],
+"/terms/": [
+"c94c15caa4e0",
+"2026-11-20",
+"2026-11-20"
+],
+"/trading-strategy-simulator/": [
+"31aaf480ce12",
+"2026-11-20",
+"2026-11-24"
+],
+"/uae-final-settlement-calculator/": [
+"98c119b65098",
+"2026-11-20",
+"2026-11-24"
+],
+"/uae-gratuity-calculator/": [
+"c6c1e7f4a6bb",
+"2026-11-20",
+"2026-11-24"
+],
+"/uae-leave-encashment-calculator/": [
+"7100d3f90581",
+"2026-11-20",
+"2026-11-24"
+],
+"/uae-vat-calculator/": [
+"0622d8873e7d",
+"2026-11-20",
+"2026-11-24"
+],
+"/uae-visa-photo-resizer/": [
+"1664426c6edb",
+"2026-11-20",
+"2026-12-27"
+],
+"/us-visa-photo-resizer/": [
+"b6ecd6fae0a5",
+"2026-11-20",
+"2026-12-27"
+],
+"/word-counter/": [
+"4790dfe1c16a",
+"2026-11-20",
+"2026-11-24"
+],
+"/zh/": [
+"e5d829769010",
+"2026-11-21",
+"2026-11-25"
+],
+"/zh/age-calculator/": [
+"089cb0370394",
+"2026-11-21",
+"2026-11-21"
+],
+"/zh/china-income-tax-calculator/": [
+"a40e1ee153c5",
+"2026-11-21",
+"2026-11-21"
+],
+"/zh/compound-interest-calculator/": [
+"241365c6e0d3",
+"2026-11-25",
+"2026-11-25"
+],
+"/zh/gst-calculator/": [
+"9b98d711c6be",
+"2026-11-25",
+"2026-11-25"
+],
+"/zh/image-to-pdf/": [
+"496acaee4c5b",
+"2026-11-21",
+"2026-11-21"
+],
+"/zh/mortgage-calculator/": [
+"91606ecb6e1c",
+"2026-11-21",
+"2026-11-21"
+],
+"/zh/percentage-calculator/": [
+"152503d30af7",
+"2026-11-21",
+"2026-11-21"
+],
+"/zh/photo-resizer/": [
+"55fae2708de1",
+"2026-11-21",
+"2026-11-25"
+],
+"/zh/property-buying-cost-calculator/": [
+"55637680a8ac",
+"2026-11-21",
+"2026-11-25"
+]
+}
