@@ -1296,3 +1296,26 @@ Sources: RBI directions (24 Jun 2026) via Bharat Samachar, Business Today; Adda2
 Follow @calcsouq for more
 #RBI #CyberFraud #MalayalamReels #calcsouq
 ```
+
+## 2026-12-27 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_27.py, pack build/youtube/2026-12-27-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Everyday price shock on frame 1 (+₹10,000 counting up on a premium phone: Galaxy S25 Ultra ₹1,19,999 → ₹1,29,999), then other phones (Moto Edge 70 Fusion +₹7,000, budget Poco C81 +₹1,000), why (AI data centres buying up memory chips, weak rupee; RAM sticks flow into an AI chip), what it means (+8.3%, more rises expected in 2027); ends on a send-to-a-phone-buyer/comment card. 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-27 | 21:30 | reel | no | 4000 | electro | 2026-12-27-phone-ai-10000-reel.mp4 | /percentage-calculator/ | approved |
+
+```captions
+[2026-12-27 21:30]
+ഫോൺ വില കൂടാൻ കാരണം AI? 📱 ഡിസംബറിൽ പല ഫോണുകൾക്കും ₹10,000 വരെ കൂടി.
+
+Galaxy S25 Ultra: ₹1,19,999 → ₹1,29,999 (+₹10,000) from 1 Dec 2026
+Moto Edge 70 Fusion: ₹30,999 → ₹37,999 (+₹7,000) · budget Poco C81 +₹1,000
+Why: AI data centres are buying up memory chips, and a weaker rupee makes imported parts costlier
+Analysts expect more rises in 2027
+
+ഫോൺ വാങ്ങാൻ പോകുന്നവർക്ക് അയച്ചു കൊടുക്കൂ 👇 Which phone do you use? Comment below.
+Sources: Business Today (3 Dec), Gizbot (18 Dec), Counterpoint, IDC. Education only, not buying advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#PhonePrice #AI #MalayalamReels #calcsouq
+```

@@ -55,3 +55,6 @@
 | 2026-12-26 | 2026-12-26-itr-5-days-left-short.mp4 | — | ITR ഫയൽ ചെയ്തില്ലേ? 5 ദിവസം മാത്രം! Belated ITR 31 Dec #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-26 | 2026-12-26-fraud-refund-25000-short.mp4 | — | തട്ടിപ്പിൽ പോയ പണം തിരികെ? Up to ₹25,000 from 1 Jan #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload; IG reel 26 Dec 21:30 |
 | 2026-12-26 | 2026-12-26-rare-earth-91-percent-short.mp4 | — | ഫോണിലെ കാന്തം 91% ചൈനയിൽ! Rare earths vs chip bill #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-27 | 2026-12-27-phone-ai-10000-short.mp4 | — | ഫോൺ വില കൂടാൻ കാരണം AI? Phones up to +₹10,000 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload; IG reel 27 Dec 21:30 |
+| 2026-12-27 | 2026-12-27-fii-13800-crore-short.mp4 | — | വിദേശികൾ വിറ്റത് ₹13,800 കോടി! Sensex −1,475 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-27 | 2026-12-27-oil-77-2027-short.mp4 | — | 2027-ൽ എണ്ണ വില കുറയുമോ? Brent $77 forecast #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |

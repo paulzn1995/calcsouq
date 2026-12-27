@@ -1,6 +1,15 @@
 # Trend watch (newest first)
 Used by the long-video, Shorts, reels and answer-page agents. Phrases are what people type into Google/YouTube search.
 
+## 27 Dec 2026 (Sunday)
+Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current headlines. Markets shut for the weekend; no new Kerala gold rate since 25 Dec (₹93,320 a pavan).
+1. **Phone prices up because of AI memory demand** — Galaxy S25 Ultra +₹10,000, Moto Edge 70 Fusion +₹7,000, budget phones +₹1,000–1,500 from 1 Dec; IDC sees another 10–30% in 2027. (Short + IG reel 27 Dec.)
+   - ML: "ഫോൺ വില കൂടി", "മൊബൈൽ വില വർധന" · EN: "phone price hike india december 2026", "ram price hike", "smartphone price increase ai"
+2. **FIIs sold ₹13,800 crore in Christmas week, Sensex −1,475** — DIIs bought ~₹13,400 crore; Fed minutes 30 Dec, F&O expiry 29 Dec. (Short 27 Dec.)
+   - ML: "സെൻസെക്സ് ഇന്ന്", "ഓഹരി വിപണി" · EN: "fii dii data", "sensex weekly fall", "stock market next week"
+3. **Oil glut in 2027?** — EIA Brent $85 average in 2027, $77 in Q4 2027; IEA surplus ~2.5m b/d; Brent $90.80 on 24 Dec. (Short 27 Dec.)
+   - ML: "എണ്ണ വില", "പെട്രോൾ വില കുറയുമോ" · EN: "oil price forecast 2027", "brent crude forecast", "petrol price 2027"
+
 ## 26 Dec 2026 (Saturday)
 Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current headlines. Indian markets shut for the weekend; Kerala gold unchanged at ₹93,320 a pavan.
 1. **Belated ITR: 5 days left (31 Dec)** — late fee ₹1,000/₹5,000; after 31 Dec only ITR-U (no refund, +25% or more tax); revised returns cost ₹1,000/₹5,000 from 1 Jan. (Short 26 Dec; long script ready 25 Dec, waiting for credits.)
