@@ -315,8 +315,30 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   Carefully" yard sign vs 17% asked cold (Wikipedia; Simply Psychology; PubMed 5969145); reason: you start seeing yourself as "a helpful person"
   (self-perception, Wikipedia); reverse trick door-in-the-face: big ask refused -> small ask 50% vs 17% (Cialdini 1975, Simply Psychology).
   Practical value: spot it in scam calls / loan apps.
+- 2026-12-27 #1 കൊതുകിനെ കൊല്ലാൻ വെച്ച യന്ത്രം നിങ്ങളെ രോഗിയാക്കുമോ? / Bug zappers: why that blue light kills the wrong insects and sprays germs
+  (inspired by Zack D. Films "Why Bug Zappers Could..." (title cut off on stats page), 26 Dec 2026, 1.39M views in ~1 day, speakrj 27 Dec). Facts: UV/blue
+  light pulls insects onto a ~2,000 V grid (Wikipedia; HowStuffWorks); Univ. of Delaware 1994: 6 zappers, ~14,000 insects killed, only 31 biting
+  (<0.25%), half were harmless water insects (UDel Messenger; Wikipedia); Kansas State (Urban & Broce): zapped flies burst into a mist carrying
+  live bacteria/viruses, keep zappers away from food (ScienceDaily 1999; Wikipedia, mist up to ~2 m); FDA advises no zappers over food prep areas (Wikipedia).
+- 2026-12-27 #2 'വാൾ സ്ട്രീറ്റിൽ' ശരിക്കും ഒരു മതിൽ ഉണ്ടായിരുന്നു! / Wall Street really had a wall: how the world's money street got its name
+  (inspired by Zack D. Films "How Wall Street Got It..." (title cut off), 25 Dec 2026, 1.62M views by 27 Dec, speakrj). Facts: Dutch New Amsterdam built
+  a wooden wall in 1653 under Peter Stuyvesant, ~710 m long (Wikipedia) against attack (Live Science); height differs: 2.7 m (Wikipedia) vs ~3.7 m
+  (Live Science), say "taller than a man"; built partly by enslaved Africans (Wikipedia); British removed it 1699, name stayed (Live Science; Wikipedia);
+  traders under a buttonwood tree signed the Buttonwood Agreement 17 May 1792 -> NYSE (Live Science; Wikipedia).
+- 2026-12-27 #3 ചൂര മീൻ കഴിക്കുന്നവർ അറിയണം: വലിയ മീനിൽ മെർക്കുറി കൂടുന്നത് എന്തുകൊണ്ട്? / Love tuna (choora)? Why big fish carry more mercury
+  (inspired by Zack D. Films "What Too Much Tuna Does..." (title cut off), 17 Dec 2026, 5.48M views by 27 Dec, speakrj). Facts: fish absorb methylmercury
+  from food, so it builds up the food chain: big, long-lived predators carry most (FDA/EPA advice; UNH Extension); light/skipjack tuna = Best Choice,
+  2-3 servings/week; albacore & yellowfin = Good Choice, 1/week; bigeye = avoid (FDA; UNH); albacore ~3x the mercury of light tuna (FDA); tuna still
+  gives protein, B12, omega-3 (UNH). Children and pregnant women most sensitive (FDA; UNH). Education only, not medical advice.
 
 ## Trending this week
+- 2026-12-27 (speakrj Zack D. Films + Mark Rober 27 Dec; vidIQ Veritasium 8 Dec / Kurzgesagt 9 Dec / Johnny Harris 8 Dec stale; nexlev Cleo newest = AI
+  interview 18 Dec) Zack D. Films: "Why Airplane Bathrooms..." (14.0M), "They Disguised McDonal..." (13.2M, brand, skipped), "The Student With The A..."
+  (12.2M), "The White Death..." (11.8M, war), "How Seal Guts Became W..." (16 Dec, 10.6M, spare), "How Spider-Man's Tra..." (10.0M, character),
+  "How The Fake Bounce Tr..." (8.8M, subject unclear), "What Too Much Tuna Does..." (17 Dec, 5.5M, proposed), "How Air Pressure Traps..." (2.7M),
+  "How American Soldiers..." (26 Dec, 2.2M, unclear), "He Pushed Ice Until It..." (26 Dec, 1.7M, unclear), "How Wall Street Got It..." (25 Dec, 1.6M,
+  proposed), "Why Bug Zappers Could..." (26 Dec, 1.4M, proposed). Mark Rober "I Finally Have My Dream J..." (25 Dec, 6.4M, subject unclear),
+  "My Genius Invention" (36.1M). No new Veritasium/Kurzgesagt data found.
 - 2026-12-26 (speakrj Zack D. Films 26 Dec; trendreport Johnny Harris + NatGeo 24-26 Dec; vidIQ Veritasium/Kurzgesagt stale at 8-9 Dec; trendreport
   US chart has no explainers) Zack D. Films: "Why Airplane Bathrooms..." (23 Dec, 13.4M), "The Student With The A..." (23 Dec, 10.9M), "Why Santa Stopped
   Eating Cookies" (10.4M), "The White Death..." (10.7M), "How FNAF Was Invented" (8.2M), "How The Fake Bounce Tr..." (23 Dec, 7.8M), "The Gamer Who Logged
