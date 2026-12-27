@@ -278,11 +278,14 @@ details{transition:background .2s}details[open] summary~*{animation:rise .35s cu
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
 
-/* ---- Winter theme: December to February only (class added by site.js) ---- */
-.snow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.winter header.top::after{content:"";position:absolute;left:0;right:0;top:100%;height:16px;pointer-events:none;filter:drop-shadow(0 1px 1px light-dark(rgba(70,100,150,.35),rgba(0,0,0,.5)));background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='16'%3E%3Cpath fill='%23fff' d='M0 0H240V6C226 6 224 11 212 11S198 5 186 6 170 15 156 14 142 6 130 6 114 10 102 10 88 5 76 6 60 14 46 13 32 5 20 5 8 6 0 6Z'/%3E%3C/svg%3E") repeat-x}
-.snow-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 13px/1.3 var(--body);cursor:pointer;margin-top:12px}
-@media print{.snow,.snow-btn,.winter header.top::after{display:none!important}}
+/* ---- Winter theme: December to February only (built by site.js) ---- */
+.snow,.snowpile{position:fixed;left:0;width:100%;pointer-events:none}
+.snow{top:0;height:100%;z-index:-1}
+.snowpile{bottom:0;height:200px;z-index:15;transition:opacity .4s}
+.snow-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 13px/1.3 var(--body);cursor:pointer;margin:12px 8px 0 0}
+.snow-chip{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:16;margin:0;padding:10px 16px;white-space:nowrap;box-shadow:0 10px 26px -12px rgba(16,24,40,.55)}
+footer.site{padding-bottom:84px}
+@media print{.snow,.snowpile,.snow-btn{display:none!important}}
 """
 
 JS = r"""// Shared helpers: formatting, remembered inputs, year.
@@ -432,57 +435,120 @@ window.V = id => parseFloat(String($(id).value).replace(/,/g, '')) || 0;
   document.querySelectorAll('.print').forEach(b => b.addEventListener('click', () => { try { window.print(); } catch (e) {} }));
   document.querySelectorAll('.fb button').forEach(b => b.addEventListener('click', () => { b.parentElement.innerHTML = 'Thanks for the feedback. Spotted a mistake? Email contact@calcsouq.com.'; }));
 })();
-// Winter theme: falling snow behind the content, December to February, with an off switch in the footer.
+// Winter theme, December to February: snow falls, piles up at the bottom of the screen, and slides when the
+// phone is tilted or shaken, or when the page is swiped. Off switch in the footer.
 (() => {
   if (![11, 0, 1].includes(new Date().getMonth())) return;
-  const root = document.documentElement, KEY = 'calcsouq:snow';
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let on = true, cv = null, raf = 0;
-  try { on = localStorage.getItem(KEY) !== 'off'; } catch (e) {}
-  const start = () => {
-    root.classList.add('winter');
-    if (reduce || cv) return;
-    cv = document.createElement('canvas'); cv.className = 'snow'; cv.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(cv);
-    const g = cv.getContext('2d'); let W = 0, H = 0, fl = [], col = '', last = 0;
-    const make = () => { const z = Math.random(); return { x: Math.random() * W, y: Math.random() * H, z, r: 1.3 + z * 3.2, v: 16 + z * 38, p: Math.random() * 6.3, a: Math.random() * 6.3 }; };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const KEY = 'calcsouq:snow', get = (st, k) => { try { return window[st].getItem(k); } catch (e) { return null; } }, set = (st, k, v) => { try { window[st].setItem(k, v); } catch (e) {} };
+  let on = get('localStorage', KEY) !== 'off', S = null;
+  const DM = window.DeviceMotionEvent, ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1),
+    ask = ios && DM && typeof DM.requestPermission === 'function'; // iPhone: tilt needs a tap and a yes. Android does not ask
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+  function Snow() {
+    const mk = c => { const e = document.createElement('canvas'); e.className = c; e.setAttribute('aria-hidden', 'true'); document.body.appendChild(e); return e; };
+    const back = mk('snow'), front = mk('snowpile'), g = back.getContext('2d'), f = front.getContext('2d'), BH = 200, DX = 5;
+    let W = 0, H = 0, N = 0, h, u, flakes = [], bits = [], grains = [], dark = false, last = 0, raf = 0, dead = false, frame = 0;
+    let tilt = 0, target = 0, push = 0, CAP = 30;
+    const flake = y => { const z = Math.random(); return { x: Math.random() * W, y: y === undefined ? Math.random() * H : y, z, r: 1.2 + z * 2.8, v: 34 + z * 62, p: Math.random() * 6.3 }; };
+    const mean = () => { let t = 0; for (let i = 0; i < N; i++) t += h[i]; return t / N; };
     const size = () => {
-      if (innerWidth === W && Math.abs(innerHeight - H) < 120 && H) return; // ignore the phone address bar
-      const d = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight;
-      cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0);
-      fl = Array.from({ length: Math.round(Math.min(110, Math.max(45, W * H / 9000))) }, make);
-      col = getComputedStyle(document.body).backgroundColor.match(/\d+/)[0] < 100 ? '225,236,255' : '128,164,214';
+      const w = document.documentElement.clientWidth, hh = innerHeight; if (w === W && hh === H) return;
+      const d = Math.min(devicePixelRatio || 1, 2), grew = w !== W, m = N ? mean() : clamp(parseFloat(get('sessionStorage', 'calcsouq:pile')) || 7, 0, 34);
+      W = w; H = hh; back.width = W * d; back.height = H * d; front.width = W * d; front.height = BH * d;
+      g.setTransform(d, 0, 0, d, 0, 0); f.setTransform(d, 0, 0, d, 0, 0);
+      if (!grew) return;
+      N = Math.ceil(W / DX); h = new Float32Array(N); u = new Float32Array(N + 1); CAP = W < 700 ? 30 : 36;
+      const a = Math.random() * 6; for (let i = 0; i < N; i++) h[i] = Math.max(1, m * (1 + .28 * Math.sin(i / 9 + a) + .16 * Math.sin(i / 3.7 + 2 * a)));
+      flakes = Array.from({ length: Math.round(clamp(W * H / 4200, 70, 190)) }, () => flake());
+      grains = Array.from({ length: Math.round(W / 6) }, () => ({ x: Math.random() * W, q: Math.random(), s: .6 + Math.random() * 1.1 }));
     };
-    const draw = t => {
-      raf = requestAnimationFrame(draw);
-      const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; g.clearRect(0, 0, W, H);
-      const wind = Math.sin(t / 9000) * 10;
-      for (const f of fl) {
-        f.y += f.v * dt; f.x += (Math.sin(t / 1400 + f.p) * 12 + wind) * f.z * dt; f.a += dt * .4;
-        if (f.y > H + 8) { f.y = -8; f.x = Math.random() * W; }
-        if (f.x > W + 8) f.x = -8; else if (f.x < -8) f.x = W + 8;
-        const c = `rgba(${col},${.3 + f.z * .45})`;
-        if (f.z > .78) { // the nearest flakes are six-pointed crystals
-          const r = f.r * 1.9; g.strokeStyle = c; g.lineWidth = 1.2; g.beginPath();
-          for (let i = 0; i < 6; i++) { const a = f.a + i * Math.PI / 3, x = Math.cos(a), y = Math.sin(a);
-            g.moveTo(f.x, f.y); g.lineTo(f.x + x * r, f.y + y * r);
-            for (const s of [-.6, .6]) { g.moveTo(f.x + x * r * .55, f.y + y * r * .55); g.lineTo(f.x + x * r * .55 + Math.cos(a + s) * r * .38, f.y + y * r * .55 + Math.sin(a + s) * r * .38); } }
-          g.stroke();
-        } else { g.fillStyle = c; g.beginPath(); g.arc(f.x, f.y, f.r * .75, 0, 6.3); g.fill(); }
+    const add = (x, m) => { const i = clamp(Math.floor(x / DX), 0, N - 1); h[i] += m * .5; h[Math.max(0, i - 1)] += m * .25; h[Math.min(N - 1, i + 1)] += m * .25; };
+    // The pile is a slow, sticky fluid: it stays put below its angle of rest and slumps to the low side above it.
+    const slide = dt => {
+      const G = 2600, F = tilt + push;
+      for (let i = 1; i < N; i++) {
+        const drive = F - (h[i] - h[i - 1]) / DX, hold = .3;
+        if (Math.abs(u[i]) < 6 && Math.abs(drive) < hold) { u[i] = 0; continue; }
+        u[i] = clamp((u[i] + G * (drive - (u[i] ? Math.sign(u[i]) : Math.sign(drive)) * hold * .45) * dt) * (1 - 4.2 * dt), -520, 520);
       }
+      u[0] = u[N] = 0;
+      for (let i = 1; i < N; i++) { const from = u[i] > 0 ? i - 1 : i, to = u[i] > 0 ? i : i - 1, q = Math.min(h[from] * .45, Math.abs(u[i]) * h[from] * dt / DX); h[from] -= q; h[to] += q; }
     };
-    size(); addEventListener('resize', size); cv.stop = () => { cancelAnimationFrame(raf); removeEventListener('resize', size); };
-    raf = requestAnimationFrame(draw);
-  };
-  const stop = () => { root.classList.remove('winter'); if (cv) { cv.stop(); cv.remove(); cv = null; } };
-  const foot = document.querySelector('footer.site .wrap') || document.querySelector('footer.site');
-  if (foot) {
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'snow-btn';
-    const label = () => { b.textContent = on ? '❄ Turn snow off' : '❄ Turn snow on'; };
-    b.addEventListener('click', () => { on = !on; try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (e) {} on ? start() : stop(); label(); });
-    label(); foot.appendChild(b);
+    const toss = (amount, vx) => { // a jolt throws loose snow off the top
+      const n = Math.min(26, Math.round(amount * 26));
+      for (let k = 0; k < n && bits.length < 160; k++) { const x = Math.random() * W, i = clamp(Math.floor(x / DX), 0, N - 1); if (h[i] < 5) continue;
+        const m = Math.min(h[i] * .3, 1.6); h[i] -= m; bits.push({ x, y: H - h[i], vx: vx + (Math.random() - .5) * 120, vy: -(70 + Math.random() * 210) * (.5 + amount * .6), r: 1 + Math.random() * 2, m }); }
+    };
+    const dot = (c, x, y, r) => { c.beginPath(); c.arc(x, y, r, 0, 6.3); c.fill(); };
+    const step = t => {
+      if (dead) return; raf = requestAnimationFrame(step);
+      const dt = Math.min(.034, (t - last) / 1000 || 0); last = t; frame++;
+      if (frame % 60 === 1) {
+        dark = +getComputedStyle(document.body).backgroundColor.match(/\d+/)[0] < 100;
+        const ad = [...document.querySelectorAll('ins.adsbygoogle')].some(e => { const r = e.getBoundingClientRect(); return r.height > 20 && r.bottom > H - 90 && r.top < H; });
+        front.style.opacity = ad ? 0 : 1; // never cover an advert
+        set('sessionStorage', 'calcsouq:pile', mean().toFixed(1));
+      }
+      tilt += (target - tilt) * Math.min(1, dt * 9); push *= Math.exp(-dt * 5);
+      for (let k = 0; k < 4; k++) slide(dt / 4);
+      const m = mean(); if (m > CAP) { const k = CAP / m; for (let i = 0; i < N; i++) h[i] *= k; }
+      g.clearRect(0, 0, W, H); f.clearRect(0, 0, W, BH);
+      const col = dark ? '232,240,255' : '136,168,214', wind = Math.sin(t / 7000) * 16 + (tilt + push) * 130, top = H - BH;
+      for (const q of flakes) {
+        q.y += q.v * dt; q.x += (Math.sin(t / 1300 + q.p) * 14 + wind) * (.4 + q.z * .6) * dt;
+        if (q.x < -6) q.x = W + 5; else if (q.x > W + 6) q.x = -5;
+        if (q.y >= H - h[clamp(Math.floor(q.x / DX), 0, N - 1)]) { add(q.x, q.r * q.r * .75); Object.assign(q, flake(-8)); continue; }
+        const c = q.y > top ? f : g; c.fillStyle = `rgba(${col},${.4 + q.z * .5})`; dot(c, q.x, c === f ? q.y - top : q.y, q.r);
+      }
+      const y = i => BH - Math.min(BH - 4, (h[Math.max(0, i - 1)] + 2 * h[i] + h[Math.min(N - 1, i + 1)]) / 4);
+      const line = () => { f.moveTo(0, y(0)); for (let i = 0; i < N - 1; i++) f.quadraticCurveTo((i + .5) * DX, y(i), (i + 1) * DX, (y(i) + y(i + 1)) / 2); f.lineTo(W, y(N - 1)); };
+      const gr = f.createLinearGradient(0, BH - 80, 0, BH); gr.addColorStop(0, '#ffffff'); gr.addColorStop(1, dark ? '#b4c8e6' : '#d6e3f5');
+      f.save(); f.shadowColor = dark ? 'rgba(170,200,255,.35)' : 'rgba(60,95,150,.42)'; f.shadowBlur = 7; f.shadowOffsetY = -1;
+      f.beginPath(); line(); f.lineTo(W, BH + 9); f.lineTo(0, BH + 9); f.closePath(); f.fillStyle = gr; f.fill(); f.restore();
+      f.fillStyle = 'rgba(120,152,200,.4)'; // grains ride with the snow, so you can see it move
+      for (const a of grains) { const i = clamp(Math.floor(a.x / DX), 0, N - 1); a.x = clamp(a.x + u[i] * dt, 0, W); if ((a.x <= 0 || a.x >= W) && Math.random() < .02) a.x = Math.random() * W; if (h[i] > 6) dot(f, a.x, BH - h[i] * (.12 + a.q * .68), a.s); }
+      bits = bits.filter(b => { b.vy += 620 * dt; b.x += b.vx * dt; b.y += b.vy * dt; const i = clamp(Math.floor(b.x / DX), 0, N - 1);
+        if (b.vy > 0 && b.y >= H - h[i]) { add(b.x, b.m); return false; }
+        f.fillStyle = dark ? 'rgba(255,255,255,.95)' : 'rgba(150,180,222,.95)'; dot(f, b.x, b.y - top, b.r); return true; });
+    };
+    // Phone tilt and shake: sideways pull of gravity along the screen (iPhone reports the opposite sign)
+    let prev = 0;
+    const motion = e => { const a = e.accelerationIncludingGravity; if (!a || a.x === null) return;
+      const s = ios ? 1 : -1, o = ((screen.orientation && screen.orientation.angle) || 0) * Math.PI / 180, x = s * (a.x * Math.cos(o) - a.y * Math.sin(o)) / 9.81;
+      target = Math.abs(x) < .06 ? 0 : clamp(x * 1.15, -.95, .95);
+      if (Math.abs(x - prev) > .55) toss(Math.min(1, Math.abs(x - prev)), x * 160); prev = x; };
+    // Swiping: sideways finger movement pushes the snow, a fast scroll shakes it
+    let tx = null, sy = scrollY, st = 0;
+    const move = e => { const p = e.touches ? e.touches[0] : e; if (!e.touches && e.clientY < H - 110) { tx = null; return; } if (tx !== null) push = clamp(push + (p.clientX - tx) / 90, -1.1, 1.1); tx = p.clientX; };
+    const up = () => { tx = null; };
+    const scroll = () => { const n = performance.now(), d = scrollY - sy, v = d / Math.max(16, n - st); sy = scrollY; st = n;
+      if (Math.abs(v) > .5) { toss(Math.min(1, Math.abs(v) / 5), 0); push = clamp(push + (Math.sin(n / 260) >= 0 ? 1 : -1) * Math.min(.22, Math.abs(v) / 14), -1.1, 1.1); } };
+    const L = [['resize', size], ['devicemotion', motion], ['touchmove', move], ['touchend', up], ['mousemove', move], ['scroll', scroll]];
+    size(); L.forEach(([n, fn]) => addEventListener(n, fn, { passive: true })); raf = requestAnimationFrame(step);
+    this.stop = () => { dead = true; cancelAnimationFrame(raf); L.forEach(([n, fn]) => removeEventListener(n, fn)); back.remove(); front.remove(); };
+    this.profile = () => Array.from(h);
   }
-  if (on) start();
+
+  const start = () => { if (!S) { S = new Snow(); window.__snow = S; } }, stop = () => { if (S) { S.stop(); S = null; } };
+  let chip = null, tiltBtn = null;
+  const allow = () => DM.requestPermission().then(r => { set('sessionStorage', 'calcsouq:tilt', r); if (r === 'granted') { if (chip) chip.remove(); if (tiltBtn) tiltBtn.remove(); } else if (chip) chip.remove(); }).catch(() => {});
+  const btn = (cls, text, fn) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'snow-btn ' + cls; b.textContent = text; b.addEventListener('click', fn); return b; };
+  const foot = document.querySelector('footer.site .wrap');
+  if (foot) {
+    const lab = () => on ? '❄ Turn snow off' : '❄ Turn snow on';
+    const b = btn('snow-toggle', lab(), () => { on = !on; set('localStorage', KEY, on ? 'on' : 'off'); on ? start() : stop(); if (chip) chip.remove(); b.textContent = lab(); });
+    foot.appendChild(b);
+    if (ask) { tiltBtn = btn('', 'Tilt phone to slide the snow', allow); foot.appendChild(tiltBtn); }
+  }
+  if (!on) return;
+  start();
+  if (ask) {
+    const t = get('sessionStorage', 'calcsouq:tilt');
+    if (t === 'granted') addEventListener('touchend', allow, { once: true }); // already agreed: re-arm on this page
+    else if (!t) { chip = btn('snow-chip', '❄ Tap, then tilt your phone', allow); document.body.appendChild(chip); setTimeout(() => chip.remove(), 15000); }
+  }
 })();
 """
 
