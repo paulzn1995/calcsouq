@@ -58,3 +58,6 @@
 | 2026-12-27 | 2026-12-27-phone-ai-10000-short.mp4 | — | ഫോൺ വില കൂടാൻ കാരണം AI? Phones up to +₹10,000 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload; IG reel 27 Dec 21:30 |
 | 2026-12-27 | 2026-12-27-fii-13800-crore-short.mp4 | — | വിദേശികൾ വിറ്റത് ₹13,800 കോടി! Sensex −1,475 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-27 | 2026-12-27-oil-77-2027-short.mp4 | — | 2027-ൽ എണ്ണ വില കുറയുമോ? Brent $77 forecast #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-28 | 2026-12-28-cuba-strike-gold-fell-short.mp4 | — | യുദ്ധ വാർത്ത, എന്നിട്ടും സ്വർണം വീണു? Gold $3,600 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-28 | 2026-12-28-rupee-93-50-sharpest-fall-short.mp4 | — | ഒറ്റ ദിവസം രൂപ കുത്തനെ വീണു! $1 = ₹93.50 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload; IG reel 28 Dec 21:30 |
+| 2026-12-28 | 2026-12-28-nvidia-china-chip-ban-4-days-short.mp4 | — | 4 ദിവസം കഴിഞ്ഞാൽ ഈ AI ചിപ്പ് ചൈനയ്ക്കില്ല! Nvidia ban #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |

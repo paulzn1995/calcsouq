@@ -1319,3 +1319,26 @@ Sources: Business Today (3 Dec), Gizbot (18 Dec), Counterpoint, IDC. Education o
 Follow @calcsouq for more
 #PhonePrice #AI #MalayalamReels #calcsouq
 ```
+
+## 2026-12-28 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_28.py, pack build/youtube/2026-12-28-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). One big counting number on frame 1 ($1 = ₹92.94 → ₹93.50 on a dollar/rupee seesaw: the rupee's sharpest one-day fall since July), then why (month-end dollar buying by oil firms and importers, dollar index above 106), the $1,000 maths (₹92,940 → ₹93,500, about ₹560 more in a day, experts watch ₹94), what it means (+₹560 on $1,000 sent home; imports and fees abroad cost more); ends on a share-with-someone-who-sends-money-home / "will it cross ₹94?" comment card. 25 s, audio checked.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-28 | 21:30 | reel | no | 4000 | funk | 2026-12-28-rupee-93-50-reel.mp4 | /percentage-calculator/ | approved |
+
+```captions
+[2026-12-28 21:30]
+ഒറ്റ ദിവസം രൂപ കുത്തനെ വീണു! 💸 $1 = ₹93.50
+
+28 Dec 2026: rupee closed at 93.50 per dollar (92.94 on Friday): the sharpest one-day fall since July
+Why: month-end dollar buying by oil firms and importers, and a strong dollar (index above 106)
+$1,000 now = about ₹93,500, about ₹560 more than Friday · analysts watch ₹94 next
+Money sent home buys more rupees; imports and fees abroad cost more
+
+പണം അയക്കുന്നവർക്ക് ഷെയർ ചെയ്യൂ 👇 Will the rupee cross ₹94? Comment below.
+Sources: Business Standard, Business Today, Zee Business, Marketcalls (28 Dec 2026). Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#Rupee #DollarRate #MalayalamReels #calcsouq
+```
