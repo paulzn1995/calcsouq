@@ -331,7 +331,32 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   2-3 servings/week; albacore & yellowfin = Good Choice, 1/week; bigeye = avoid (FDA; UNH); albacore ~3x the mercury of light tuna (FDA); tuna still
   gives protein, B12, omega-3 (UNH). Children and pregnant women most sensitive (FDA; UNH). Education only, not medical advice.
 
+- 2026-12-28 #1 ഇരട്ടിപ്പിച്ച് വെച്ചാൽ തോൽക്കില്ലെന്നോ? ബെറ്റിംഗ് ആപ്പുകളുടെ 'ഡബിൾ' കെണി / The "just double your bet" trick: why it always empties your wallet (Martingale)
+  (inspired by Zack D. Films "How The Martingale Str..." (title cut off), 16 Dec 2026, 2.77M views by 28 Dec, speakrj). Facts: double after every loss,
+  first win recovers all losses + 1 unit; from 18th-century France (Wikipedia; Scientific American); 10 losses in a row = 1,023 units lost, 11th bet
+  1,024 units (Sci Am; Wikipedia); ~11% chance of at least one 10-loss streak in 200 roulette spins (Wikipedia); green zero gives the house the edge,
+  every bet has negative expected value, money/table limits make it lose on average (Wikipedia; Sci Am). Brand fit: "the money behind everything";
+  practical value vs online betting/rummy apps. Education only.
+- 2026-12-28 #2 കടലിലെ മഴയിൽ നനയാത്ത കോട്ട്, സീലിന്റെ കുടൽ കൊണ്ട്! / The raincoat made from seal guts: the Arctic's 'Gore-Tex' from 100s of years ago
+  (inspired by Zack D. Films "How Seal Guts Became W..." (title cut off), 16 Dec 2026, 10.6M views by 28 Dec, speakrj). Facts: intestines of seals,
+  walruses, whales; cleaned, inflated, dried, cut into strips and sewn (McCord Stewart Museum; Canada's History); seams folded into 4 layers with two
+  rows of stitching; sinew thread swells when wet and plugs holes (McCord Stewart; Canada's History); membrane blocks rain outside but lets sweat
+  vapour out = breathable; some weigh only ~85 g; worn by kayak hunters (McCord Stewart; Canada's History). Kerala hook: monsoon raincoat that sweats inside.
+- 2026-12-28 #3 ഒരു മിന്നലിൽ 3,000 കെറ്റിൽ വെള്ളം തിളപ്പിക്കാനുള്ള കറന്റ്! പിടിച്ചെടുക്കാൻ പറ്റുമോ? / One lightning bolt could boil 3,000 kettles. So why can't we catch it?
+  (inspired by Mark Rober "I Caught Lightning In A Bottle" (9 Dec 2026, 3.69M views) + "I Cooked Steak With Light..." (27 Nov 2026, 32.1M) by 27 Dec,
+  speakrj; new angle vs the 14 Dec "safe in a car" proposal). Facts: rocket trailing a wire triggers the strike at Langmuir Lab, New Mexico (NMT news
+  10 Dec; TechEBlog); 3 years, 28 failed rocket attempts, ~200 J stored = moved a car 6-12 inches (TechEBlog); a bolt carries up to ~1 billion J,
+  boils ~3,000 kettles, lasts tens of microseconds, mostly spent as light/heat/thunder, strikes are unpredictable (UNSW; HowStuffWorks says up to 5 billion J,
+  so say "up to about a billion"); a 2007 company tried towers + capacitors and gave up (HowStuffWorks).
+
 ## Trending this week
+- 2026-12-28 (speakrj Zack D. Films 28 Dec + Mark Rober 27 Dec; readthebit B1M; vidIQ Veritasium/Kurzgesagt/Cleo stale at 8-9 Dec) Zack D. Films:
+  "Why Airplane Bathrooms..." (14.4M), "The Student With The A..." (13.2M), "Spider-Man's Tra..." (11.1M, character), "How Seal Guts Became W..."
+  (16 Dec, 10.6M, proposed), "How The Fake Bounce Tr..." (9.6M), "Could You Create An In..." (16 Dec, 4.25M, unclear), "How Tarantula Hairs Ca..."
+  (4.1M, spare), "He Pushed Ice Until It..." (26 Dec, 3.3M, unclear), "How Air Pressure Traps..." (2.8M, unclear), "How The Martingale Str..."
+  (16 Dec, 2.77M, proposed), "World's Narrowest..." (27 Dec, 1.4M), "How This Hidden Magnet..." (27 Dec, 1.3M). Mark Rober "I Finally Have My Dream J..."
+  (25 Dec, 6.4M, Netflix Schooled promo), "I Cooked Steak With Light..." (27 Nov, 32.1M), "I Caught Lightning In A B..." (9 Dec, 3.7M) -> proposed.
+  B1M newest "Inside The World's Biggest Abandoned Buildings" (22 Dec, 258K). No new Veritasium/Kurzgesagt data found.
 - 2026-12-27 (speakrj Zack D. Films + Mark Rober 27 Dec; vidIQ Veritasium 8 Dec / Kurzgesagt 9 Dec / Johnny Harris 8 Dec stale; nexlev Cleo newest = AI
   interview 18 Dec) Zack D. Films: "Why Airplane Bathrooms..." (14.0M), "They Disguised McDonal..." (13.2M, brand, skipped), "The Student With The A..."
   (12.2M), "The White Death..." (11.8M, war), "How Seal Guts Became W..." (16 Dec, 10.6M, spare), "How Spider-Man's Tra..." (10.0M, character),
