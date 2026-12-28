@@ -1,0 +1,18 @@
+E1 SCSS 10L: per quarter 20500, per year 82000, 5 years 410000
+E1 SBI senior 5y 7.05% quarterly payout: per quarter 17625, per year 70500, 5 years 352500
+E1 gap per year 11500, over 5 years 57500
+E2 MIS 900000: per month 5550
+E2 MIS 1500000: per month 9250
+E3 NSC 1L 5y: 144903 (interest 44903); SBI 5y general 6.05%: 135018 (interest 35018); SBI senior 7.05%: 141826
+   NSC minus SBI general: 9886
+E3b 1 year 1L: PO TD 107081, SBI 106660, gap 420
+E4 PPF 1.5L x 15y: invested 2250000, maturity 4068209, interest 1818209
+   PPF at 7.35%: 4157180 (+88971)
+E5 cost of waiting 3 days on 10L at 8.2%: 674
+E5 cost of waiting 4 days on 10L at 8.2%: 899
+   +0.10% on 10L: 1000 a year, 5000 over 5 years
+   +0.25% on 10L: 2500 a year, 12500 over 5 years
+E6 12L in one bank: insured 5L, uninsured 7L; split over 3 banks -> 4L each, all insured
+KVP check: years to double at 7.5% yearly = 9.58 (115 months = 9.58 y)
+KVP 1L doubles to 2L in 115 months
+SFB 8.60% on 5L 1y quarterly: 44407 interest

@@ -1,6 +1,21 @@
 # Trend watch (newest first)
 Used by the long-video, Shorts, reels and answer-page agents. Phrases are what people type into Google/YouTube search.
 
+## 28 Dec 2026 (Monday)
+Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current headlines and page titles. Year-end week: searches turn to "new rates from 1 January", deadlines and the gold price.
+1. **Post office / small savings rates for January–March 2027 (announced by 31 Dec)** — SCSS 8.2%, SSY 8.2%, NSC 7.7%, 5-yr TD 7.5%, KVP 7.5%, MIS 7.4%, PPF 7.1% (unchanged since April 2024; PPF since 2020). RBI repo 6% since 4 Dec, 10-yr bond ~7.3%; SBI FDs up from 15 Dec (1–2 yr 6.50% / seniors 7.00%). (Long video script ready 28 Dec, waiting for ElevenLabs credits: youtube/long/2026-12-28-post-office-rates-jan-2027-malayalam. Shorts: post the new rates on 31 Dec/1 Jan once announced.)
+   - ML: "പോസ്റ്റ് ഓഫീസ് പലിശ നിരക്ക്", "സീനിയർ സിറ്റിസൺ സ്കീം പലിശ", "പോസ്റ്റ് ഓഫീസ് സ്കീം 2027", "സുകന്യ സമൃദ്ധി പലിശ"
+   - EN: "post office interest rates january 2027", "small savings rates january march 2027", "scss interest rate", "ppf interest rate 2027", "post office vs bank fd"
+2. **Kerala gold price** — ₹92,400 a pavan (₹11,550 a gram, 22K) on 28 Dec (Goodreturns Malayalam); 21–22 Dec low ₹92,320; December high ₹96,800. 3% GST on gold value, 5% on making charge. (Wedding-gold long script ready 23 Dec.)
+   - ML: "സ്വർണവില ഇന്ന്", "പവൻ വില", "പുതുവർഷത്തിൽ സ്വർണവില", "സ്വർണം വാങ്ങുമ്പോൾ ബിൽ"
+   - EN: "gold rate today kerala", "gold rate today", "gold price forecast 2027"
+3. **Belated ITR: last date 31 Dec (3 days left)** — late fee ₹1,000/₹5,000; after 31 Dec only ITR-U (no refund). (Long script ready 25 Dec; useful only before 31 Dec.)
+   - ML: "ഐടിആർ അവസാന തീയതി", "ബിലേറ്റഡ് റിട്ടേൺ" · EN: "itr last date 31 december 2026", "belated return late fee"
+4. **New rules from 1 January 2027** — bank SMS optional at ₹500 or less; RBI fraud refund up to ₹25,000; revised-return fee from 1 Jan; SIM binding for messaging apps. (Long script on the RBI part ready 21 Dec.)
+   - ML: "ജനുവരി 1 മുതൽ പുതിയ നിയമങ്ങൾ", "യുപിഐ പുതിയ നിയമം" · EN: "new rules from 1 january 2027", "rbi fraud compensation 25000", "upi sms alert 500"
+5. **Rupee and oil** — rupee about ₹92.3–92.4 a dollar (21–24 Dec), Brent above $90; Fed hike in late January priced above 80%. (Rupee long script ready 18 Dec.)
+   - ML: "ഡോളർ വില ഇന്ന്", "ദിർഹം നിരക്ക് ഇന്ന്", "പെട്രോൾ വില" · EN: "dollar rate today", "usd to inr today", "crude oil price today"
+
 ## 27 Dec 2026 (Sunday)
 Google Trends and YouTube suggestion volumes could not be read directly; phrases come from current headlines. Markets shut for the weekend; no new Kerala gold rate since 25 Dec (₹93,320 a pavan).
 1. **Phone prices up because of AI memory demand** — Galaxy S25 Ultra +₹10,000, Moto Edge 70 Fusion +₹7,000, budget phones +₹1,000–1,500 from 1 Dec; IDC sees another 10–30% in 2027. (Short + IG reel 27 Dec.)
