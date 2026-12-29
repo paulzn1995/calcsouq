@@ -349,7 +349,29 @@ Pick from "Trending this week" first; fall back to the backlog. Never repeat a t
   boils ~3,000 kettles, lasts tens of microseconds, mostly spent as light/heat/thunder, strikes are unpredictable (UNSW; HowStuffWorks says up to 5 billion J,
   so say "up to about a billion"); a 2007 company tried towers + capacitors and gave up (HowStuffWorks).
 
+- 2026-12-29 #1 ദുബായിൽ നിന്ന് എത്ര സ്വർണം കൊണ്ടുവരാം? എന്നിട്ടും കള്ളക്കടത്ത് എന്തിന്? / How much gold can you legally bring from Dubai, and why do smugglers still risk it?
+  (inspired by Zack D. Films "Smugglers Hid Gold Und..." (title cut off), 20 Dec 2026, 2.45M views by 28 Dec, speakrj). Facts: import duty back to 15%
+  (10% BCD + 5% cess) from 13 May 2026, was 6% since Jul 2024 (Open Magazine; World Gold Council; Onmanorama); duty gap >Rs 20 lakh per kg (Open Magazine);
+  Customs Baggage Regulations 2026 from 2 Feb 2026: lived abroad >1 year -> 40 g jewellery women / 20 g others duty-free, old Rs 1 lakh / Rs 50,000 value cap
+  removed, bars/coins not covered, declare the excess (Khaleej Times 9 Jul 2026; Upstox); X-ray spots bars so smugglers make paste (Open Magazine); Kerala
+  customs seized 24 kg (~Rs 32 cr) in Oct-Nov 2026, Karipur over half (Onmanorama 2 Dec 2026). Education only, no "how to smuggle" detail.
+- 2026-12-29 #2 കടിക്കില്ല, സ്വന്തം രോമം എറിയും! ഈ ചിലന്തിയുടെ ആയുധം / This spider doesn't bite first, it throws its own hair
+  (inspired by Zack D. Films "How Tarantula Hairs Ca..." (title cut off), 19 Dec 2026, 4.09M views by 28 Dec, speakrj). Facts: American (New World)
+  tarantulas carry up to ~1 million barbed hairs on the abdomen; brush them off with the back legs into a cloud at the attacker's eyes, nose, mouth
+  (Live Science; Australian Museum); itching, eyes worst (Live Science); Old World tarantulas lack them and rely on venom (Live Science). Kerala hook:
+  ചൊറിയൻ പുഴു (hairy caterpillar) hairs break off in skin with a little toxin; lift them off with sticky tape, then wash (Cleveland Clinic; MedlinePlus).
+- 2026-12-29 #3 ക്യാൻസർ ശരിക്കും എന്താണ്? ബ്രേക്ക് പോയ ഒരു കോശത്തിന്റെ കഥ / What is cancer, really? The story of one cell whose brakes fail
+  (inspired by Zack D. Films "How Cancer Works" (24 Dec 2026, 4.49M views by 28 Dec, speakrj)). Facts: body = trillions of cells that divide only on a
+  signal, old/damaged ones die and are replaced (NCI; NCI SEER Training); cancer = gene changes so cells ignore "stop" and "die" signals; changes are
+  inherited, from DNA damage (tobacco smoke, UV) or copying errors (NCI); benign stays put vs malignant invades (NCI; SEER); spreads by blood/lymph =
+  metastasis (NCI; SEER); immune system normally clears abnormal cells, cancer hides from it (NCI). Gentle tone, education only, no treatment claims.
+
 ## Trending this week
+- 2026-12-29 (speakrj Zack D. Films 28 Dec; vidIQ Veritasium 8 Dec / Kurzgesagt 9 Dec / Wendover 9 Dec stale; no fresh Mark Rober/Cleo data found)
+  Zack D. Films unproposed: "How Cancer Works" (24 Dec, 4.49M, proposed), "How Tarantula Hairs Ca..." (19 Dec, 4.09M, proposed), "Smugglers Hid Gold
+  Und..." (20 Dec, 2.45M, proposed with a legal-allowance angle), "Her Nose Ring Got Stuc..." (26 Dec, 3.59M, subject unclear), "How American Soldiers..."
+  (26 Dec, 3.1M, unclear), "What If Every Dead Per..." (27 Dec, 2.36M, speculative), "How This Hidden Magnet..." (27 Dec, 1.33M, unclear),
+  "What Happens When You..." (20 Dec, 6.5M, unclear).
 - 2026-12-28 (speakrj Zack D. Films 28 Dec + Mark Rober 27 Dec; readthebit B1M; vidIQ Veritasium/Kurzgesagt/Cleo stale at 8-9 Dec) Zack D. Films:
   "Why Airplane Bathrooms..." (14.4M), "The Student With The A..." (13.2M), "Spider-Man's Tra..." (11.1M, character), "How Seal Guts Became W..."
   (16 Dec, 10.6M, proposed), "How The Fake Bounce Tr..." (9.6M), "Could You Create An In..." (16 Dec, 4.25M, unclear), "How Tarantula Hairs Ca..."
