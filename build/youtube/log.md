@@ -61,3 +61,6 @@
 | 2026-12-28 | 2026-12-28-cuba-strike-gold-fell-short.mp4 | — | യുദ്ധ വാർത്ത, എന്നിട്ടും സ്വർണം വീണു? Gold $3,600 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
 | 2026-12-28 | 2026-12-28-rupee-93-50-sharpest-fall-short.mp4 | — | ഒറ്റ ദിവസം രൂപ കുത്തനെ വീണു! $1 = ₹93.50 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload; IG reel 28 Dec 21:30 |
 | 2026-12-28 | 2026-12-28-nvidia-china-chip-ban-4-days-short.mp4 | — | 4 ദിവസം കഴിഞ്ഞാൽ ഈ AI ചിപ്പ് ചൈനയ്ക്കില്ല! Nvidia ban #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-29 | 2026-12-29-hormuz-ships-oil-91-short.mp4 | — | ഹോർമുസിൽ കപ്പലുകൾക്ക് ആക്രമണം! Oil $91 #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |
+| 2026-12-29 | 2026-12-29-gold-880-rebound-short.mp4 | — | ഇന്നലെ ഇടിഞ്ഞു, ഇന്ന് കയറി! Gold +₹880 #Shorts | സ്വർണ്ണം · Gold (Malayalam) | ready for Paulson to upload; IG reel 29 Dec 21:30 |
+| 2026-12-29 | 2026-12-29-china-tech-40-percent-short.mp4 | — | ചൈന ടെക് ഓഹരികൾ എത്ര വീണു? Alibaba −40% #Shorts | ലോക പണവാർത്ത · World Money News (Malayalam) | ready for Paulson to upload |

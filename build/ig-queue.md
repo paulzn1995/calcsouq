@@ -1342,3 +1342,26 @@ Sources: Business Standard, Business Today, Zee Business, Marketcalls (28 Dec 20
 Follow @calcsouq for more
 #Rupee #DollarRate #MalayalamReels #calcsouq
 ```
+
+## 2026-12-29 YouTube Shorts → Instagram (made by the daily Shorts agent; slots are Dubai time)
+Best of the 3 Shorts (build/yt_shorts_2026_12_29.py, pack build/youtube/2026-12-29-pack.md), posted automatically under Paulson's standing rule (YouTube teasers/shorts post automatically). Everyday Kerala price on frame 1 (+₹880 counting up on a gold bar: pavan ₹92,360 → ₹93,240 the day after a ₹960 fall), with the "why" (weak rupee) and a 10-pavan +₹8,800 example; ends on a share/comment prompt. Gold reels get our shares.
+
+| Date | Slot | Type | Trial | cover_ms | Style | Media | Page | Status |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-29 | 21:30 | reel | no | 4000 | desi | 2026-12-29-gold-880-rebound-reel.mp4 | /gold-price-calculator/ | approved |
+
+```captions
+[2026-12-29 21:30]
+ഇന്നലെ ഇടിഞ്ഞു, ഇന്ന് കയറി! 🪙 സ്വർണം പവന് +₹880
+
+29 Dec 2026, Kerala 22K: ₹93,240 a pavan (+₹880) · ₹11,655 a gram (+₹110)
+28 Dec: ₹92,360 (−₹960)
+Why: world gold is lower (about $3,600 an ounce), but a weak rupee (about ₹93.5 per $) keeps Kerala prices up
+10 pavan, gold value only: ₹9,23,600 → ₹9,32,400 (+₹8,800 in a day) · still ₹37,920 below the 29 Jan record of ₹1,31,160
+
+സ്വർണം വാങ്ങാൻ ഇരിക്കുന്നവർക്ക് ഷെയർ ചെയ്യൂ 👇 Buy now or wait? Comment below.
+Sources: Kerala9, Times Kerala, ETV Bharat, Rio Times (28–29 Dec 2026). Prices exclude making charges and GST. Education only, not financial advice.
+കൂടുതൽ അറിയാൻ YouTube-ൽ CalcSouq സബ്സ്ക്രൈബ് ചെയ്യൂ · Instagram @calcsouq ഫോളോ ചെയ്യൂ
+Follow @calcsouq for more
+#GoldRate #KeralaGold #MalayalamReels #calcsouq
+```
